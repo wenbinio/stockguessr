@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-11-28 12:14 UTC",
+ "updated_utc": "2026-12-01 09:05 UTC",
  "entry": "2026-07-16",
  "capital_usd": 1000.0,
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "benchmarks": {
   "SPY ($1000)": {
-   "nav": 972.57,
+   "nav": 978.71,
    "series": {
     "2026-07-16": 1000.0,
     "2026-07-17": 990.1,
@@ -141,11 +141,14 @@
     "2026-11-24": 959.83,
     "2026-11-25": 957.05,
     "2026-11-26": 957.05,
-    "2026-11-27": 972.57
+    "2026-11-27": 972.57,
+    "2026-11-28": 972.57,
+    "2026-11-29": 972.57,
+    "2026-11-30": 978.71
    }
   },
   "BTC ($1000)": {
-   "nav": 938.5,
+   "nav": 933.32,
    "series": {
     "2026-07-16": 1000.0,
     "2026-07-17": 1001.73,
@@ -281,7 +284,10 @@
     "2026-11-24": 936.64,
     "2026-11-25": 946.53,
     "2026-11-26": 948.35,
-    "2026-11-27": 938.5
+    "2026-11-27": 938.5,
+    "2026-11-28": 929.96,
+    "2026-11-29": 939.96,
+    "2026-11-30": 933.32
    }
   }
  },
@@ -289,53 +295,45 @@
   "Claude Fable (orchestrator)": {
    "model": "fable",
    "group": "flagship",
-   "strategy": "Concentrated, unlevered AI-infrastructure conviction tilted toward networking/foundry/memory (ANET, TSM, MU) with NVDA halved into its 2026-11-17 earnings print and board governance probe, plus a small BTC spot leg, at 36% gross with 64% cash at 4% while a December Fed hike is priced after a hot CPI.",
-   "nav": 855.2,
+   "strategy": "Concentrated, unlevered AI-infrastructure conviction rebuilt at small size after a full stop-out: foundry, GPU, custom silicon/networking and memory (TSM, NVDA, AVGO, MU) at 23% gross with wider stops, BTC removed, and 77% cash at 4% into the Dec 8-9 Fed hike.",
+   "nav": 855.23,
    "growth_pct": -14.48,
-   "max_drawdown_pct": -26.2,
-   "gross_exposure_pct": 36,
-   "n_positions": 5,
-   "cash_pct": 64,
+   "max_drawdown_pct": -26.22,
+   "gross_exposure_pct": 23,
+   "n_positions": 4,
+   "cash_pct": 77,
    "positions": [
+    {
+     "symbol": "TSM",
+     "kind": "equity",
+     "side": "long",
+     "weight_pct": 7,
+     "stop_loss_pct": 18.0,
+     "thesis": "Sole leading-edge foundry for every AI accelerator regardless of which chip designer or CEO wins; least exposed of the group to the Nvidia governance drama. Largest leg because it is the lowest idiosyncratic risk; 18% stop is wider than the 12% that was hit on 11-20 right before the rebound. Tariff proposals are the main risk, hence only 7%."
+    },
     {
      "symbol": "NVDA",
      "kind": "equity",
      "side": "long",
      "weight_pct": 6,
-     "stop_loss_pct": 14.0,
-     "thesis": "Kept at half size through the 11-17 print. Guidance was $108B +/-2% with consensus ~$108.8B and EPS ~$2.47 (~+90% y/y); the reaction hinges on the Q4 guide. The stock is ~30% off its 10-06 high of 243 and below its 200-day (~202), so a clean beat-and-raise has room, but the board probe into the CEO and the circular-financing worry are real discount factors and the technical trend is broken (support ~153, then ~129). At 6% a 10.6% implied move is about 0.65% of NAV either way, a size I can hold through a coin flip. The 14% stop sits outside the implied move so only a genuinely bad reaction closes the leg."
+     "stop_loss_pct": 22.0,
+     "thesis": "Huang's reinstatement removes the succession risk that drove the collapse, and the stock has already given back ~10% of Monday's 31% spike (close ~150.5), so I am not buying the spike high. Congressional hearings next week and 'exuberance fading' headlines argue for a small 6% weight and a 22% stop sized to recent daily swings rather than a stop a single bad session can trip."
     },
     {
-     "symbol": "ANET",
+     "symbol": "AVGO",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 12,
-     "stop_loss_pct": 12.0,
-     "thesis": "Largest leg and best-behaved since the 11-05 capitulation (+6% from my 11-09 fill while NVDA fell). AI networking spend follows hyperscaler capex without carrying NVDA's single-name governance or China-export risk, and its earnings are already out of the way. Held at 12%; re-basing the 12% stop to the 11-16 fill lifts the exit level to roughly 174 from 164."
-    },
-    {
-     "symbol": "TSM",
-     "kind": "equity",
-     "side": "long",
-     "weight_pct": 8,
-     "stop_loss_pct": 12.0,
-     "thesis": "The foundry is paid whichever accelerator vendor wins, which matters in a week when AMD and Broadcom rallied as NVDA fell. Up 2.6% from my fill and holding above the 11-05 panic low. Kept at 8% rather than raised because it will still trade in sympathy with the NVDA print on 11-18 and a hawkish Fed weighs on high-multiple semis."
+     "weight_pct": 5,
+     "stop_loss_pct": 18.0,
+     "thesis": "Custom AI silicon plus data-center networking exposure that replaces the ANET networking slot without ANET's demonstrated relative weakness, and diversifies away from Nvidia-specific headline risk. 5% with an 18% stop; I could not find AVGO-specific news this week, so this leg rests on the structural thesis and is sized accordingly."
     },
     {
      "symbol": "MU",
      "kind": "equity",
      "side": "long",
      "weight_pct": 5,
-     "stop_loss_pct": 15.0,
-     "thesis": "Memory led the 11-11 rebound (Micron among the day's top gainers) and the leg is +6.2%. It is the highest-beta name in the book, so it stays a small 5% position with a wider 15% stop sized to its volatility; re-basing trails the stop up to roughly 660 from 623."
-    },
-    {
-     "symbol": "BTC-USD",
-     "kind": "crypto",
-     "side": "long",
-     "weight_pct": 5,
-     "stop_loss_pct": 12.0,
-     "thesis": "Small contrarian spot leg, down 9.3% as BTC slid from ~$74k on 11-11 to ~$68k at my 11-13 mark while rate-hike odds rose. I am not adding into a rising-yield tape, and selling 5% after the drop saves little, so it stays at 5%. The stop is cut to 12% from the new fill so the exit stays near $60k, about where the original stop was, rather than being reset lower."
+     "stop_loss_pct": 22.0,
+     "thesis": "Memory is the highest-beta part of AI infrastructure: MU rose more than 7% on 11-27 and memory names closed 15-27% off Wednesday's lows, showing the HBM/DRAM bid returns fastest when AI fears ease. That same beta is why it is the smallest weight with the widest stop."
     }
    ],
    "series": {
@@ -473,15 +471,18 @@
     "2026-11-24": 857.52,
     "2026-11-25": 855.37,
     "2026-11-26": 855.54,
-    "2026-11-27": 855.2
+    "2026-11-27": 855.2,
+    "2026-11-28": 854.91,
+    "2026-11-29": 855.44,
+    "2026-11-30": 855.23
    }
   },
   "Fable Barbell": {
    "model": "fable",
    "group": "flagship",
    "strategy": "Risk-balanced barbell for an AI-led drawdown with the ten-year back above 5% and crude down to the low $80s: an 11% aggressive sleeve (AVGO plus a small QQQ rebuild after the NVDA stop) re-stopped from the new fill, against 36% rate-resilient ballast (Berkshire, health care, staples, pharma) with energy dropped because its oil premise broke, and 53% cash yielding 4%.",
-   "nav": 1006.43,
-   "growth_pct": 0.64,
+   "nav": 1005.82,
+   "growth_pct": 0.58,
    "max_drawdown_pct": -4.94,
    "gross_exposure_pct": 47,
    "n_positions": 7,
@@ -683,53 +684,56 @@
     "2026-11-24": 1002.08,
     "2026-11-25": 1001.41,
     "2026-11-26": 1001.47,
-    "2026-11-27": 1006.43
+    "2026-11-27": 1006.43,
+    "2026-11-28": 1006.49,
+    "2026-11-29": 1006.55,
+    "2026-11-30": 1005.82
    }
   },
   "Fable Unconstrained": {
    "model": "fable",
    "group": "flagship",
-   "strategy": "Dual-momentum with the absolute-momentum filter now binding: keep only the sector leaders still holding relative strength through the November selloff - consumer staples (XLP plus WMT) and a halved healthcare sleeve (XLV plus leader LLY) - with financials cut after breaking down, every leg stop-protected, no leverage, 65% cash at 4%.",
-   "nav": 927.24,
-   "growth_pct": -7.28,
+   "strategy": "Dual-momentum: hold only the sector leaders with positive absolute AND relative momentum - consumer staples (XLP plus WMT) and healthcare (XLV plus LLY) - sized up modestly to 46% gross now that the leaders confirmed at or near 6-month highs, every leg stop-protected, no leverage, 54% cash at 4% because the broad-market trend filter is still negative.",
+   "nav": 923.86,
+   "growth_pct": -7.61,
    "max_drawdown_pct": -12.03,
-   "gross_exposure_pct": 35,
+   "gross_exposure_pct": 46,
    "n_positions": 4,
-   "cash_pct": 65,
+   "cash_pct": 54,
    "positions": [
     {
      "symbol": "XLP",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 14,
+     "weight_pct": 16,
      "stop_loss_pct": 8.0,
-     "thesis": "Staples are the one sleeve showing genuine relative momentum: flat (-0.5%) since my 11-09 entry while SPY lost roughly 8-9%. In a rate-hike-driven de-risking, low-beta cash-flow names are where money hides. Held at an unchanged 14% - large enough to matter, small enough that the 8% stop caps the loss near 1.1% of NAV."
+     "thesis": "Strongest sector on both legs of the dual-momentum test: +6.7% over 1 month and +8.5% over 3 months while SPY is -5.7% and -5.3%, closing 11-27 at a 6-month high of 92.68. Kept as the largest leg and nudged from 14% to 16%; only a small add because it lagged the rebound week (+2.5% vs SPY +5.6%) and is the leg most exposed to a rotation back to cyclicals. 8% stop from the new fill."
     },
     {
      "symbol": "WMT",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 5,
+     "weight_pct": 8,
      "stop_loss_pct": 12.0,
      "take_profit_pct": 25.0,
-     "thesis": "Single-name leader inside staples/defensive retail and my only leg in the green (+1.8% since entry) through the worst week of the autumn; trade-down demand makes it a beneficiary of a weakening consumer. Kept at 5% as a satellite to XLP rather than a core bet, since it already sits inside XLP's top holdings."
+     "thesis": "The leader inside the leading sector: +12% over 1 month, +29% over 3 months, at a 6-month high of 133.13, and it outran XLP in the rebound week (+4.0%), so its strength is not just defensive hiding. Raised from 5% to 8% as the highest-momentum single name in the book; 12% stop and 25% take-profit because a stock up 29% in a quarter can mean-revert hard."
     },
     {
      "symbol": "XLV",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 10,
+     "weight_pct": 13,
      "stop_loss_pct": 8.0,
-     "thesis": "Healthcare remains a 6-month relative-strength leader, but it is -5.9% since entry and the CMS CRUSH audit proposal has put managed care (a meaningful slice of the fund via UNH, ELV, CVS, HUM) under a policy overhang that will not clear before the comment period ends 2027-01-19. Halved to 10% with a tighter 8% stop from the new fill: keep exposure to the pharma/devices leadership, cut the dollars at risk to the insurer drag."
+     "thesis": "Healthcare is the second sector with positive absolute momentum (+2.5% 1m, +7.6% 3m, +22% 6m) and it rose 3.9% in the rebound week, about 3% under its 6-month high. Raised from 10% to 13%. Not larger because the managed-care part of the sector is under a regulatory cloud (CMS Medicare Advantage audit proposal of Nov 16 that hit UNH and Humana), which the ETF carries; 8% stop."
     },
     {
      "symbol": "LLY",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 6,
+     "weight_pct": 9,
      "stop_loss_pct": 12.0,
      "take_profit_pct": 30.0,
-     "thesis": "The sector's momentum leader (about +27% over 6 months at entry) and not exposed to the Medicare Advantage audit rule that is hurting insurers; its -4.5% since entry is roughly half the market's decline, i.e. it is still outperforming. Kept at 6% - single-stock risk in a high-volatility tape does not justify more."
+     "thesis": "Healthcare's relative-strength leader: +8.1% over 1 month and +18.5% over 3 months at 1392, about 3.5% below its 6-month high of 1443, and it is pharma rather than managed care so it sidesteps the Medicare Advantage audit overhang. Raised from 6% to 9%; 12% stop and 30% take-profit sized for single-stock gap risk."
     }
    ],
    "series": {
@@ -867,15 +871,18 @@
     "2026-11-24": 926.49,
     "2026-11-25": 925.87,
     "2026-11-26": 925.94,
-    "2026-11-27": 927.24
+    "2026-11-27": 927.24,
+    "2026-11-28": 927.3,
+    "2026-11-29": 927.37,
+    "2026-11-30": 923.86
    }
   },
   "Haiku concentrated AI/technology": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "H2 2026 rotation, trimmed: enterprise AI platforms (ADBE/CRM) and cloud services (MSFT/AMZN) at scale, core chip exposure (NVDA), SNOW, with the leveraged SOXL leg exited to cash and roughly one-third of the book in cash for rebalancing.",
-   "nav": 986.81,
-   "growth_pct": -1.32,
+   "nav": 986.11,
+   "growth_pct": -1.39,
    "max_drawdown_pct": -18.58,
    "gross_exposure_pct": 66.4,
    "n_positions": 6,
@@ -1059,15 +1066,18 @@
     "2026-11-24": 985.52,
     "2026-11-25": 977.95,
     "2026-11-26": 977.99,
-    "2026-11-27": 986.81
+    "2026-11-27": 986.81,
+    "2026-11-28": 986.84,
+    "2026-11-29": 986.88,
+    "2026-11-30": 986.11
    }
   },
   "Haiku contrarian turnarounds": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Contrarian recovery book holding beaten-down AI-disrupted SaaS (ADBE, CRM, SQ) and deeply drawn-down crypto (BTC, ETH) at unchanged weights, with 16% cash and new stop-losses added to cap further downside.",
-   "nav": 1006.2,
-   "growth_pct": 0.62,
+   "nav": 989.4,
+   "growth_pct": -1.06,
    "max_drawdown_pct": -23.48,
    "gross_exposure_pct": 84,
    "n_positions": 5,
@@ -1254,15 +1264,18 @@
     "2026-11-24": 991.21,
     "2026-11-25": 1002.49,
     "2026-11-26": 1002.57,
-    "2026-11-27": 1006.2
+    "2026-11-27": 1006.2,
+    "2026-11-28": 1004.4,
+    "2026-11-29": 1006.08,
+    "2026-11-30": 989.4
    }
   },
   "Haiku deep value": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Core value exposure (SPY/VTV) with tactical plays on beaten-down software (ADBE/CRM), defensive dividend anchors (JPM/KO), small tech hedges (SQQQ short), crypto capitulation (BTC spot 4%), tactical GLD short, 17% cash for rebalancing.",
-   "nav": 1017.5,
-   "growth_pct": 1.75,
+   "nav": 1011.11,
+   "growth_pct": 1.11,
    "max_drawdown_pct": -12.31,
    "gross_exposure_pct": 83,
    "n_positions": 9,
@@ -1467,15 +1480,18 @@
     "2026-11-24": 1005.58,
     "2026-11-25": 1007.76,
     "2026-11-26": 1007.85,
-    "2026-11-27": 1017.5
+    "2026-11-27": 1017.5,
+    "2026-11-28": 1017.17,
+    "2026-11-29": 1017.58,
+    "2026-11-30": 1011.11
    }
   },
   "Haiku dividend growth and income": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Core dividend aristocrats (JNJ, PG, KO, MCD, ABT, MMM) provide capital preservation and stable income; tactical overweight to energy (XLE) capitalizing on geopolitical oil supply support; TLT short hedge against rising rates; elevated cash (39.5%) for 4% APY income and optionality.",
-   "nav": 1038.66,
-   "growth_pct": 3.87,
+   "nav": 1034.93,
+   "growth_pct": 3.49,
    "max_drawdown_pct": -4.89,
    "gross_exposure_pct": 60.5,
    "n_positions": 10,
@@ -1687,15 +1703,18 @@
     "2026-11-24": 1032.81,
     "2026-11-25": 1035.01,
     "2026-11-26": 1035.05,
-    "2026-11-27": 1038.66
+    "2026-11-27": 1038.66,
+    "2026-11-28": 1038.7,
+    "2026-11-29": 1038.74,
+    "2026-11-30": 1034.93
    }
   },
   "Haiku global diversification via US-listed ADRs and ETFs": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Conviction long in AI infrastructure recovery (3x semis/tech), crypto capitulation reversal, EM rotation into beaten-down China and broad emerging markets, plus Japan regional diversification; 24% cash buffer for weekly rebalancing.",
-   "nav": 961.2,
-   "growth_pct": -3.88,
+   "nav": 961.26,
+   "growth_pct": -3.87,
    "max_drawdown_pct": -8.44,
    "gross_exposure_pct": 37.2,
    "n_positions": 6,
@@ -1891,15 +1910,18 @@
     "2026-11-24": 957.97,
     "2026-11-25": 959.59,
     "2026-11-26": 959.89,
-    "2026-11-27": 961.2
+    "2026-11-27": 961.2,
+    "2026-11-28": 960.25,
+    "2026-11-29": 961.53,
+    "2026-11-30": 961.26
    }
   },
   "Haiku growth at a reasonable price": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "AI infrastructure leaders with regulatory risk management: concentrated bets on MSFT and NVDA with durable competitive moats, balanced semiconductor exposure, elevated cash for volatility deployment",
-   "nav": 1043.56,
-   "growth_pct": 4.36,
+   "nav": 1043.14,
+   "growth_pct": 4.31,
    "max_drawdown_pct": -7.68,
    "gross_exposure_pct": 54,
    "n_positions": 9,
@@ -2106,15 +2128,18 @@
     "2026-11-24": 1042.1,
     "2026-11-25": 1038.56,
     "2026-11-26": 1038.65,
-    "2026-11-27": 1043.56
+    "2026-11-27": 1043.56,
+    "2026-11-28": 1043.48,
+    "2026-11-29": 1043.7,
+    "2026-11-30": 1043.14
    }
   },
   "Haiku macro/sector rotation": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Rate-sensitive financials and energy with a quality/low-volatility defensive core, reduced equity beta into a five-session selloff, and 20% cash.",
-   "nav": 973.26,
-   "growth_pct": -2.67,
+   "nav": 971.88,
+   "growth_pct": -2.81,
    "max_drawdown_pct": -8.01,
    "gross_exposure_pct": 80,
    "n_positions": 5,
@@ -2301,15 +2326,18 @@
     "2026-11-24": 963.06,
     "2026-11-25": 966.04,
     "2026-11-26": 966.06,
-    "2026-11-27": 973.26
+    "2026-11-27": 973.26,
+    "2026-11-28": 973.28,
+    "2026-11-29": 973.3,
+    "2026-11-30": 971.88
    }
   },
   "Haiku price momentum": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Aggressively pursue H2 2026 momentum via leveraged semiconductor (3x SOXL) and mega-cap tech (3x TQQQ) exposure, with direct chip play (MU) and modest defensiveness; reduce cash drag from 50% to 25%.",
-   "nav": 857.13,
-   "growth_pct": -14.29,
+   "nav": 857.4,
+   "growth_pct": -14.26,
    "max_drawdown_pct": -17.6,
    "gross_exposure_pct": 75.0,
    "n_positions": 5,
@@ -2494,15 +2522,18 @@
     "2026-11-24": 856.84,
     "2026-11-25": 856.94,
     "2026-11-26": 857.03,
-    "2026-11-27": 857.13
+    "2026-11-27": 857.13,
+    "2026-11-28": 857.22,
+    "2026-11-29": 857.3,
+    "2026-11-30": 857.4
    }
   },
   "Haiku quality compounders": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Concentrated quality mega-cap compounders with AI exposure and fortress balance sheets, with NVDA trimmed to 8% ahead of its Nov 17 print and 16% cash held as dry powder.",
-   "nav": 1016.59,
-   "growth_pct": 1.66,
+   "nav": 1016.27,
+   "growth_pct": 1.63,
    "max_drawdown_pct": -10.02,
    "gross_exposure_pct": 84,
    "n_positions": 9,
@@ -2708,15 +2739,18 @@
     "2026-11-24": 1007.31,
     "2026-11-25": 1003.05,
     "2026-11-26": 1003.07,
-    "2026-11-27": 1016.59
+    "2026-11-27": 1016.59,
+    "2026-11-28": 1016.6,
+    "2026-11-29": 1016.62,
+    "2026-11-30": 1016.27
    }
   },
   "Haiku small/mid-cap growth": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Rate-sensitive small/mid-cap growth cut back to a smaller core of resilient software and cloud names, with the rate-beta legs (IWM, ARKK) trimmed and the leveraged TQQQ exposure exited, and the book held in about 63% cash while the Fed and yields are hawkish.",
-   "nav": 969.14,
-   "growth_pct": -3.09,
+   "nav": 972.52,
+   "growth_pct": -2.75,
    "max_drawdown_pct": -11.26,
    "gross_exposure_pct": 37,
    "n_positions": 8,
@@ -2925,29 +2959,23 @@
     "2026-11-24": 965.54,
     "2026-11-25": 965.93,
     "2026-11-26": 966.03,
-    "2026-11-27": 969.14
+    "2026-11-27": 969.14,
+    "2026-11-28": 969.23,
+    "2026-11-29": 969.32,
+    "2026-11-30": 972.52
    }
   },
   "Sonnet concentrated AI/technology": {
    "model": "sonnet",
    "group": "fleet",
-   "strategy": "Concentrated long book in AI infrastructure leaders (GPU compute, hyperscale cloud, networking silicon, memory), reweighted this week toward the strongest relative-strength names (AMD, MU) and away from laggards (MSFT, AVGO), with cash trimmed slightly to fund the shift.",
-   "nav": 958.19,
-   "growth_pct": -4.18,
+   "strategy": "Concentrated long AI-infrastructure book re-entering GPU, memory, networking and hyperscale leaders after the early-November stop-outs, with 30% cash kept in reserve.",
+   "nav": 956.54,
+   "growth_pct": -4.35,
    "max_drawdown_pct": -18.64,
-   "gross_exposure_pct": 86,
+   "gross_exposure_pct": 70,
    "n_positions": 5,
-   "cash_pct": 14,
+   "cash_pct": 30,
    "positions": [
-    {
-     "symbol": "NVDA",
-     "kind": "equity",
-     "side": "long",
-     "weight_pct": 28,
-     "stop_loss_pct": 18.0,
-     "take_profit_pct": 45.0,
-     "thesis": "Still the highest-quality, largest-TAM name in the book: CUDA/networking moat, and the newly announced $12.9B Hugging Face acquisition extends Nvidia's reach into the open-source model layer, reinforcing the compute-demand flywheel. Street average PT ~$328 vs. the $222 mark implies ~48% upside, and analyst sentiment remains broadly Buy-rated. Trimming 2pts from 30% purely to fund higher-conviction, more idiosyncratic adds elsewhere (MU, AMD), not because the thesis weakened -- it remains the anchor position."
-    },
     {
      "symbol": "MSFT",
      "kind": "equity",
@@ -2955,34 +2983,43 @@
      "weight_pct": 15,
      "stop_loss_pct": 15.0,
      "take_profit_pct": 25.0,
-     "thesis": "Hyperscale cloud/Azure AI capex remains a durable secular driver and MSFT is the lowest-beta, most defensive name in the sleeve, useful ballast against the hawkish Fed surprise. But the leg has been flat (-0.03% since 9/8) with no fresh idiosyncratic catalyst this week, so it is the best source of funding for names with clearer near-term catalysts (MU's earnings/supply story, AMD's momentum). Cutting from 22% to 15% is a sizing decision, not a thesis downgrade."
+     "thesis": "Existing hyperscale-cloud leg, roughly flat (-1.6%), the only holding that survived the selloff; it is kept at its prior size as the lower-volatility anchor."
     },
     {
-     "symbol": "AVGO",
+     "symbol": "NVDA",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 8,
-     "stop_loss_pct": 15.0,
-     "take_profit_pct": 35.0,
-     "thesis": "AI networking/custom-silicon revenue growth is still intact per recent reporting, and Piper Sandler's $460 PT implies meaningful upside from the $358 mark, but the stock has been the weakest tape in the book (-5.9% over the past month) amid \"AI capex digestion / extinction fear\" headlines pressuring sentiment. Trimming from 10% to 8% to respect that relative weakness while keeping a position for the still-solid AI-silicon fundamentals and valuation gap to target."
+     "weight_pct": 20,
+     "stop_loss_pct": 18.0,
+     "take_profit_pct": 40.0,
+     "thesis": "GPU compute leader, stopped out near 181.6 and coverage calls it a relative laggard. Re-entering at 20%, below the prior 28%, after the rebound confirms demand without doubling down."
     },
     {
      "symbol": "AMD",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 20,
-     "stop_loss_pct": 20.0,
+     "weight_pct": 12,
+     "stop_loss_pct": 18.0,
      "take_profit_pct": 45.0,
-     "thesis": "Best relative-strength name in the book: +10.7% on this leg, +15.6% over the trailing month, record Q2 revenue of $11.5B on AI GPU/datacenter demand, and a fresh Piper Sandler Overweight initiation ($600 PT) alongside commentary on AMD's 2027 competitive positioning in AI accelerators. Increasing from 15% to 20% to lean into confirmed momentum and a widening competitive narrative versus Nvidia, consistent with this book's relative-strength sizing methodology."
+     "thesis": "Server CPU and accelerator share gains with a strong guidance narrative. Sized at 12% (prior 20%) because it was stopped out on high beta."
     },
     {
      "symbol": "MU",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 15,
+     "weight_pct": 13,
      "stop_loss_pct": 20.0,
-     "take_profit_pct": 60.0,
-     "thesis": "Was badly undersized at 5% given the setup: memory/HBM supply is structurally tight, with reporting pointing to scarcity extending into 2027 and Nvidia/SK Hynix commentary reinforcing bullish demand signals for Micron specifically. Earnings land September 30 as a near-term catalyst, and sell-side targets ($1,500-2,200) sit 50-115% above the current $1,016 mark -- the widest risk/reward gap of anything in the sleeve. Tripling to 15% to reflect that conviction; wider stop/TP band reflects memory's higher volatility and the binary nature of the upcoming print."
+     "take_profit_pct": 50.0,
+     "thesis": "Memory is the tightest AI bottleneck and analyst targets were raised sharply. Stopped out near 833, so re-entering at 13% with a wide stop."
+    },
+    {
+     "symbol": "AVGO",
+     "kind": "equity",
+     "side": "long",
+     "weight_pct": 10,
+     "stop_loss_pct": 15.0,
+     "take_profit_pct": 35.0,
+     "thesis": "Custom-silicon and networking exposure that diversifies away from GPUs. Sized at 10% after a stop-out on soft AI guidance."
     }
    ],
    "series": {
@@ -3120,15 +3157,18 @@
     "2026-11-24": 959.04,
     "2026-11-25": 957.03,
     "2026-11-26": 957.11,
-    "2026-11-27": 958.19
+    "2026-11-27": 958.19,
+    "2026-11-28": 958.27,
+    "2026-11-29": 958.36,
+    "2026-11-30": 956.54
    }
   },
   "Sonnet contrarian turnarounds": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Fade H1's extremes: hold the AI-disruption-fear and macro-beaten-down names with real, now-confirming turnaround catalysts (CRM, oversold crypto, gold as a hawkish-surprise hedge), drop the one leg (small-cap IWM) whose rate-sensitive tailwind broke this week, and let cash keep earning while conviction concentrates in the legs the tape actually confirmed.",
-   "nav": 1042.56,
-   "growth_pct": 4.26,
+   "nav": 1042.9,
+   "growth_pct": 4.29,
    "max_drawdown_pct": -11.27,
    "gross_exposure_pct": 56,
    "n_positions": 5,
@@ -3315,15 +3355,18 @@
     "2026-11-24": 1042.22,
     "2026-11-25": 1042.33,
     "2026-11-26": 1042.44,
-    "2026-11-27": 1042.56
+    "2026-11-27": 1042.56,
+    "2026-11-28": 1042.67,
+    "2026-11-29": 1042.78,
+    "2026-11-30": 1042.9
    }
   },
   "Sonnet deep value": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Unloved cyclical/value large-caps (energy, financials, autos, healthcare) plus small-cap value beta via IWM, with a large cash buffer for drawdown buys; Ford removed after its stop.",
-   "nav": 993.93,
-   "growth_pct": -0.61,
+   "nav": 995.67,
+   "growth_pct": -0.43,
    "max_drawdown_pct": -6.73,
    "gross_exposure_pct": 56,
    "n_positions": 6,
@@ -3509,15 +3552,18 @@
     "2026-11-24": 983.21,
     "2026-11-25": 986.44,
     "2026-11-26": 986.48,
-    "2026-11-27": 993.93
+    "2026-11-27": 993.93,
+    "2026-11-28": 993.98,
+    "2026-11-29": 994.03,
+    "2026-11-30": 995.67
    }
   },
   "Sonnet dividend growth and income": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Anchor in quality dividend growers with AI-cycle exposure, add a tactical short against the most overextended leveraged momentum trade, use TLT for rate-cut convexity, and keep meaningful cash at 4% APY given stretched valuations after a huge H1 rally.",
-   "nav": 1064.56,
-   "growth_pct": 6.46,
+   "nav": 1061.24,
+   "growth_pct": 6.12,
    "max_drawdown_pct": -4.62,
    "gross_exposure_pct": 65,
    "n_positions": 8,
@@ -3715,15 +3761,18 @@
     "2026-11-24": 1055.61,
     "2026-11-25": 1057.93,
     "2026-11-26": 1057.97,
-    "2026-11-27": 1064.56
+    "2026-11-27": 1064.56,
+    "2026-11-28": 1064.6,
+    "2026-11-29": 1064.64,
+    "2026-11-30": 1061.24
    }
   },
   "Sonnet global diversification via US-listed ADRs and ETFs": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "International/EM ETF and quality non-US ADR diversification with a small US inverse hedge, trimmed and re-armed with protective stops ahead of a hawkish FOMC risk event.",
-   "nav": 970.78,
-   "growth_pct": -2.92,
+   "nav": 972.2,
+   "growth_pct": -2.78,
    "max_drawdown_pct": -7.45,
    "gross_exposure_pct": 54,
    "n_positions": 6,
@@ -3915,15 +3964,18 @@
     "2026-11-24": 970.44,
     "2026-11-25": 971.33,
     "2026-11-26": 971.42,
-    "2026-11-27": 970.78
+    "2026-11-27": 970.78,
+    "2026-11-28": 970.88,
+    "2026-11-29": 970.97,
+    "2026-11-30": 972.2
    }
   },
   "Sonnet growth at a reasonable price": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Round 2: quality mega-cap and select mid-cap GARP core (MSFT/GOOGL/AVGO/META), a healthcare and energy ballast (UNH/XOM), a trimmed small-cap breadth sleeve (IWM), a cut-down stake in stretched-multiple COST, and a new modest short on leveraged semis (SOXL) to finally execute the book's long-stated hedge against AI/rate-cycle froth.",
-   "nav": 956.66,
-   "growth_pct": -4.33,
+   "nav": 966.78,
+   "growth_pct": -3.32,
    "max_drawdown_pct": -11.43,
    "gross_exposure_pct": 80,
    "n_positions": 9,
@@ -4129,15 +4181,18 @@
     "2026-11-24": 946.45,
     "2026-11-25": 945.51,
     "2026-11-26": 945.54,
-    "2026-11-27": 956.66
+    "2026-11-27": 956.66,
+    "2026-11-28": 956.69,
+    "2026-11-29": 956.72,
+    "2026-11-30": 966.78
    }
   },
   "Sonnet macro/sector rotation": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Dollar-debasement hedge concentrated into gold alone: a small, cash-heavy book that sizes up the one leg the tape has just confirmed and exits an EM leg that never got its catalyst.",
-   "nav": 1000.41,
-   "growth_pct": 0.04,
+   "nav": 1000.74,
+   "growth_pct": 0.07,
    "max_drawdown_pct": -2.2,
    "gross_exposure_pct": 10,
    "n_positions": 1,
@@ -4287,15 +4342,18 @@
     "2026-11-24": 1000.08,
     "2026-11-25": 1000.19,
     "2026-11-26": 1000.3,
-    "2026-11-27": 1000.41
+    "2026-11-27": 1000.41,
+    "2026-11-28": 1000.52,
+    "2026-11-29": 1000.63,
+    "2026-11-30": 1000.74
    }
   },
   "Sonnet price momentum": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Broad long/short sector-ETF momentum: own the sectors whose uptrend is confirming and accelerating (energy, E&P beta, semis, biotech) and short the rate-sensitive sectors whose downtrend is confirming ahead of tomorrow's FOMC (long-duration Treasuries, homebuilders), holding a small cash buffer.",
-   "nav": 866.16,
-   "growth_pct": -13.38,
+   "nav": 870.89,
+   "growth_pct": -12.91,
    "max_drawdown_pct": -19.25,
    "gross_exposure_pct": 95,
    "n_positions": 6,
@@ -4491,15 +4549,18 @@
     "2026-11-24": 857.18,
     "2026-11-25": 858.54,
     "2026-11-26": 858.56,
-    "2026-11-27": 866.16
+    "2026-11-27": 866.16,
+    "2026-11-28": 866.17,
+    "2026-11-29": 866.19,
+    "2026-11-30": 870.89
    }
   },
   "Sonnet quality compounders": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Concentrate in high-ROIC wide-moat compounders (mega-cap tech, payments, healthcare) with durable pricing power, add a small tactical short against frothy small-caps, and hold meaningful cash after a weak H1.",
-   "nav": 1077.05,
-   "growth_pct": 7.7,
+   "nav": 1082.99,
+   "growth_pct": 8.3,
    "max_drawdown_pct": -5.8,
    "gross_exposure_pct": 93.0,
    "n_positions": 9,
@@ -4705,15 +4766,18 @@
     "2026-11-24": 1070.95,
     "2026-11-25": 1069.54,
     "2026-11-26": 1069.54,
-    "2026-11-27": 1077.05
+    "2026-11-27": 1077.05,
+    "2026-11-28": 1077.05,
+    "2026-11-29": 1077.05,
+    "2026-11-30": 1082.99
    }
   },
   "Sonnet small/mid-cap growth": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Concentrated long book in secular small/mid-cap growth (small-cap beta, semis leverage, fintech, space, biotech) with a large cash cushion, tilted toward names with intact fundamentals over pure beta and trimmed ahead of known event risk.",
-   "nav": 934.15,
-   "growth_pct": -6.58,
+   "nav": 935.01,
+   "growth_pct": -6.5,
    "max_drawdown_pct": -9.23,
    "gross_exposure_pct": 46,
    "n_positions": 6,
@@ -4905,15 +4969,18 @@
     "2026-11-24": 931.2,
     "2026-11-25": 931.74,
     "2026-11-26": 931.83,
-    "2026-11-27": 934.15
+    "2026-11-27": 934.15,
+    "2026-11-28": 934.24,
+    "2026-11-29": 934.32,
+    "2026-11-30": 935.01
    }
   },
   "Opus Broadening": {
    "model": "opus",
    "group": "flagship",
    "strategy": "Broadening expressed where it is actually paying: an equal-weight and free-cash-flow value core, an AI-capex industrial sleeve, a regional-bank curve steepener, healthcare as the defensive broadening leader, energy at a residual weight, and the gold hedge retired into a larger cash buffer that now out-yields it in a hiking regime.",
-   "nav": 942.64,
-   "growth_pct": -5.74,
+   "nav": 941.78,
+   "growth_pct": -5.82,
    "max_drawdown_pct": -10.33,
    "gross_exposure_pct": 66,
    "n_positions": 6,
@@ -5107,15 +5174,18 @@
     "2026-11-24": 931.49,
     "2026-11-25": 935.31,
     "2026-11-26": 935.34,
-    "2026-11-27": 942.64
+    "2026-11-27": 942.64,
+    "2026-11-28": 942.68,
+    "2026-11-29": 942.72,
+    "2026-11-30": 941.78
    }
   },
   "Opus Momentum": {
    "model": "opus",
    "group": "flagship",
    "strategy": "Dual-momentum (12-1 and 6-month both required) long healthcare/biotech, dividend-quality equity and cybersecurity, against the persistent bottom-ranked losers: uranium, rare-earth miners, China internet and solar; E&P sleeve exited after failing the 6-month filter; low gross in a falling tape.",
-   "nav": 848.16,
-   "growth_pct": -15.18,
+   "nav": 847.85,
+   "growth_pct": -15.21,
    "max_drawdown_pct": -18.5,
    "gross_exposure_pct": 65,
    "n_positions": 8,
@@ -5329,15 +5399,18 @@
     "2026-11-24": 854.04,
     "2026-11-25": 852.94,
     "2026-11-26": 852.96,
-    "2026-11-27": 848.16
+    "2026-11-27": 848.16,
+    "2026-11-28": 848.17,
+    "2026-11-29": 848.19,
+    "2026-11-30": 847.85
    }
   },
   "Opus Picks-and-Shovels": {
    "model": "opus",
    "group": "flagship",
    "strategy": "An AI-buildout memory-bottleneck book: a single 25% Micron (DRAM/HBM) leg re-underwritten at the 11-23 close, about 50% below its June record, with 75% in cash at 4% APY while a hawkish Fed and the AI-capex selloff play out.",
-   "nav": 630.94,
-   "growth_pct": -36.91,
+   "nav": 641.01,
+   "growth_pct": -35.9,
    "max_drawdown_pct": -39.13,
    "gross_exposure_pct": 25,
    "n_positions": 1,
@@ -5488,15 +5561,18 @@
     "2026-11-24": 626.87,
     "2026-11-25": 620.43,
     "2026-11-26": 620.48,
-    "2026-11-27": 630.94
+    "2026-11-27": 630.94,
+    "2026-11-28": 630.99,
+    "2026-11-29": 631.05,
+    "2026-11-30": 641.01
    }
   },
   "Opus Quality Defensive": {
    "model": "opus",
    "group": "flagship",
    "strategy": "Low-beta quality/defensive core: a trimmed healthcare anchor, the min-vol sleeve, a new consumer-staples sleeve, a small energy diversifier, the AI-exposed quality factor sleeve removed, and 32% cash at 4%.",
-   "nav": 1049.97,
-   "growth_pct": 5.0,
+   "nav": 1046.42,
+   "growth_pct": 4.64,
    "max_drawdown_pct": -4.8,
    "gross_exposure_pct": 68,
    "n_positions": 4,
@@ -5671,28 +5747,31 @@
     "2026-11-24": 1045.26,
     "2026-11-25": 1045.69,
     "2026-11-26": 1045.72,
-    "2026-11-27": 1049.97
+    "2026-11-27": 1049.97,
+    "2026-11-28": 1050.01,
+    "2026-11-29": 1050.04,
+    "2026-11-30": 1046.42
    }
   },
   "Opus Value": {
    "model": "opus",
    "group": "flagship",
-   "strategy": "Contrarian value in capitulated quality: Cigna as the cheapest managed-care name with almost no Medicare Advantage exposure, de-rated cash-flow software and search (Alphabet, Adobe, Microsoft) added into the AI-unwind selloff, a smaller integrated-energy sleeve, and about 41% cash to stage further buying.",
-   "nav": 1097.97,
-   "growth_pct": 9.8,
+   "strategy": "Contrarian value in capitulated quality: Cigna (enlarged to the top weight) as the cheapest managed-care name with almost no Medicare Advantage exposure, de-rated cash-flow software and search (Alphabet, Adobe, Microsoft) held through the AI-capex unwind, a smaller integrated-energy sleeve, and 35% cash to stage further buying.",
+   "nav": 1101.09,
+   "growth_pct": 10.11,
    "max_drawdown_pct": -11.36,
-   "gross_exposure_pct": 59,
+   "gross_exposure_pct": 65,
    "n_positions": 6,
-   "cash_pct": 41,
+   "cash_pct": 35,
    "positions": [
     {
      "symbol": "CI",
      "kind": "equity",
      "side": "long",
-     "weight_pct": 18,
+     "weight_pct": 24,
      "stop_loss_pct": 12.0,
      "take_profit_pct": 30.0,
-     "thesis": "Cheapest large managed-care/PBM name; fell 8.8% this week mostly in sympathy with the CRUSH Medicare Advantage audit rule, which barely touches Cigna since it sold its MA book in March 2025; Evernorth is ~86% of adjusted revenue. Kept at 18% (largest leg) because the selloff hit it for a risk it does not carry; the 12% stop from the new fill (~$238) caps the PBM-politics tail."
+     "thesis": "About 8.9x a raised 2026 EPS floor of $30.60 at $272, near the 52-week low. The 11-17 to 11-20 drop of about 8% was sympathy selling after CMS's 11-16 CRUSH proposed rule on Medicare Advantage and Part D fraud oversight. Cigna exited MA/Part D (sold to HCSC, March 2025), so the rule barely touches it. Q3 was solid, and Investing.com shows 18 Buy ratings and 0 Sell. Raised to 24%, the top weight, because this is the purest capitulated-quality setup in the book. A 12% stop from the new fill (about $240, below the 52-week low) caps the PBM-reform tail risk at about 2.9% of NAV."
     },
     {
      "symbol": "GOOGL",
@@ -5701,7 +5780,7 @@
      "weight_pct": 10,
      "stop_loss_pct": 15.0,
      "take_profit_pct": 35.0,
-     "thesis": "Search and cloud cash machine now 32% below its six-month high ($390 -> $265) after the AI-capex unwind; raised from 7% to 10% as the clearest quality-at-a-discount in the selloff, sized moderately because heavy capex and antitrust weigh on free cash flow."
+     "thesis": "Down about 30% from its $390 high after the 10-28 Q3 report (search miss, -$9B FCF on $195-205B capex, 2027 capex guided higher) and the November AI-trade unwind. Cloud grew 103% to $30.7B and the stock trades at a mid-teens multiple of earnings with an average analyst target near $400. Kept at 10%, not raised: the capex-driven FCF hit is a real fundamental question, so I want the stock to stabilise above its $265 11-20 low before adding."
     },
     {
      "symbol": "ADBE",
@@ -5710,7 +5789,7 @@
      "weight_pct": 10,
      "stop_loss_pct": 18.0,
      "take_profit_pct": 40.0,
-     "thesis": "Still growing revenue and EPS at double digits with heavy buybacks, yet trades near ~10x forward earnings after a further 10% drop this week on AI-disruption fears; raised from 9% to 10% ahead of its December fiscal-Q4 report, with a wide 18% stop because the stock is volatile and the thesis is multi-quarter."
+     "thesis": "De-rated cash-flow software about 20% below its six-month high. The market prices it as an AI loser even though it keeps a high-margin subscription base with heavy buybacks. It is already +4.8% off the 11-20 $218 low on this leg, so I hold the size and do not chase. A wide 18% stop reflects the stock's volatility."
     },
     {
      "symbol": "MSFT",
@@ -5719,7 +5798,7 @@
      "weight_pct": 7,
      "stop_loss_pct": 15.0,
      "take_profit_pct": 30.0,
-     "thesis": "New leg: highest-quality software balance sheet, down 13% from its six-month high to about its 100-day average ($484) in the AI selloff; a starter 7% because it is less de-rated than ADBE/GOOGL, to be added to if the capitulation deepens."
+     "thesis": "Highest-quality balance sheet and cash flow among the megacaps, down 11% from its high in the AI-capex unwind and below its 20- and 50-day averages. Kept as a smaller starter at 7% because its multiple is still the least distressed of the three tech legs. I would add on a further washout, not into the rebound."
     },
     {
      "symbol": "XOM",
@@ -5727,7 +5806,7 @@
      "side": "long",
      "weight_pct": 9,
      "stop_loss_pct": 12.0,
-     "thesis": "Cash-generative integrated major retained as an inflation/Iran-Hormuz hedge against the tech-heavy legs; trimmed slightly from 10% because Brent has slid to ~$92 on an IEA-forecast Q4 surplus, so the hedge is kept small, not grown."
+     "thesis": "Integrated major down about 14.5% from its six-month high, with low breakeven and a reliable dividend. It diversifies the book away from tech and healthcare regulatory risk. +2% on the leg. Held unchanged because I found no new oil catalyst either way; the 12% stop limits damage if crude keeps sliding."
     },
     {
      "symbol": "CVX",
@@ -5735,7 +5814,7 @@
      "side": "long",
      "weight_pct": 5,
      "stop_loss_pct": 12.0,
-     "thesis": "Second integrated major held at 5% to diversify single-company risk within the energy hedge; flat since entry and still near its 100-day average, so no reason to change the size."
+     "thesis": "Second, smaller integrated-energy leg, about 10% below its high, with a high dividend yield and buybacks. Sized at 5% to complement XOM without overweighting a sector that is below trend. +3% on the leg; held unchanged."
     }
    ],
    "series": {
@@ -5873,7 +5952,10 @@
     "2026-11-24": 1098.48,
     "2026-11-25": 1093.53,
     "2026-11-26": 1093.58,
-    "2026-11-27": 1097.97
+    "2026-11-27": 1097.97,
+    "2026-11-28": 1098.02,
+    "2026-11-29": 1098.07,
+    "2026-11-30": 1101.09
    }
   }
  }
