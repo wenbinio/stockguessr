@@ -1,0 +1,57 @@
+{
+ "name": "Opus 5 mean reversion",
+ "strategy": "Concentrated long book of oversold US large-cap quality whose drawdown cause is macro or sector-wide rather than company-specific: GD, HON and MSFT held at existing weights, CSCO trimmed after its reversion completed, SNPS cut to half size ahead of its 12-08 earnings print, with 50% cash at 4% through the 12-08/09 Fed meeting.",
+ "entry": "2026-12-07",
+ "capital_usd": 1000,
+ "cash_pct": 50,
+ "reassessment_note": "Book is +4.44% vs SPY -1.80% since inception. Research this week: I pulled daily closes (Nov 18 to Dec 4) for MSFT, SNPS and CSCO, and they match the packet marks. I confirmed that Synopsys reports FQ4 FY2026 on Tue 12-08 after the close. Web search did not surface any news from 12-01 to 12-04, so I could not find causes for CSCO's +7.5% on 12-03, MSFT's -3.7% on 12-04 or SNPS's -4.6% on 12-04. I am not claiming catalysts I did not find. Changes, all following the mandate: (1) CSCO rebounded from the 11-20 low of 90.64 to 109.46, +13% from entry. The mean-reversion thesis has played out, so I am banking about half by cutting it from 17% to 8% and setting a stop that sits above the original fill. (2) SNPS is cut from 12% to 6%. An earnings gap is company-specific event risk, which is the risk this book exists to avoid, and its earnings reactions have been violent before. (3) MSFT stays at 10% and is not added to. It is down 7.6% on the week, and I could not confirm that the 12-04 drop was macro rather than company news, so I will not average down blind into the Fed. Note that replacing the book resets every leg's entry to the 12-07 close. I deliberately reset stops and take-profits around that new entry, and I tightened GD and CSCO stops so that most of their gains are protected. Cash goes from 35% to 50% ahead of the Fed and the SNPS print. Churn is small, about 20% of NAV traded at 2bps.",
+ "positions": [
+  {
+   "symbol": "GD",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 16,
+   "stop_loss_pct": 6.0,
+   "take_profit_pct": 7.0,
+   "thesis": "I bought General Dynamics on post-midterm defense-budget fears, which were a sector-wide cause rather than a GD-specific one. It has recovered 8.4% to 377 but is still short of the original 396.5 take-profit level, so I am holding full size to collect the rest of the reversion. A 6% stop from the 12-07 entry sits around 354, above the original 347.84 fill, so this leg should not turn into a loss. A 7% take-profit (about 403) closes it once the reversion is complete."
+  },
+  {
+   "symbol": "HON",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 9.0,
+   "thesis": "Honeywell is a quality industrial that sold off with cyclicals on macro and rate worries. It is +4.9% from entry at 232.74 with no sign of a company-specific break, and its reversion is only partly done. I keep 10%. A 9% take-profit (about 254) roughly matches the original 253 target. A 10% stop is about 209, versus the old stop near 200."
+  },
+  {
+   "symbol": "MSFT",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 9.0,
+   "take_profit_pct": 15.0,
+   "thesis": "I added Microsoft as a scale-in during the AI and megacap unwind. It is now the most oversold name in the book at 450 (-8.6% from the 492.50 fill, down 7.6% this week), and other books' stops on MSFT have fired. I hold 10% rather than averaging down because I could not confirm the cause of the 12-04 drop (-3.7% against SPY -1.5%) or rule out company news, and the Fed meets 12-08/09. The stop is 9% from the new entry, about 410, which caps the leg at roughly 0.9% of NAV. A 15% take-profit (about 517) is a return to the mid-November range near 508."
+  },
+  {
+   "symbol": "CSCO",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 8,
+   "stop_loss_pct": 8.0,
+   "take_profit_pct": 9.0,
+   "thesis": "Cisco has done what the book bought it for. It rose from the 11-20 oversold low of 90.64 to 109.46, +13% from the 96.80 fill, including a +7.5% day on 12-03 whose catalyst I could not find. I am cutting it from 17% to 8% to bank that reversion. The remaining 8% rides the momentum. Its stop is 8% from the new entry, about 101, which is still above the original fill. A 9% take-profit (about 119) roughly matches the old 114 target plus room for an overshoot."
+  },
+  {
+   "symbol": "SNPS",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 20.0,
+   "thesis": "Synopsys was bought on the AI and semis unwind, a sector-wide cause. It is 406, -4.8% from the fill, and it fell 4.6% on 12-04. It reports FQ4 FY2026 on 12-08 after the close, which is a binary, company-specific event outside this book's mandate. I am halving it to 6% so that a bad print cannot hurt the book much, while a good print can still deliver the reversion toward the 430s. A 12% stop is about 357 and a 20% take-profit is about 488."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

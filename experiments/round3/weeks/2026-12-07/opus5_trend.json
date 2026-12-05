@@ -1,0 +1,148 @@
+{
+ "name": "Opus 5 trend following",
+ "strategy": "Systematic time-series trend on signals refreshed through the 2026-12-04 close: long where price is above both the 50- and 200-day MAs with positive 3-month momentum (XLV, XLP, UUP, XLU, XLY), short where both are broken with negative 3-month momentum (GLD, SLV, COPX, URA, EEM, XLK, SMH, IWM, DBA, QQQ, FXI, EFA). New entries need a 2% momentum and 1% MA-gap buffer, existing legs exit only when their signal breaks, legs are sized inversely to 20-day realized vol, and the rest sits in cash.",
+ "entry": "2026-12-07",
+ "capital_usd": 1000,
+ "cash_pct": 13.0,
+ "reassessment_note": "Refreshed the signals from yfinance closes through 2026-12-04 (these match the packet marks). XLC and XLI have retaken their 50-day MAs and no longer qualify as shorts, so both are closed; they were also the worst-losing shorts. IWM still qualifies, but only just, so it is cut to 5%. New qualifiers that clear the entry buffer are added: longs XLU and XLY, shorts QQQ, FXI and EFA. SPY, DBC, XLRE and XLB technically flipped but sit inside the buffer and were skipped to avoid whipsaw churn. The macro backdrop, from one web search, supports the positioning: late-November coverage shows a chip- and AI-led equity selloff and roughly 91% odds of a 25bp Fed hike at the 12-08/09 meeting. That favours the dollar and defensives and argues against tech, metals and EM. Gross exposure is about 87% (40.5% long, 46.5% short), so the book is roughly market-neutral to modestly net short ahead of the Fed.",
+ "positions": [
+  {
+   "symbol": "XLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6.5,
+   "stop_loss_pct": 7.0,
+   "thesis": "Healthcare trend intact: 3.5% above 50-day, 15% above 200-day, +8.5% 3-month momentum; 21% realized vol sizes it at 6.5%. Defensive leadership fits a tape where the market expects a December Fed hike and AI capex is being sold."
+  },
+  {
+   "symbol": "XLP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 9,
+   "stop_loss_pct": 7.0,
+   "thesis": "Staples are the strongest defensive trend on the board (+5.3% vs 50-day, +9.6% vs 200-day, +10.2% 3-month) with low 15% vol, so it keeps a full 9% at inverse-vol sizing."
+  },
+  {
+   "symbol": "UUP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 4.0,
+   "thesis": "Dollar trend firming (+2.7% vs 50-day, +6.3% vs 200-day, +6.9% 3-month, +3.8% 1-month), helped by a hawkish Fed under Warsh pricing a hike at the 12-08/09 meeting; 5.5% vol would size it far larger, so it is capped at 10%."
+  },
+  {
+   "symbol": "XLU",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 7.0,
+   "thesis": "New long: utilities now pass all three filters (+4.5% vs 50-day, +1.2% vs 200-day, +3.9% 3-month, +1.8% 1-month) with the lowest equity vol (13%), capped at 10%. Rate-hike risk is the main threat, so it has a 7% stop."
+  },
+  {
+   "symbol": "XLY",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "New long: discretionary passes the filters (+3.7% vs 50-day, +4.2% vs 200-day, +4.6% 3-month). The 1-month return is soft (-2%) and vol is 27%, so it gets a small 5% and a 9% stop."
+  },
+  {
+   "symbol": "GLD",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4.5,
+   "stop_loss_pct": 10.0,
+   "thesis": "Gold remains in a downtrend (-4.7% vs 50-day, -13% vs 200-day, -14.7% 3-month) even after this week's bounce; the stronger dollar and hawkish Fed support the short. Trimmed slightly to 4.5% for its 31% vol."
+  },
+  {
+   "symbol": "SLV",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 14.0,
+   "thesis": "Silver is deeply broken (-12% vs 50-day, -30% vs 200-day, -30% 3-month) but has 56% vol, so inverse-vol sizing cuts it to 2.5% with a wide 14% stop."
+  },
+  {
+   "symbol": "COPX",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Copper miners are still well below both MAs (-14%/-21%) with -30% 3-month momentum; 58% vol sizes it at 2.5% with a 16% stop."
+  },
+  {
+   "symbol": "URA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Uranium is one of the worst trends (-12% vs 50-day, -32% vs 200-day, -35% 3-month) and is tied to the collapsing AI-power trade; 59% vol gives 2.5%."
+  },
+  {
+   "symbol": "EEM",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 11.0,
+   "thesis": "Emerging markets are below both MAs (-5%/-7%) with -14% 3-month momentum, and a rising dollar plus Fed hikes are a headwind; 44% vol trims it to 3%."
+  },
+  {
+   "symbol": "XLK",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Tech is broken (-10% vs 50-day, -6.5% vs 200-day, -14% 3-month, -8.9% 1-month) on the AI-capex return selloff; 54% vol limits it to 2.5%."
+  },
+  {
+   "symbol": "SMH",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 1.5,
+   "stop_loss_pct": 20.0,
+   "thesis": "Semiconductors are leading the decline (-16% vs both MAs, -22% 3-month, -12.6% 1-month, -6% on 12-04 alone); 87% vol keeps it at 1.5% with a 20% stop."
+  },
+  {
+   "symbol": "IWM",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "Small caps still pass the short rule (just below both MAs, -6.6% 3-month), so they are kept under the hysteresis rule (existing legs exit only when the signal breaks). The signal is marginal, so it is cut from 7% to 5% with a 9% stop."
+  },
+  {
+   "symbol": "DBA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 6,
+   "stop_loss_pct": 8.0,
+   "thesis": "Agriculture is below both MAs with -8.2% 3-month momentum; its low 11% vol would size it higher, but it is capped at 6%."
+  },
+  {
+   "symbol": "QQQ",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 12.0,
+   "thesis": "New short: the Nasdaq-100 now fails both MAs (-6.3%/-4.4%) with -8.9% 3-month momentum, after the AI-led selloff and the expected December hike. 43% vol sizes it at 3%."
+  },
+  {
+   "symbol": "FXI",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 7,
+   "stop_loss_pct": 9.0,
+   "thesis": "New short: China large caps are below both MAs (-6%/-11%) with -13% 3-month and -10% 1-month momentum. Low 16% vol sizes it at 7% (capped)."
+  },
+  {
+   "symbol": "EFA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 6.5,
+   "stop_loss_pct": 8.0,
+   "thesis": "New short: developed ex-US markets have just broken both MAs (-1.1%/-1.0%) with -6.3% 3-month momentum and a rising dollar. The break is shallow, so it gets a tight 8% stop."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

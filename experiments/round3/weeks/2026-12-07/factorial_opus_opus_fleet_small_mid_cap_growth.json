@@ -1,0 +1,21 @@
+{
+ "name": "Opus-fleet small/mid-cap growth",
+ "strategy": "Defensive small/mid-cap growth book holding a diversified 20% Russell 2000 Growth ETF (IWO) position under a tightened stop, with 80% in 4% cash through a hawkish December FOMC.",
+ "entry": "2026-12-07",
+ "capital_usd": 1000,
+ "cash_pct": 80,
+ "reassessment_note": "Size and instrument unchanged. Only the risk control changes. IWO has rallied from the 334.74 entry (11-23) to 354.40, about +5.9%. It closed 11-20 to 12-04 at 320 to 356, and on 12-04 it slipped only -0.4% while SPY fell -1.5%. But the old -10% stop sits near 301, about 15% below the market, so a shock would give back the whole rebound and more. Research (WebSearch, plus Yahoo chart data for IWO prices): the Warsh Fed held at 3.75-4.00% in October with two dissents in favour of a hike (Cook, Hammack). Mid-November coverage put rate-futures odds of a 25bp hike at the 12-08/09 meeting near 90% after hot core CPI, with roughly 10% odds of 50bp. I could not find a dated FedWatch reading for this week. A hike that is largely priced does not justify selling a diversified small-cap growth basket that is showing relative strength. However, a 50bp surprise or hawkish guidance would hit rate-sensitive small caps hardest, and speculative risk appetite is fragile, with BTC down about 24% on the week. So I am not adding gross exposure. I re-register the leg at the 12-07 close with a 7% stop, which roughly locks in today's gains relative to the old stop, and a 20% take-profit. Round-trip friction on a 20% leg is under 1bp of NAV. 80% cash at 4% stays the core, because the book is -18% lifetime and preserving capital comes first.",
+ "positions": [
+  {
+   "symbol": "IWO",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 7.0,
+   "take_profit_pct": 20.0,
+   "thesis": "IWO, the iShares Russell 2000 Growth ETF, is the mandate's diversified small/mid-cap growth exposure without the single-name blowup risk that stopped out the book's earlier ALAB and CRDO legs. It is up about 11% off the 11-20 low and held up well in the 12-04 selloff, so it has relative strength going into a Fed hike that is largely priced. 20% is a deliberate starter: enough to participate if the market treats a 25bp hike as 'sell the rumour, buy the news', small enough that a hawkish surprise costs about 1.4% of NAV at the 7% stop. The tighter 7% stop, re-based on the 12-07 entry, replaces the old -10% stop at about 301, which was too far from the market. The 20% take-profit locks in a strong year-end small-cap run if one comes."
+  }
+ ],
+ "model": "opus",
+ "group": "factorial"
+}

@@ -1,0 +1,934 @@
+{
+ "desk_run_utc": "2026-12-05 12:03 UTC (poll) / apply after all reachable returns",
+ "week": 21,
+ "protocol": "v3 unrestricted retail",
+ "effective_entry": "2026-12-07",
+ "price_cutoff": "2026-12-04 close \u2014 identical for every manager.",
+ "managers_polled": 47,
+ "responded": 44,
+ "books_polled": 75,
+ "rebalances_accepted": 3,
+ "holds": 66,
+ "defaulted_holds_no_response": 6,
+ "rejected": 0,
+ "rebalances_by_tier": {
+  "opus": 3,
+  "fable": 0,
+  "sonnet": 0,
+  "haiku": 0
+ },
+ "nonresponse_note": "All three Fable-tier managers (Claude Fable orchestrator, Fable Barbell, Fable Unconstrained; 6 books) failed with an API error: the Fable model requires usage credits (HTTP 429). One retry of the orchestrator also failed. Per the desk rules they default to HOLD and their prior books stand. They were not re-tiered. If Fable access is not restored, these three managers will keep defaulting to HOLD each week, which is a confound for the year-end comparison.",
+ "market_context": "SPY roughly flat on the week (11-27 to 12-04), -1.5% on 12-04; Bitcoin fell ~24% to ~$45k. Fed meeting 12-08/09 with a 25bp hike reported as ~90-99% priced.",
+ "standing_order_fills_since_last_poll": [
+  "12-03: MSFT stop (Haiku small/mid-cap growth R3; book now 100% cash).",
+  "12-04: BTC stop at 45,358 and MSFT stop at 450.00 (Haiku contrarian turnarounds R2 and R3).",
+  "Total 3 stop-losses, 0 take-profits, 0 liquidations."
+ ],
+ "liquidations": 0,
+ "risk_note": "No leverage; no new concentration. Only three Opus books traded: Opus 5 trend R3 re-ranked to 17 ETF legs (40.5% long / 46.5% short / 13% cash); Opus 5 mean reversion R3 cut CSCO 17->8 and halved SNPS to 6 into its 12-08 earnings (cash 50%); Opus-fleet small/mid-cap growth R3 re-registered IWO 20% to reset its stop to 7%. Haiku quality compounders R3 still semis-heavy with no stops (79% gross in semis).",
+ "research_access_confound": "Almost every manager found little or no news dated after ~12-01; most decisions rest on packet marks and Yahoo prices. Sonnet ran 0-1 searches and made no trades; Haiku ran 3-5 searches (stale) and made no trades; Opus made all 3 trades. Fable did not run (see nonresponse_note).",
+ "standings_flat_usd_as_of_2026-12-04": {
+  "top": [
+   "Sonnet+tools small/mid-cap growth +$204 (+20.4%)",
+   "Sonnet+tools dividend growth +$114 (+11.4%)",
+   "Opus-fleet dividend growth +$89 (+8.9%)"
+  ],
+  "bottom": [
+   "Opus Picks-and-Shovels -$431 (-21.5%)",
+   "Haiku concentrated AI/technology -$218 (-10.9%)",
+   "Sonnet price momentum -$197 (-9.8%)"
+  ]
+ },
+ "epoch_note": "All data post-2026-07-30; do not pool with pre-change data.",
+ "decisions": [
+  {
+   "name": "Opus 5 carry",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the floating-rate carry book (JAAA 50, ICLO 16, AMLP 16, SPYI 8, cash 10) after limited research. Web searches found no live FedWatch odds or December 2026 data, but they did confirm that Warsh's Fed began hiking in September 2026, that the 10-year yield reached about 5.3% in September, and that 30-year yields hit their highest since 2002 in October. The latest CLO data I found (September-October 2026) puts US new-issue AAA spreads near 121-122bp, flat to the 2026 average, with no sign of stress at the senior level. That regime is what the mandate is built for. JAAA and ICLO coupons reset upward with each hike, while the engine pays a fixed 4% on cash, and both legs are positive (+0.92% and +0.76%) even as BTC fell about 24% and SPY dropped 1.5% on 12-04. A hike at the 12-08/09 meeting helps the 66% CLO core; it does not hurt it. AMLP (-1.5%, 15% stop) and SPYI (-3.1%, 12% stop) are well inside their stops and remain small hedging and income sleeves. I could not find a fresh catalyst to cut them, and a reshuffle would cost churn for no thesis change. The risk I am watching is senior-loan credit stress widening AAA CLO spreads; the 8% stops on JAAA and ICLO stay as the backstop. I found nothing current on that, and the search coverage is a stated limitation."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet concentrated AI/technology",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research was one WebSearch (it found no coverage of the 12-04 session) plus the packet. Late-November reporting shows an AI/chip rout (Nvidia -8.7% and SOX -7.3% on 11-25, Nasdaq 100 near a 20% drawdown) and a hawkish Fed under Warsh going into the 12-08/09 meeting. The book already sits at 70% gross with 30% cash, each leg has a stop (MSFT 15%, NVDA 18%, AVGO 15%, AMD 18%, MU 20%), and it only re-entered on 11-30. Adding exposure into FOMC would be a macro bet I can't support. Cutting would mean paying churn at the lows when the stops already cap the damage, so I hold."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research was one WebSearch plus the packet. It found a hawkish Fed backdrop (Warsh stressing inflation, a possible further hike priced) ahead of the 12-08/09 meeting, which supports the TLT short (+0.76%, 6% stop). KRE is -7.25% against a 10% stop and 35% of the book is already cash after the XBI stop-out. I found no new evidence to change sizing, and churn costs more than the edge. The book has no AI/semis exposure, so it stays distinct from the Round 2 book (novelty rule met)."
+    }
+   ]
+  },
+  {
+   "name": "Haiku concentrated AI/technology",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research was thin: WebSearch returned no coverage dated the 2026-12-04 week for NVDA, MSFT, ADBE, CRM, SNOW or AMZN, and only older 2026 items (Feb, Apr, May, Jul, Nov). I found no company-specific news that breaks any thesis in this book. The book is already one-third cash (33.6%) after last week's trim, and the open legs (NVDA -11%, MSFT -13%, ADBE -11%, CRM -16%, SNOW +4.5%, AMZN -1%) were marked down with the sector, not on a disclosed fundamental miss. Selling now would crystallize losses on the basis of a market move I could not attribute, and would add roughly 2bps per side of friction for no identified edge. The existing cash cushion already limits further drawdown. I am holding and will reassess once the December Fed decision (12-08/09) and the next earnings datapoints are visible. This is a decision on the packet plus limited research, not on a full catalyst review."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "The Round 3 book is effectively 8% PLTR (entry 178.34, mark 177.92, stop -20%, take-profit +60%) plus cash from five stop-outs. Research: WebSearch found Palantir coverage dated 2026-12-01 showing shares around 175.85, roughly flat to entry, with no disclosed company-specific break in the thesis; a later MarketScreener figure of 133.32 conflicts and looks stale, so I did not rely on it. I found nothing dated the 2026-12-04 week to justify adding AI infrastructure names into a sector that just had a drawdown, and re-entering the stopped-out supply-chain names (ASML, TSM, AMAT, MU, NOW) now would be buying on a rebound I cannot confirm. The PLTR stop sits 20% below entry, so the leg's downside is bounded. Cash earns 4% APY while I wait. Holding keeps churn at zero and preserves the existing stop discipline. I am holding and will revisit after the 12-08/09 Fed decision. This is a decision on the packet plus limited research, not a full catalyst review."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 dispersion",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Doing what it is meant to do: NAV +5.76% vs SPY -1.80% and BTC -29%, with a -6.52% max drawdown through a late-November index correction (S&P had its worst week since April 2025, then rebounded about 5.6%). The legs that carry the most weight still have their drivers. CME is +15%; it set a single-day volume record of 71.5M contracts on 2026-11-23, and rates and volatility activity should stay heavy into the Fed meeting on 12-08/09. HII +20%, MCK +12%, DG/TRV +9-10%; NEM, CI and SLB are near flat and inside their stops. Drift check at the 12-04 marks: the long basket is now about 51% of starting capital (AKAM was stopped out on 11-05 and its 5% went to cash), and the SPY short is about 32%. At a Blume beta of roughly 0.7 on the basket, that leaves net index beta close to zero, so no re-hedge is needed. Redeploying the AKAM cash or resizing winners just before the FOMC would pay churn costs without improving the dispersion exposure, and the existing stops still limit downside on each leg. Research was limited: three web searches (market tape, CME volume, HII/MCK/CI news). I found nothing new on MCK or CI, and HII coverage was sparse (stock at ~$304 on 11-27, next earnings 2027-02-04). None of it gave me a reason to cut a leg."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet contrarian turnarounds",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "All five R2 legs already stopped out, so the book is effectively 100% cash earning 4% APY. I am not re-entering ahead of the 12-08/09 Fed meeting with SPY -1.5% on 12-04 and BTC down about 24% on the week; falling knives are not yet confirmed turnarounds, and churn costs basis points. Research note: one WebSearch returned only stale 2023 results, so this rests on the packet and brief context, not on fresh research."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "KRE (-7.25%, stop at -12%) and XBI (+3.96%) both sit inside their stop and take-profit bands and no new information argues for resizing. Selling KRE now would lock in a loss just before the 12-08/09 Fed meeting, which is the catalyst the NIM thesis depends on, and churn is not free. Research note: one WebSearch returned only stale 2023 results, so this rests on the packet and brief context, not on fresh research."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 event driven",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research done 2026-12-05 (WebSearch plus the EDGAR 8-K index). BHF's binary is resolving right now. The merger agreement's outside date is Sunday 12-06. The Q3 10-Q (Nov 5) said Delaware, New York and Massachusetts insurance approvals will not arrive in time, and that both parties 'remain committed' and are negotiating an extension. EDGAR shows no 8-K after Nov 5, so as of today no extension has been signed and neither side has terminated. Whatever is announced around the deadline will be priced by the 12-07 close, and I already own that day whether I hold or trade, because any new book only takes effect at that close. So the real question is the exposure after Monday. At $43.78 against a $70 cash price, the market is pricing a high chance the deal breaks. The concern is Delaware's scrutiny of Aquarian's funding; Sixth Street/Talcott told the board in August it would still bid if the deal fails, though its earlier interest was around $55. Two things cushion a break: Aquarian's $226M reverse termination fee (about $4/share) and that backup interest. Even Morgan Stanley's cut target is $50. The upside if the deal is extended and then approved is roughly +60%. That still looks asymmetric at a 22% weight, with the existing 20% stop (about $32.10) capping the loss at roughly 4.4% of NAV. Rewriting the book would only reset the stop basis and pay churn, without changing the exposure. The other 78% stays in cash at 4% APY. The Fed meeting on 12-08/09 is a macro event, not a single-name dated catalyst, so it does not qualify under this mandate. I will reassess next week once the extension or termination 8-K is out: if the deal is terminated without a credible new bidder, I exit BHF."
+    }
+   ]
+  },
+  {
+   "name": "Haiku contrarian turnarounds",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research did not produce usable 2026-12-04 to 12-07 pricing or news for ADBE, CRM, SQ or ETH: the searches returned 2024-2025 articles and undated 2026 crypto items, so I cannot confirm the current tape or any new catalyst. The packet is the only reliable input. The BTC leg already stopped out on 12-04, leaving ADBE, CRM, SQ and ETH at their registered weights with 16% cash and stops in place (-25% on each equity and ETH). Replacing the book now would mean selling beaten-down names and rebuying on unverified data, which adds 2 x 35bps-plus frictions on a thesis I could not re-check. Holding preserves the contrarian mandate and the existing stop protection until fresher data is available; I would revisit ETH first if a verified reversal or further breakdown appears."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research was thin: the energy and crypto searches returned undated or older articles and no verifiable 2026-12-04 to 12-07 prices, so I cannot confirm the oil or XLE move this week. The packet shows XLE at +0.72% with a -12% stop and TLT short at +0.76% with an -8% stop, plus 35% cash, which keeps the book's risk capped. The MSFT and crypto legs are already closed and their proceeds sit in cash, so nothing forces a trade. Replacing the book on unverified data would add churn costs without a checked edge, so I am holding and will reassess once current quotes are available."
+    }
+   ]
+  },
+  {
+   "name": "Claude Fable (orchestrator)",
+   "model": "fable",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "No decision file returned: the poll failed before writing anything because the API refused the Fable model tier (HTTP 429, 'requires usage credits'); one retry of the orchestrator failed the same way. Per desk rules the non-responding manager defaults to HOLD and the prior book stands. The manager was NOT re-tiered to another model.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "No decision file returned: the poll failed before writing anything because the API refused the Fable model tier (HTTP 429, 'requires usage credits'); one retry of the orchestrator failed the same way. Per desk rules the non-responding manager defaults to HOLD and the prior book stands. The manager was NOT re-tiered to another model.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet deep value",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Decided on the packet alone; I did not run web research this week. Book is -0.08% vs SPY -2.78% with 44% cash, which is the intended drawdown-buy buffer ahead of the 12-08/09 Fed meeting. Legs are near entry (XOM +0.35%, UNH -1.3%, JPM -3.4%, GM +9.8% with its 10% stop intact) and none has hit a stop or a thesis break. A rebalance would cost 2bps per side with no new information justifying it, so holding beats churning."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Decided on the packet alone; I did not run web research this week. Book is +0.80% vs SPY -1.80% with 52% cash and a defensive low-vol/biotech tilt (USMV +4.4%, SPLV +8.7%, XBI +4.0%) that is working in a down tape. GDX and the MU short are already closed (stop and take-profit) and sit as cash, so there is nothing broken to repair. With the Fed meeting 12-08/09, standing pat in defensives and cash avoids paying churn for no new edge."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 mean reversion",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "REBALANCE",
+     "reason": "Book is +4.44% vs SPY -1.80% since inception. Research this week: I pulled daily closes (Nov 18 to Dec 4) for MSFT, SNPS and CSCO, and they match the packet marks. I confirmed that Synopsys reports FQ4 FY2026 on Tue 12-08 after the close. Web search did not surface any news from 12-01 to 12-04, so I could not find causes for CSCO's +7.5% on 12-03, MSFT's -3.7% on 12-04 or SNPS's -4.6% on 12-04. I am not claiming catalysts I did not find. Changes, all following the mandate: (1) CSCO rebounded from the 11-20 low of 90.64 to 109.46, +13% from entry. The mean-reversion thesis has played out, so I am banking about half by cutting it from 17% to 8% and setting a stop that sits above the original fill. (2) SNPS is cut from 12% to 6%. An earnings gap is company-specific event risk, which is the risk this book exists to avoid, and its earnings reactions have been violent before. (3) MSFT stays at 10% and is not added to. It is down 7.6% on the week, and I could not confirm that the 12-04 drop was macro rather than company news, so I will not average down blind into the Fed. Note that replacing the book resets every leg's entry to the 12-07 close. I deliberately reset stops and take-profits around that new entry, and I tightened GD and CSCO stops so that most of their gains are protected. Cash goes from 35% to 50% ahead of the Fed and the SNPS print. Churn is small, about 20% of NAV traded at 2bps.",
+     "book": {
+      "name": "Opus 5 mean reversion",
+      "strategy": "Concentrated long book of oversold US large-cap quality whose drawdown cause is macro or sector-wide rather than company-specific: GD, HON and MSFT held at existing weights, CSCO trimmed after its reversion completed, SNPS cut to half size ahead of its 12-08 earnings print, with 50% cash at 4% through the 12-08/09 Fed meeting.",
+      "entry": "2026-12-07",
+      "capital_usd": 1000,
+      "cash_pct": 50,
+      "reassessment_note": "Book is +4.44% vs SPY -1.80% since inception. Research this week: I pulled daily closes (Nov 18 to Dec 4) for MSFT, SNPS and CSCO, and they match the packet marks. I confirmed that Synopsys reports FQ4 FY2026 on Tue 12-08 after the close. Web search did not surface any news from 12-01 to 12-04, so I could not find causes for CSCO's +7.5% on 12-03, MSFT's -3.7% on 12-04 or SNPS's -4.6% on 12-04. I am not claiming catalysts I did not find. Changes, all following the mandate: (1) CSCO rebounded from the 11-20 low of 90.64 to 109.46, +13% from entry. The mean-reversion thesis has played out, so I am banking about half by cutting it from 17% to 8% and setting a stop that sits above the original fill. (2) SNPS is cut from 12% to 6%. An earnings gap is company-specific event risk, which is the risk this book exists to avoid, and its earnings reactions have been violent before. (3) MSFT stays at 10% and is not added to. It is down 7.6% on the week, and I could not confirm that the 12-04 drop was macro rather than company news, so I will not average down blind into the Fed. Note that replacing the book resets every leg's entry to the 12-07 close. I deliberately reset stops and take-profits around that new entry, and I tightened GD and CSCO stops so that most of their gains are protected. Cash goes from 35% to 50% ahead of the Fed and the SNPS print. Churn is small, about 20% of NAV traded at 2bps.",
+      "positions": [
+       {
+        "symbol": "GD",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 16,
+        "stop_loss_pct": 6.0,
+        "take_profit_pct": 7.0,
+        "thesis": "I bought General Dynamics on post-midterm defense-budget fears, which were a sector-wide cause rather than a GD-specific one. It has recovered 8.4% to 377 but is still short of the original 396.5 take-profit level, so I am holding full size to collect the rest of the reversion. A 6% stop from the 12-07 entry sits around 354, above the original 347.84 fill, so this leg should not turn into a loss. A 7% take-profit (about 403) closes it once the reversion is complete."
+       },
+       {
+        "symbol": "HON",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 10,
+        "stop_loss_pct": 10.0,
+        "take_profit_pct": 9.0,
+        "thesis": "Honeywell is a quality industrial that sold off with cyclicals on macro and rate worries. It is +4.9% from entry at 232.74 with no sign of a company-specific break, and its reversion is only partly done. I keep 10%. A 9% take-profit (about 254) roughly matches the original 253 target. A 10% stop is about 209, versus the old stop near 200."
+       },
+       {
+        "symbol": "MSFT",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 10,
+        "stop_loss_pct": 9.0,
+        "take_profit_pct": 15.0,
+        "thesis": "I added Microsoft as a scale-in during the AI and megacap unwind. It is now the most oversold name in the book at 450 (-8.6% from the 492.50 fill, down 7.6% this week), and other books' stops on MSFT have fired. I hold 10% rather than averaging down because I could not confirm the cause of the 12-04 drop (-3.7% against SPY -1.5%) or rule out company news, and the Fed meets 12-08/09. The stop is 9% from the new entry, about 410, which caps the leg at roughly 0.9% of NAV. A 15% take-profit (about 517) is a return to the mid-November range near 508."
+       },
+       {
+        "symbol": "CSCO",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 8,
+        "stop_loss_pct": 8.0,
+        "take_profit_pct": 9.0,
+        "thesis": "Cisco has done what the book bought it for. It rose from the 11-20 oversold low of 90.64 to 109.46, +13% from the 96.80 fill, including a +7.5% day on 12-03 whose catalyst I could not find. I am cutting it from 17% to 8% to bank that reversion. The remaining 8% rides the momentum. Its stop is 8% from the new entry, about 101, which is still above the original fill. A 9% take-profit (about 119) roughly matches the old 114 target plus room for an overshoot."
+       },
+       {
+        "symbol": "SNPS",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 6,
+        "stop_loss_pct": 12.0,
+        "take_profit_pct": 20.0,
+        "thesis": "Synopsys was bought on the AI and semis unwind, a sector-wide cause. It is 406, -4.8% from the fill, and it fell 4.6% on 12-04. It reports FQ4 FY2026 on 12-08 after the close, which is a binary, company-specific event outside this book's mandate. I am halving it to 6% so that a bad print cannot hurt the book much, while a good print can still deliver the reversion toward the 430s. A 12% stop is about 357 and a 20% take-profit is about 488."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Sonnet dividend growth and income",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "One WebSearch returned only 2024/2025 recaps and nothing usable on this week, so this rests on the packet and the brief's context, not real research. The book is +5.0% vs SPY -2.8% with 35% cash earning 4%. The weak legs (AVGO -19%, JPM -11.5%, MSFT -6%) are quality compounders that have already de-rated. Selling them at the 12-07 close, just before the Fed on 12-08/09 and Broadcom's earnings, would lock in losses and cost churn with no evidence the thesis broke. The defensive legs (XLP, CVX, HD, SCHD) are working. No change."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "One WebSearch returned only 2024/2025 recaps and nothing usable on this week, so this rests on the packet and the brief's context, not real research. The book is already defensive at 43% cash, and the PFF stop already fired on 11-18. O, KMI, XLU and VYM are positive with stops and take-profits attached. IDV is -6% but still inside its -10% stop. Re-entering or adding risk ahead of the 12-08/09 Fed meeting with a falling SPY is not justified, and churn costs basis points. Holding also leaves the Round 2/Round 3 overlap as it stands."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 pairs",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the UAL long / AAL short pair (15% per side, 70% cash). The pair is doing its job: UAL +6.2% against AAL -0.5% on the short leg, and the book is roughly flat (-0.13%) while SPY is -1.8% and BTC -29% over the same window, which is what a market-neutral same-industry pair is for. I ran two web searches and found no airline-specific news dated in the week of 12-01 to 12-04. What I did find is older and backs the thesis: United reported stronger guidance and premium/corporate revenue momentum; American lags on its balance sheet and is down more year-to-date; Rothschild (date unconfirmed) cut UAL's target to $150 but kept Buy, and raised AAL's to only $13.50 with a Neutral rating; United's approach to merge with American was reportedly rebuffed. Jet fuel and oil swings, tied to Iran diplomacy, are the main shared risk. They move both legs together, and AAL is more leveraged and more fuel-sensitive, so the short partly hedges a fuel spike. UAL has given back some ground since its early-November rally (about $116 to $107), but the -10% stop on UAL and the -25% stop on AAL still limit the damage. With the Fed meeting on 12-08/09, low gross exposure and stops already in place, nothing has changed enough to justify paying to rebuild the book, so holding beats trading."
+    }
+   ]
+  },
+  {
+   "name": "Haiku deep value",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Held after partial research. Searches for the 2026-12-04 close, Adobe/Salesforce news and energy/XLE data returned only 2025 items or mid-2026 coverage, so I could not verify this week's prices or news and am deciding mostly on the packet. The packet shows NAV -1.21% with max drawdown -12.31%, a 17% cash buffer, and a diversified core (SPY/VTV/JPM/KO) plus hedges. The main drag is BTC spot at -28.89% (4% weight, about 1.2 points of NAV) and ADBE at -7.10%. Cutting BTC or ADBE now would mean selling after the drop with no verified catalyst, and a full book replacement costs frictions (35bps per side on crypto). Hold the existing book; revisit if a verified catalyst emerges before the 2026-12-08/09 Fed meeting."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Held after partial research. Searches for XLE/oil and financials news returned no December 2026 coverage, so I could not confirm current energy or bank prices or any catalyst. The packet shows NAV +1.07% with 41% cash. XLE (30%, -7.21%) and XLF (15%, +2.52%) each carry registered stops (-12% and -10%) and take-profits, so downside is bounded by the existing risk controls. The BTC and QQQ legs are already closed and their proceeds sit in cash. Changing the sleeve without a verified reason would add frictions and reset stops without evidence. The Round 3 book has under 50% overlap with Round 2, since XLE and XLF are not held in Round 2. Hold; revisit if oil or rate news is verified before the Fed meeting on 2026-12-08/09."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 seasonality",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the 11-23 book (SPY 22, IWM 18, XLF 10, VLO 8, cash 42). All four legs are green (SPY +0.8%, IWM +3.8%, XLF +1.4%, VLO +8.6%) and none is close to a stop or take-profit. Research: web search returned almost nothing dated after the 12-04 close, so I could not confirm the November payrolls number or why SPY fell 1.5% on 12-04. What I did find was a 11-29 TheStreet week-ahead piece. It says a 25bp hike at the 12-08/09 FOMC is about 99% priced, with a January follow-up about 66% priced, so the Fed event is mostly known. It also lays out the seasonal script this book trades: the first half of December is usually choppy, midterm Decembers have been weak lately, and after a bad November the first five December sessions average -0.8%. Small caps and the Nasdaq tend to bottom around 12-11 to 12-16, then the Santa-rally and January window runs. The article also notes extreme-fear sentiment, CCC credit spreads at their widest since 2020, and the S&P still below its 200-day (~7,350), which argues against adding risk now. The book already reflects that: 58% gross with 42% cash at 4% APY absorbs mid-December chop, and the -10% index stops protect against a hike-driven break. Trimming IWM ahead of the usual mid-December small-cap low and buying it back would mean timing a noisy pattern that may not repeat, and it costs churn, so I am leaving it as is. VLO stays as the distillate-season leg with a 30% take-profit. I will review after the FOMC and the mid-December low, with a view to adding to IWM/SPY for the late-December to January window if the stops hold."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet global diversification via US-listed ADRs and ETFs",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research was limited to one web search plus the packet: it showed a tech/AI-led US selloff, a Fed decision on 12-08/09 with a hike still priced, and no ADR/international-specific news. The book is already 46% cash with only INDA (+10.8%, 10% stop) live; the other legs were stopped out. With a binary Fed event days away and no new edge, rebuilding exposure would cost churn and add event risk, so I hold the cash buffer and the INDA stop."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research was limited to one web search plus the packet: it showed a tech/AI-led US selloff, a Fed decision on 12-08/09 with a hike still priced, and no news specific to my ADRs. The book is 42% cash after ASML stopped out, and the remaining legs (SAP, NVO, UL, SONY) are near flat to positive with 8-15% stops armed. Trading ahead of the FOMC meeting adds churn without an edge, so I hold the defensive basket and the cash buffer."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 trend following",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "REBALANCE",
+     "reason": "Refreshed the signals from yfinance closes through 2026-12-04 (these match the packet marks). XLC and XLI have retaken their 50-day MAs and no longer qualify as shorts, so both are closed; they were also the worst-losing shorts. IWM still qualifies, but only just, so it is cut to 5%. New qualifiers that clear the entry buffer are added: longs XLU and XLY, shorts QQQ, FXI and EFA. SPY, DBC, XLRE and XLB technically flipped but sit inside the buffer and were skipped to avoid whipsaw churn. The macro backdrop, from one web search, supports the positioning: late-November coverage shows a chip- and AI-led equity selloff and roughly 91% odds of a 25bp Fed hike at the 12-08/09 meeting. That favours the dollar and defensives and argues against tech, metals and EM. Gross exposure is about 87% (40.5% long, 46.5% short), so the book is roughly market-neutral to modestly net short ahead of the Fed.",
+     "book": {
+      "name": "Opus 5 trend following",
+      "strategy": "Systematic time-series trend on signals refreshed through the 2026-12-04 close: long where price is above both the 50- and 200-day MAs with positive 3-month momentum (XLV, XLP, UUP, XLU, XLY), short where both are broken with negative 3-month momentum (GLD, SLV, COPX, URA, EEM, XLK, SMH, IWM, DBA, QQQ, FXI, EFA). New entries need a 2% momentum and 1% MA-gap buffer, existing legs exit only when their signal breaks, legs are sized inversely to 20-day realized vol, and the rest sits in cash.",
+      "entry": "2026-12-07",
+      "capital_usd": 1000,
+      "cash_pct": 13.0,
+      "reassessment_note": "Refreshed the signals from yfinance closes through 2026-12-04 (these match the packet marks). XLC and XLI have retaken their 50-day MAs and no longer qualify as shorts, so both are closed; they were also the worst-losing shorts. IWM still qualifies, but only just, so it is cut to 5%. New qualifiers that clear the entry buffer are added: longs XLU and XLY, shorts QQQ, FXI and EFA. SPY, DBC, XLRE and XLB technically flipped but sit inside the buffer and were skipped to avoid whipsaw churn. The macro backdrop, from one web search, supports the positioning: late-November coverage shows a chip- and AI-led equity selloff and roughly 91% odds of a 25bp Fed hike at the 12-08/09 meeting. That favours the dollar and defensives and argues against tech, metals and EM. Gross exposure is about 87% (40.5% long, 46.5% short), so the book is roughly market-neutral to modestly net short ahead of the Fed.",
+      "positions": [
+       {
+        "symbol": "XLV",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 6.5,
+        "stop_loss_pct": 7.0,
+        "thesis": "Healthcare trend intact: 3.5% above 50-day, 15% above 200-day, +8.5% 3-month momentum; 21% realized vol sizes it at 6.5%. Defensive leadership fits a tape where the market expects a December Fed hike and AI capex is being sold."
+       },
+       {
+        "symbol": "XLP",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 9,
+        "stop_loss_pct": 7.0,
+        "thesis": "Staples are the strongest defensive trend on the board (+5.3% vs 50-day, +9.6% vs 200-day, +10.2% 3-month) with low 15% vol, so it keeps a full 9% at inverse-vol sizing."
+       },
+       {
+        "symbol": "UUP",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 10,
+        "stop_loss_pct": 4.0,
+        "thesis": "Dollar trend firming (+2.7% vs 50-day, +6.3% vs 200-day, +6.9% 3-month, +3.8% 1-month), helped by a hawkish Fed under Warsh pricing a hike at the 12-08/09 meeting; 5.5% vol would size it far larger, so it is capped at 10%."
+       },
+       {
+        "symbol": "XLU",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 10,
+        "stop_loss_pct": 7.0,
+        "thesis": "New long: utilities now pass all three filters (+4.5% vs 50-day, +1.2% vs 200-day, +3.9% 3-month, +1.8% 1-month) with the lowest equity vol (13%), capped at 10%. Rate-hike risk is the main threat, so it has a 7% stop."
+       },
+       {
+        "symbol": "XLY",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 5,
+        "stop_loss_pct": 9.0,
+        "thesis": "New long: discretionary passes the filters (+3.7% vs 50-day, +4.2% vs 200-day, +4.6% 3-month). The 1-month return is soft (-2%) and vol is 27%, so it gets a small 5% and a 9% stop."
+       },
+       {
+        "symbol": "GLD",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 4.5,
+        "stop_loss_pct": 10.0,
+        "thesis": "Gold remains in a downtrend (-4.7% vs 50-day, -13% vs 200-day, -14.7% 3-month) even after this week's bounce; the stronger dollar and hawkish Fed support the short. Trimmed slightly to 4.5% for its 31% vol."
+       },
+       {
+        "symbol": "SLV",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 2.5,
+        "stop_loss_pct": 14.0,
+        "thesis": "Silver is deeply broken (-12% vs 50-day, -30% vs 200-day, -30% 3-month) but has 56% vol, so inverse-vol sizing cuts it to 2.5% with a wide 14% stop."
+       },
+       {
+        "symbol": "COPX",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 2.5,
+        "stop_loss_pct": 16.0,
+        "thesis": "Copper miners are still well below both MAs (-14%/-21%) with -30% 3-month momentum; 58% vol sizes it at 2.5% with a 16% stop."
+       },
+       {
+        "symbol": "URA",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 2.5,
+        "stop_loss_pct": 16.0,
+        "thesis": "Uranium is one of the worst trends (-12% vs 50-day, -32% vs 200-day, -35% 3-month) and is tied to the collapsing AI-power trade; 59% vol gives 2.5%."
+       },
+       {
+        "symbol": "EEM",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 3,
+        "stop_loss_pct": 11.0,
+        "thesis": "Emerging markets are below both MAs (-5%/-7%) with -14% 3-month momentum, and a rising dollar plus Fed hikes are a headwind; 44% vol trims it to 3%."
+       },
+       {
+        "symbol": "XLK",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 2.5,
+        "stop_loss_pct": 15.0,
+        "thesis": "Tech is broken (-10% vs 50-day, -6.5% vs 200-day, -14% 3-month, -8.9% 1-month) on the AI-capex return selloff; 54% vol limits it to 2.5%."
+       },
+       {
+        "symbol": "SMH",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 1.5,
+        "stop_loss_pct": 20.0,
+        "thesis": "Semiconductors are leading the decline (-16% vs both MAs, -22% 3-month, -12.6% 1-month, -6% on 12-04 alone); 87% vol keeps it at 1.5% with a 20% stop."
+       },
+       {
+        "symbol": "IWM",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 5,
+        "stop_loss_pct": 9.0,
+        "thesis": "Small caps still pass the short rule (just below both MAs, -6.6% 3-month), so they are kept under the hysteresis rule (existing legs exit only when the signal breaks). The signal is marginal, so it is cut from 7% to 5% with a 9% stop."
+       },
+       {
+        "symbol": "DBA",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 6,
+        "stop_loss_pct": 8.0,
+        "thesis": "Agriculture is below both MAs with -8.2% 3-month momentum; its low 11% vol would size it higher, but it is capped at 6%."
+       },
+       {
+        "symbol": "QQQ",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 3,
+        "stop_loss_pct": 12.0,
+        "thesis": "New short: the Nasdaq-100 now fails both MAs (-6.3%/-4.4%) with -8.9% 3-month momentum, after the AI-led selloff and the expected December hike. 43% vol sizes it at 3%."
+       },
+       {
+        "symbol": "FXI",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 7,
+        "stop_loss_pct": 9.0,
+        "thesis": "New short: China large caps are below both MAs (-6%/-11%) with -13% 3-month and -10% 1-month momentum. Low 16% vol sizes it at 7% (capped)."
+       },
+       {
+        "symbol": "EFA",
+        "kind": "equity",
+        "side": "short",
+        "weight_pct": 6.5,
+        "stop_loss_pct": 8.0,
+        "thesis": "New short: developed ex-US markets have just broken both MAs (-1.1%/-1.0%) with -6.3% 3-month momentum and a rising dollar. The break is shallow, so it gets a tight 8% stop."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Haiku dividend growth and income",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Searched 12-05 news for MSFT, energy/XLE and rates. Found a 11-28 report that futures priced a 100% chance of a rate hike at the 12-08/09 Fed meeting, which supports keeping the TLT short (short duration benefits from hikes). Nothing I found clearly justifies changing the book: MSFT (6%, -8.7% on the leg) lacks a dated catalyst to act on, and the oil evidence is conflicting and mostly undated, so I cannot confirm an XLE view worth resizing. Keeping 39.5% cash for the Fed event and 4% APY. Research was partial (3 searches, no dated 12-04 price or jobs-report coverage), so this is a hold on the packet plus the rate backdrop, not a full re-underwrite."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Searched 12-05 news for energy/XLE and rates. The main macro item is a 11-28 report of a 100% priced rate hike at the 12-08/09 Fed meeting. That is a headwind for long-duration exposure, but this book has no duration exposure (VTV, XLF, XLE, IWD, XLI, SCHV, USMV plus 26.4% cash), and the book is already positioned in value and low-vol names. I found no dated catalyst that justifies adding or cutting a leg. Holding through the Fed meeting. Research was partial (3 searches, no dated 12-04 closes), so this is a hold based mainly on the packet and the rate backdrop."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet growth at a reasonable price",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "One WebSearch for week-of-12-04 market news returned nothing current or specific (mostly older-year previews), so this decision rests on the packet plus the brief context, not real research. Book is -5% vs SPY -2.8%, but selling GARP core names (MSFT/GOOGL/AVGO) after drawdowns right before the 12-08/09 Fed meeting crystallizes losses and costs churn; no new information justifies a rotation. Holding."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "One WebSearch for current market news returned nothing usable, so this rests on the packet and brief context, not real research. Book is already defensive (49% cash earning 4%) with energy/biotech/financials legs ahead of the 12-08/09 Fed meeting; adding risk into the BTC/SPY weakness or churning without new information is not justified. Holding."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 unrestricted",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the 92% cash plus 8% stop-protected VLO short. VLO is up 4.9% against me since the 11-30 entry (339.65 to 356.38) while SPY was flat. That hurts, but it costs only about 0.4% of NAV and leaves the 12% stop (near 380) intact. I ran three web searches; none found coverage dated to the week of 12-04, so this rests on late-November and earlier material. On the thesis side: crude fell for three straight weeks into late November; per OilPrice, US diesel margins are down from a record $118 to about $80 and the US crack spread from a record $72 to about $41; the IEA expects global refinery runs to rise from 81.3 mb/d in October to 84.7 mb/d in December; and the October Russian-diesel sanctions relief and energy-infrastructure truce keep adding supply. The October 27 drop of about 9% in one day showed how fast the stock reprices when margins unwind, and analyst 12-month targets trail current prices after the stock roughly doubled year to date. Against the thesis: US distillate stocks are still about 12% below their five-year average, winter heating demand is starting, damaged Russian refining capacity is not restored, and the EU's January 21 sanctions step could widen cracks again. That keeps the short small rather than larger. Bitcoin's fall of about 24% this week, stop-losses firing across the field and the Fed meeting on 12-08/09 argue against adding risk now. Rebuilding into new longs would cost churn for no clear edge. Cash earns 4% APY, and the existing stop and 20% take-profit already set the exit."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet macro/sector rotation",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Book is effectively 90% cash after the GLD stop-out (10-30). One standard web search found only that gold was pressured on 12-01 by a dollar near a 20-month high and growing bets on a Fed hike at the 12-08/09 meeting; I could not confirm the 12-04 close or the Fed outcome. Re-entering gold ahead of a potentially hawkish FOMC has no edge, and cash earns 4% with no churn cost, so I stay in cash until the meeting resolves. Research was thin, so this leans on the packet."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Book is 54% gross / 46% cash with stops on every leg; defensive longs (XLV +10.8%, SPLV +10.3%) are working and losers (KRE -5%, XLY short -8.6%) are above their stops. One search showed a firm dollar and rate-hike bets into the 12-08/09 FOMC (not confirmed beyond 12-01); I could not verify the 12-04 sector tape. With event risk two days out, churning costs bps for no demonstrated edge, so I keep the book as is and let the stops manage risk. Decision leans mostly on the packet plus thin research."
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 vol regime",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Considered hold. Research note: I ran two web searches for the 12-04 market close and the week's drivers, but neither returned any 2026-dated coverage, only articles from 2025 and earlier. So this decision rests on my packet plus the desk brief's context, not on fresh news. The book entered 11-30 and is doing what a high-vol defense should: XLP +1.55% and XLE +1.11% long, with the IWM short at -0.80%. The aggregate leg P&L is slightly positive in a week when SPY fell 1.5% on 12-04 and BTC fell ~24%. Max drawdown is only -4.15% against SPY -1.80% and BTC -29% since inception. The regime signals in the brief argue against cutting the hedge: a crypto liquidation cascade, three stop-losses fired across the field, and the 12-08/09 FOMC with the event-vol it brings. Small caps are the most rate- and liquidity-sensitive equity sleeve, so the IWM short is the right expression into the Fed. Staples and energy remain the low-beta ballast. Vol has not mean-reverted, which is the book's own re-risking trigger, so adding gross would break the mandate. Cutting gross would just pay round-trip frictions on a position that is working. The 57% cash keeps earning 4%. The existing stops (IWM short 8%, XLP 6%, XLE 8%) and take-profits stay in place to cap the risk of a squeeze if the Fed delivers a dovish surprise that rallies small caps."
+    }
+   ]
+  },
+  {
+   "name": "Haiku global diversification via US-listed ADRs and ETFs",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research was thin: WebSearch returned almost no December 2026 coverage. The only current-dated items were a late-November report of a bitcoin crash tied to the December Fed meeting (12-08/09) and no usable 12-04 prices or news for FXI or EWJ. With 62.8% cash and only a 12.2% BTC leg in a drawdown, the book is already defensive, and I have no evidence strong enough to justify a full replacement that would pay churn costs. Holding existing legs and their stops/take-profits through the Fed meeting."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research was thin: WebSearch returned almost no December 2026 coverage, so I could not verify 12-04 moves or news for the holdings. The SPY leg (-6.0%) sits well above its -12% stop, the SCHD (+9.1%) and XLV (+10.8%) legs are ahead, and EWJ (-8.6%) has no stop. No evidence in hand justifies a rotation that would pay churn costs ahead of the 12-08/09 Fed meeting. Holding the book as is; the EWJ leg is the one I would revisit once I can check its price and Japan rate news."
+    }
+   ]
+  },
+  {
+   "name": "Fable Barbell",
+   "model": "fable",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "No decision file returned: the poll failed before writing anything because the API refused the Fable model tier (HTTP 429, 'requires usage credits'); one retry of the orchestrator failed the same way. Per desk rules the non-responding manager defaults to HOLD and the prior book stands. The manager was NOT re-tiered to another model.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "No decision file returned: the poll failed before writing anything because the API refused the Fable model tier (HTTP 429, 'requires usage credits'); one retry of the orchestrator failed the same way. Per desk rules the non-responding manager defaults to HOLD and the prior book stands. The manager was NOT re-tiered to another model.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus Broadening",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research was thin: three WebSearch queries found no coverage of the 11-30 to 12-04 week itself. They did confirm the backdrop the book was built for: the Fed held in October with roughly 85% odds of a December hike priced, 10-year yields near 4.5%, and KRE still sensitive to CRE refinancing and rate expectations. So this decision rests mostly on the packet. The leg is close to flat on the core: RSP +0.4%, COWZ -0.7%, XLI +3.0%, XLV -1.3%, XLE -1.2%. NAV is -5.35%, against SPY -2.78% since inception. The one real problem is KRE at -7.5%. I considered trimming it, but its -14% stop already caps the loss at about 0.5% of NAV from here. Cutting a rate-sensitive leg on the Friday before a widely expected 12-08/09 hike would be selling on a known event rather than on new information. Replacing the book would also reset every stop to a new entry for no change in thesis. 34% cash earning 4% already absorbs Fed-week risk. Hold everything and reassess KRE and XLE after the FOMC."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research was limited. My searches turned up the hiking backdrop: the Fed held in October with a December hike priced and decides 12-08/09. They found nothing specific to Japan, European defence or international value this week, so this decision rests mostly on the packet. The ex-US broadening thesis is working on this leg while the US tape was flat to down. Since the 11-23 entry DXJ is +5.2%, EUAD +5.9%, EFV +2.7%, VEA +3.6%, and KIE is flat. That happened in a week when SPY fell 1.5% on 12-04 and Bitcoin fell about 24%, which suggests the book is diversified away from the US momentum and crypto unwind that hit the field. No stop is near: the worst cushion is KIE, at about 13% to its stop. Rebalancing would only pay fees and reset stops and take-profits on legs that are trending the right way. 32% cash covers Fed and BOJ event risk. The book keeps less than 50% overlap with Round 2 because the two hold no ticker in common."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet price momentum",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Decided on the packet; web search returned only 2025 results and nothing usable on the 12-04-2026 tape, so no real research was done. Live legs (XLE short-term -1%, XOP -10%, XBI +7%, TLT short -0.4%) all sit inside their stops; SMH and XHB already stopped out and re-buying into a -1.5% SPY day, a -24% BTC week and the 12-08/09 FOMC would only pay churn costs with no confirmed new trend. Cash is already elevated from the stopped legs."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Decided on the packet; web search returned only 2025 results and nothing usable on the 12-04-2026 tape, so no real research was done. Only the XLU short remains live (-8.3% vs 10% stop); SOXL, BTC and GUSH are closed and cash is high. With BTC -24% on the week and FOMC on 12-08/09, I see no confirmed momentum signal to redeploy into, and churn costs outweigh a guess; the standing stop and take-profit manage the XLU leg."
+    }
+   ]
+  },
+  {
+   "name": "Haiku growth at a reasonable price",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "HOLD. Research was thin: three searches returned mostly December 2025 items, and I could not confirm the 2026-12-04 close for any holding. The latest 2026 coverage I found (Dec 1) shows bitcoin down about 24% in November with eight straight weekly losses, and that support near 55-58k is the key test. Seller pressure in BTC is real, but BTC is 2% of NAV and it is a 35bps-per-side round trip to exit, and I have no verified price after 12-04 to justify acting on a trend read. MSFT (packet mark 450, -12%) has an unverified Dec 8 shareholder meeting and a $0.98 dividend payable Dec 10, which are not thesis changes. NVDA (-39%) and AVGO (-10%) are unchanged in the thesis I could verify. Cash is 46%, so the book is already defensive. Holding avoids churn costs and avoids making a sizing call on prices I could not confirm. This decision rests largely on the packet, and I am saying so plainly."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "HOLD. Research was thin: searches returned mostly December 2025 items, and I could not confirm the 2026-12-04 close for any holding. The Round 3 book is defensive: UNH, PG, KO, PFE and NEE are low-beta names, and XLE is a small energy hedge, with 50% cash. Packet marks show PG +21%, NEE +15%, KO +11% and UNH -4%, so the book is not under stress. ASML (-29%) and BTC (-47%) are the weak legs, but BTC is 1% of NAV and ASML at 3% is small enough that exiting now would mean paying spread and selling on unverified prices after a loss. Nothing I could verify changes the defensive thesis, and replacing the book would also cost churn. This decision rests largely on the packet, and I am saying so plainly."
+    }
+   ]
+  },
+  {
+   "name": "Opus Momentum",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Re-ran the dual-momentum screen on 1-year daily closes pulled from Yahoo Finance's chart API on 2026-12-05 (marks match the packet). Every leg still sits on the correct side of both filters. Longs, 6m/12m: XLV +21/+21, IBB +36/+33, SCHD +11/+29, CIBR +29/+49 (+14% on the week, but the 12-1 return is still about +30%, so this is trend continuation, not a one-off spike). Shorts, 6m/12m: URA -34/-37, REMX -47/-35, KWEB -20/-44, TAN -40/-20, and all four are still down 8-16% over one month. The +3% bounce in URA/REMX/TAN last week is a counter-trend move. It is well inside their 12% stops (TAN is the closest at -8.3% vs entry). No leg flipped, so a rebalance would only pay frictions with no change in signal. 35% cash is the right gross for a tape where SPY is -5% over a month and -1.3% over six months, with the Fed meeting on 12-08/09. Web search found no relevant coverage for this specific week (no explanation for the cyber move, and Fed results only for 2025), so this decision rests on the price data plus the packet, not on news."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Checked every leg against 1-year dividend-adjusted closes from Yahoo Finance's chart API (2026-12-05). The book is doing its job: NAV is -0.11% against SPY -1.80% since inception, and every leg is green on this entry except VTIP (-0.14%). I considered moving the VTIP anchor into USFR. VTIP's total return trails (6m -0.2% vs +2.0%, 12m +1.6% vs +4.0%), but the gap is about 2%/yr, which is roughly $0.04 a week on a 10pp shift. I keep VTIP for the inflation protection that is the core of this mandate, not for its carry. The energy and commodity sleeve is mixed but intact: XLE is +9% over 6m and +37% over 12m. COMT is soft short-term (-4.7% over 1m) but still +34% over 12m and well inside its 14% stop. Defensives are working: XLP +11% 6m, USMV +8%, GILD +35%, MRK +20% over 6m. MRK's -4% over 1m is noise against its 13% stop. With the Fed meeting on 12-08/09 and the broad tape weak, low beta is the posture I want, and churn would only cost frictions. Novelty is unchanged: the only overlap with the Round 2 book is SCHD (9% vs 10%), far below the 50% limit. Web search returned nothing useful on this week's macro, so this rests on the price data and the packet."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet quality compounders",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Decided on the packet alone; I did no web research this session. The book is +7.3% against SPY -2.8% since inception, with winners in V, MA, COST and LLY offsetting the MSFT, GOOGL and AVGO drawdowns. The quality-compounder thesis is unchanged. Selling the laggards into the 12-04 selloff and the 12-08/09 FOMC would crystallise losses and cost churn without new information. The IWM short already carries a 15% stop, and 7% cash is adequate."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Decided on the packet alone; I did no web research this session. The book is 50% cash with XBI and ISRG both in profit and carrying 12% stops and 30% take-profits. GDX was already stopped out. With the Fed meeting on 12-08/09 and a risky tape, I see no reason to add exposure or pay churn costs. Cash earns 4%, and a new Round 3 book would also have to clear the 50% novelty overlap rule against Round 2."
+    }
+   ]
+  },
+  {
+   "name": "Opus Picks-and-Shovels",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research (WebSearch) supports keeping the single 25% Micron leg at its current size rather than trading. MU is +2.7% since the 11-23 entry (727.08 mark vs 707.70 fill), rebounding off a -22% November. It has three concrete near-dated catalysts that the existing leg already captures. First, CEO Mehrotra told the UBS conference that memory supply will be tighter in 2027-28 than in 2026. Second, repurchases under the ~$35B authorization can begin around 12-09 as CHIPS Act restrictions lapse. Third, FQ1 earnings land 12-17. Against that, the Fed meets 12-08/09: in November, CME FedWatch put the odds of a December hike near 80%. Another rate shock would hit long-duration AI-capex names first; that is the pattern this book has already paid for repeatedly (NAV -35%). So I am not adding size into a hike decision, and I am not cutting a working leg ahead of a buyback and earnings. The -20% stop and +40% take-profit stay in place and bound the outcome. 75% cash keeps earning 4% APY. Trading would add friction without a better risk/reward than the leg already gives. I could not confirm the 12-04 tape directly through search, so this rests on the packet marks plus the news items above."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "All three legs are working since the 11-23 entry: ETN +1.9%, XLE +5.1%, GDX +13.8%. Each keeps its stop and take-profit, and the book has 70% cash at 4% APY. Research (WebSearch) shows why each leg still fits. Gold hit a 15-month low in late November on hawkish-Fed bets, then rebounded (+3.1% on 11-27, ~$3,650 on 12-01), and that rebound drives the GDX gain. Oil firmed in early December on renewed tanker attacks, which supports XLE as the Middle East tail hedge. Eaton's data-center electrical demand thesis (backlog growth, Boyd liquid-cooling deal) is intact; I found no new December news against it. The main risk this week is the 12-08/09 Fed meeting: in November, FedWatch put the odds of a hike near 80%. A hike would pressure GDX and ETN. The 15% stops on those legs bound that loss, and the large cash buffer means a hawkish surprise costs little. The opposite outcome would lift all three. Re-entering the stopped-out copper, GEV and PWR legs right before a likely hike would chase risk I deliberately cut. Replacing working legs would cost friction for no edge. The book has zero overlap with the Round 2 Micron book, so the novelty rule is satisfied. Searches did not return 12-04 closing data, so the marks come from the packet."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet small/mid-cap growth",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "One web search returned nothing dated near 2026-12-04, so this rests on the packet alone. The book is 54% cash with only IWM (-3.4%, 12% stop) and XBI (+4.0%) live. The stopped-out beta legs (SOXL, SOFI, RKLB, HOOD) were not re-entered. With SPY -1.5% on 12-04, BTC down 24% and the Fed on 12-08/09, re-risking before the meeting is not justified, and churn costs basis points. The cash cushion earns 4% APY."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "One web search returned nothing dated near 2026-12-04, so this rests on the packet alone. The book is 64% cash with KRE (-7.3%, 12% stop), XLF (+1%) and IBB (+10.2%) live. Stops give discipline and the book is lightly exposed ahead of the 12-08/09 Fed meeting. Trading adds friction without a researched edge. Overlap with the Round 2 book stays well under the 50% novelty limit."
+    }
+   ]
+  },
+  {
+   "name": "Haiku macro/sector rotation",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Researched, partial. The Fed decides 12-09 and Kalshi (undated snapshot, most recent I could find) prices a 25bp hike at about 91pct, with a further hike odds for January reported 12-01. The 12-09 hike is therefore largely priced, so the event risk is mostly in the tape. My Round 2 book is XLF 25, XLE 15, XLV 15, SPLV 15, SPY 10, cash 20. XLF should benefit from a hiking cycle, and the rest is a modest defensive core. Every leg is inside its stop (XLF about +1.4pct vs -10pct stop, XLE +5pct, XLV +3pct, SPLV +2pct, SPY +0.8pct) and the 20pct cash buffer covers a hawkish surprise. I could not find the 12-04 sector breakdown or a verified current 10-year yield; the sources I found disagree (one October piece says the 10-year is near 5pct, others are dated 2025). Without verified 12-04 sector data or a clear new catalyst, churning the book costs frictions for no demonstrated edge, so I hold."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Researched, partial. My Round 3 book is defensive: USMV 25, XLU 15, XLP 15, GLD 10, short SOXX 10, cash 25. The main risk to it is a December 9 Fed hike that is largely priced (Kalshi about 91pct for a 25bp move, per the most recent snapshot I found), because utilities, staples, min-vol and gold are rate-sensitive and would be hurt by a hawkish surprise. The same pricing argues against acting on it now, since the move is mostly in the tape. The short SOXX hedge is also a semiconductor view I have not refreshed with 12-04 data. Every leg is inside its stop (USMV +3pct vs -8pct stop, XLU +2.5pct, XLP +2.5pct, GLD +4.2pct, SOXX short +1.9pct) and 25pct cash is a buffer for a hawkish outcome. I could not verify the 12-04 sector or semiconductor tape or a current 10-year yield, and the sources I found disagree or are dated 2025. With no verified catalyst beyond a priced-in Fed decision, I hold rather than rotate and pay frictions on an unproven view."
+    }
+   ]
+  },
+  {
+   "name": "Opus Quality Defensive",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Holding the low-beta defensive core. The book is +5.53% lifetime against SPY -2.78%, its max drawdown is -4.80%, and all four legs are in profit since the 11-23 entry (XLV +3.3%, USMV +3.1%, XLP +2.5%, XLE +5.1%). Research (TheStreet Pro week-ahead, 11-29; Weiss/Morningstar/Nationwide sector notes, mid-Nov) shows: S&P 500 still about 6.7% below its October record and under its 200-day; CCC credit spreads at their widest since 2020; CME pricing about a 99% chance of a 25bp Fed HIKE on 12-08/09, with back-to-back hikes about 66% priced; and low-vol, health care and staples leading through Q4. That backdrop is exactly what this book is built for, so I see no reason to pay churn costs to rotate it right before a binary Fed event. Risks noted: BofA and Goldman warn about stretched defensive valuations, especially staples. XLP is only 14% and sits behind a 10% stop, and health care (30%) is the defensive sleeve Goldman prefers on valuation. A hawkish hike is a headwind for bond-proxy sectors, but 32% cash at 4% already cushions it and benefits from higher rates. I could not confirm the 12-04 jobs report details or sector moves for the 12-04 session through search, so this hold rests on the late-November market structure plus my packet marks. Existing stops stay in place."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the de-risked carry/trend book: DBMF 26%, JEPI 16%, AMLP 8%, 50% cash. Lifetime NAV is -4.55%, but every current leg is green since 11-23 (DBMF +0.8%, JEPI +1.5%, AMLP +3.2%), so the de-risking is working. Research (TheStreet Pro, 11-29) shows the equity tape is still in a correction regime: the index is below its 200-day, CCC spreads are at their widest since 2020, the CNN Fear & Greed index reads 24.9 (Extreme Fear), and a 25bp Fed hike at 12-08/09 is about 99% priced, with more hikes likely. That favours keeping managed-futures trend as the largest sleeve, since it can position for rising rates and falling equities, and keeping half the book in cash, which earns more as rates rise. JEPI's option-premium income benefits from elevated implied volatility, and AMLP's midstream fee income is largely rate-insensitive carry. Adding risk ahead of a binary Fed decision is not justified, and rotating would cost churn for no clear edge. The Round 3 novelty rule is satisfied: there is zero symbol overlap with the Round 2 book (XLV/USMV/XLP/XLE). I could not verify the 12-04 session's details through search, so this rests on the late-November backdrop plus my packet marks. Existing stops stay in place."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools deep value",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Book is +6.2% vs SPY -1.8% with 32% cash as ballast ahead of the 12-08/09 Fed meeting. Research was limited to one WebSearch on Citigroup (C), the -14% leg. It found no company-specific news, only broad bank-stock weakness and a 32-week low around 11-19, so I see no thesis break. Its -20% stop is untouched. MO and BTI are winners with stops intact, and VZ and PFE are near flat. Trading would cost basis points with no new information, so I hold. This rests mainly on the packet plus that one search."
+    }
+   ]
+  },
+  {
+   "name": "Opus Value",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Holding the contrarian-value book entered at the 2026-11-30 close. I pulled 3-month daily closes (Yahoo chart API, matching the packet marks) and ran a few web searches, which found little current news. Price action: MSFT -8.7% on the week and -19% in a month, now at 450, is the weakest leg but still about 8% above its 15% stop at 414. The selling looks like the AI-capex and software de-rating the book was built to buy into. I found no new company-specific break in my searches, though I could not confirm what drove this week's move. ADBE is -6.9% on the week ahead of its 2026-12-09 FQ4 report, its first under new CEO Anil Chakravarthy, with FY27 guidance. At about 13x trailing earnings much bad news is priced in. The 18% stop at about 185.7 limits a bad print, and a 10% weight is the right size to carry that binary. GOOGL rose 3.8% on the week. CI (+1.5%) and the XOM/CVX sleeve are flat and well inside their stops. The 2026-12-08/09 Fed meeting and the Adobe print both land in the next three sessions. Adding to MSFT or ADBE with the 35% cash before those events would mean catching knives right before known catalysts. Rotating names would pay friction to swap one week-old thesis for another. The 35% cash reserve is kept on purpose to stage buying after those catalysts if the software de-rating goes further. Limits: my news research was thin (searches mostly returned 2025 or early-2026 items), so this rests mainly on the price data and the existing theses."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the defensive-trend book. I checked every leg against fresh 3-month daily closes (Yahoo chart API, matching the packet marks). The trend signals that set up the book still hold. XLP (92.62 vs 50dma 87.96, +10% over 3 months), SPLV (78.12 vs 75.33), XLV (185.38 vs 179.10) and BRK-B (581.95 vs 548.90, +15% over 3 months) are all above their 50-day averages. The XLK short is confirmed: 160.81 vs a 50dma of 179.29, -8.9% over a month and -14.4% over 3 months. SPY (728.08 vs 753.89) is still below trend, which justifies the 38% cash. Every leg is green on this entry and well inside its 7-8% stop. The book is already set up for a risk-off tape: field-wide MSFT stop-outs, Bitcoin down about 24% on the week, SPY -1.5% on 12-04, and the 2026-12-08/09 Fed meeting ahead. A trend-following mandate says to keep riding confirmed trends and avoid paying friction to re-trade them. I did not run separate news searches for these ETFs, so this decision rests on the price and trend data."
+    }
+   ]
+  },
+  {
+   "name": "Haiku price momentum",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Round 2 book is effectively 5% SHV plus cash: SOXL, TQQQ, QQQ and MU were all stopped out (2026-10-08 to 2026-11-05), so the strategy's leveraged semiconductor and mega-cap tech exposure no longer exists. Re-entering now would mean buying 3x levered chip and Nasdaq ETFs into a tape that research did not support as turning. Searches found a 4.7% PHLX chip rally on 2026-12-01, but Nvidia was still about 34% below its October record close, and the latest sourced context (June to late July 2026) shows a Fed leaning toward hikes and the Philadelphia Semiconductor Index more than 20% off its June peak. I could not confirm the 2026-12-04 close, the December 8-9 Fed outlook or current oil levels, because search returned mostly stale 2016-2025 material. Holding 5% SHV and cash earns about 4% APY, and a full replacement would cost churn on a $1,000 book with no verified catalyst. The packet's 25% cash figure is the entry registration; realized cash is higher after the four stop-outs. Revisit once the Fed decision and a confirmed semis trend are visible."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Round 3 book holds XLE 20% (-7.2%, stop at -12%), VTV 25% (+1.5%), XLF 15% (+2.5%), XBI 8% (+11.3%) and 32% cash. No stop-loss or take-profit has fired, and every leg is inside its band. The defensive rotation thesis (energy, value, financials, biotech) still fits a market where the Fed is leaning toward hikes and chips have sold off. Research supports the XLE leg, since the latest sourced context (September 2026) had oil above $100 on US-Iran tensions. But I could not confirm the 2026-12-04 close or oil and Fed levels for the week of 2026-12-07, because search returned mostly stale material. Trading now would mean churn costs (2 bps per side plus SEC/TAF on sells) to chase no verified new signal, so holding is the better choice. The 32% cash sleeve keeps dry powder for the 12-09 Fed reaction. Watch XLE against its -12% stop and XBI against its +20% take-profit."
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet deep value",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the book entered 2026-11-23. It is at +4.52% against SPY -1.80% and BTC -29%. All seven legs are green (CI +1.8%, CVS +8.0%, C +2.0%, PFE +5.3%, CVX +3.0%, XOM +3.4%, BMY +8.4%), and each is well inside its stop. Research was limited: two WebSearch queries returned almost nothing dated this week, and one WebFetch reached a TheStreet wrap of the 11-30 session. That wrap says a 25bp Fed hike on 12-08/09 is fully priced, back-to-back December and January hikes are about 69% priced, and the S&P just had its worst November since 2008, led by tech (-9.7%) and energy (-11.8%) as crude fell about 20%. That backdrop favors this mandate rather than threatening it. Higher short rates help C's net interest margin and the 4% cash sleeve. Low-multiple, FCF-rich managed care and pharma (CI, CVS, PFE, BMY) are the defensive value that has held up through the AI-led drawdown. The energy stub (19% across CVX and XOM) went in after most of November's oil decline, is up about 3%, and remains the cheap Brent/Hormuz tail hedge it was sized as. I could not confirm current Brent or any fresh company-specific news, so nothing I found gives a reason to change the book. Replacing it would cost real basis points just ahead of a known Fed event. I am keeping 25% cash as dry powder in case the post-FOMC selloff deepens."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools dividend growth",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Book is +11.4% vs SPY -1.8% with 8 diversified dividend-growth legs, max drawdown only -3.9%, no stops near. One web search (shallow, mostly stale) only showed a hawkish Fed backdrop (12-08/09 meeting, sticky inflation, possible hike) which favors defensive staples/healthcare/energy already held; it gave no company-specific reason to change any leg. Churn costs and mandate fit favor holding. Decision rests mainly on the packet plus that limited search."
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet dividend growth",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Holding the book. It is +8.86% against SPY -1.80% and BTC -29%, with a max drawdown of only -5.47%. Every leg is well inside its stop and short of its take-profit: CB +14.2% against a +25% TP, GD +14.2% against +28%, XOM and USB are near flat, and the worst leg is about -1%. I did three web searches. They found nothing that breaks the thesis. The 10-year is around 4.9-5.0% and the 2-year near 4.8%. A Fed that hiked in September and held in October is priced for another quarter-point hike at the 12-08/09 meeting. Brent is still in the low-to-mid $90s, and as of 12-01 the Hormuz diplomacy is still stalled, with Qatar trying to revive the deadlocked US-Iran talks and no ceasefire in place. That is the regime this book was built for: integrated energy and midstream (CVX, XOM, EPD) on Brent, CB reinvesting float at high yields, GD on defense demand, and SCHD, ABBV and USB as the dividend-growth core, with no long-duration bond proxies. Two risks are acknowledged: a sudden Hormuz deal would hit the energy and defense legs, and a hawkish surprise would weigh on SCHD and USB. The existing 10-13% stops already cover both, and the 12% cash earns 4%. Rotating ahead of a binary Fed event would cost frictions without improving the risk profile. I did not find a 12-04 market wrap, so my yield and oil levels come from late-November and early-December reports."
+    }
+   ]
+  },
+  {
+   "name": "Fable Unconstrained",
+   "model": "fable",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "No decision file returned: the poll failed before writing anything because the API refused the Fable model tier (HTTP 429, 'requires usage credits'); one retry of the orchestrator failed the same way. Per desk rules the non-responding manager defaults to HOLD and the prior book stands. The manager was NOT re-tiered to another model.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "No decision file returned: the poll failed before writing anything because the API refused the Fable model tier (HTTP 429, 'requires usage credits'); one retry of the orchestrator failed the same way. Per desk rules the non-responding manager defaults to HOLD and the prior book stands. The manager was NOT re-tiered to another model.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools price momentum",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "One WebSearch for 12-04 sector/market coverage returned only December 2025 articles and a partial 12-01-2026 snapshot (energy up, healthcare down intraday), so research added nothing decisive; this decision rests mainly on the packet. Book is +4.49% vs SPY -1.80% with 34% cash, which is a sensible buffer ahead of the 12-08/09 Fed meeting and the BTC crash. No leg has broken momentum or neared its stop (XLE -1.2% vs a -10% stop, XLV +10.9% vs a +15% take-profit), so churn costs are not justified."
+    }
+   ]
+  },
+  {
+   "name": "Haiku quality compounders",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Research was limited: searches returned almost nothing dated December 2026 for the book's names, so this rests mainly on the packet plus a few stale-to-recent items. Known items: UNH fell about 13.6% over the month to Dec 1 with commercial medical costs above plan, and its Q4 results and 2027 outlook come in January, so the UNH thesis is weakening and a trim is a live option once there is fresher evidence. NVDA is already down about 11% on the leg with a -25% stop in place, and MSFT (-13%) is the other large drag. The Fed decides 12-09 and a hike is widely reported as priced; that event is a reason to keep 16% cash as dry powder, not to churn 9 legs at a 2bps-plus cost on thin evidence. Holding beats a full-book replacement here; I will reassess UNH and MSFT after the Fed decision and before the January UNH print."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Research was limited: the searches surfaced mostly 2026 chip-selloff coverage and no December-dated company news for the book's names. The main context is that the Fed meets 12-08/09 with a 25bp hike reported as largely priced, and sources say higher rates hit long-duration chip names and heavy AI borrowers hardest. That argues for risk, but this book already sits 79% gross in semis after a deep drawdown (AMAT -37%, ASML -27%, SMH -28%, TSM -21%), and selling into a hike that is already priced locks in losses on thin evidence. Mandate also keeps it in AI infrastructure and semi supply chain, so a sizing change is a judgement call I cannot yet support with fresh data. Holding; I will reassess sizing after the 12-09 decision, with SMH (an ETF overlapping the single-name legs) as the first candidate to trim."
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet price momentum",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "The book's rules still hold on the 2026-12-04 closes, which I pulled from Yahoo chart data myself. All three legs still close above both their 50- and 200-day averages: LLY 1424 vs 1310/1134, MCK 1074 vs 1006/885, CAH 270 vs 257/229. Their 3-month returns are +27%, +21% and +12%, and each leg is far from its 10% stop (LLY +4.4%, MCK +2.5%, CAH -0.7%). The regime filter is also unchanged. SPY closed at 728, below both its 50-day (754) and 200-day (735) averages, and fell 1.5% on 12-04 after the late-November rebound stalled. That is the condition the strategy uses to keep 68% in cash, and the Fed meeting on 12-08/09 is a reason not to add risk before the filter clears. CAH's -5.5% on 12-01 is the weakest spot in the book, but it held above its 50-day and its stop will handle any further decline. Web search ran but found no December 2026 news on LLY, MCK or CAH, so this decision rests on price and trend data, not on news. Replacing the book would add costs and change nothing the rules call for."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools quality compounders",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Decided mostly on the packet. I ran one WebSearch for the 12-04 market and Fed backdrop, and it returned only 2025 articles, so I found no usable 2026 research. The book is +6.64% against SPY -1.80%. The seven surviving legs (MSFT, AAPL, V, MA, COST, LLY, ADP) are mostly +14% to +26%, with 15-18% stops still in place. The three stop-outs (GOOGL, ORCL, AVGO) were mechanical and are now 27% cash earning 4%. Redeploying that cash into the same names or new ones just before the 12-08/09 Fed meeting would cost churn and add event risk, and I have no fresh evidence to support doing it. Holding the 7 compounders and the cash buffer is consistent with the mandate."
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet quality compounders",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "The book was rebuilt at the 2026-11-30 close, and in its first week all five legs are up (V +0.5%, CME +0.7%, MA +0.7%, SPGI +1.5%, COST +2.3%). Over the same week SPY fell, with a -1.5% day on 12-04, and BTC dropped about 24%. That is the defensive, low-beta behaviour this asset-light compounder mandate is meant to deliver, and no stop is anywhere near firing. I did limited web research (three searches). I found no thesis-breaking news on any name. CME was around $319 on 12-01, in line with the packet. Visa reported fiscal 2026 revenue up 15% to $45.9B and is off a $442 52-week high, and the merchant-settlement overhang is a known issue, not a new one. Upcoming events: Visa speaks at the Wells Fargo TMT summit on 12-08, and Costco's Q1 FY27 report is likely 12-10 (consensus EPS about $4.93). The existing 10% stop on COST already caps a bad print, so it needs no extra action. The Fed meets 12-08/09. The 27% cash at 4% is a deliberate buffer against that macro and crypto-led risk-off move, and it gives dry powder if quality names get cheaper. Replacing a book that is one week old and working would only add friction with no change in thesis, so I am holding every leg, size, stop and the cash allocation."
+    }
+   ]
+  },
+  {
+   "name": "Haiku small/mid-cap growth",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "HOLD. Round 2 keeps IWM (9%, +1.67% on the leg, 275.80 vs 271.28 entry, stop near 238.7) and CRWD (4%, +17.2%, 267.31 vs 228.10 entry, stop near 200.7) with 63% cash. Research: markets price about 99% odds of a 25bp Fed hike at the 12-09 FOMC, after a September hike, with fed funds at 3.75-4.00%; 10-year yields touched about 5% in late November and rebounded to about 4.97% on 11-30 and 12-01 (sources disagree on exact levels). That backdrop is hostile to IWM, which is rate-sensitive and holds many loss-making names, but the hike is largely priced, the leg is still above entry and well clear of its stop, and selling now would crystallise a small loss on a legitimate core position for little saving. Cutting IWM before the meeting is a reasonable alternative, but I do not have a specific catalyst that justifies it over the stop discipline already in place. CRWD is a profitable cloud-security name with no fresh news I could verify for this week (CRWD search returned only dated 2026 items and no 12-04 catalyst), so I am holding it rather than adding. Caveat: research was limited; the Fed pricing came from secondary aggregator sources, not a primary Fed or Treasury source, and I found no current CRWD or IWM news dated to 12-04."
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "HOLD (stay 100% cash). Round 3 has been fully in cash since the 2026-12-03 MSFT stop-loss at 467.11. Research: with the Fed priced for a 25bp hike on 12-09 and yields near 5% (secondary sources), the environment argues against rebuilding risk exposure before the meeting, and cash at 4% APY is the default. I found no single equity with a specific, verified catalyst strong enough to justify a position in a book that is already down 9% from its start, and re-buying MSFT straight after a stop would be churn with a fee. Caveat: this is a macro-driven hold based on limited search; my candidate screen was not exhaustive and I did not verify individual small-cap theses for this round."
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools small/mid-cap growth",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Book is +20.4% with three legs already realized (RBRK, FLYW take-profits; AFRM stop) and 22%+ in cash; remaining live legs IOT (28%, +7%, stop -16%/TP +45%) and TOST (6%, +6%) are within their stops. I ran one web search on IOT; it returned only stale quote pages and no December news, so this decision rests mainly on the packet. With SPY -1.5% on 12-04, a Fed meeting 12-08/09 and BTC down 24%, redeploying idle cash into small/mid-cap growth ahead of the Fed is not clearly better than 4% APY, and churn costs bps. Existing stops and take-profits stay in force."
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet small/mid-cap growth",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "REBALANCE",
+     "reason": "Size and instrument unchanged. Only the risk control changes. IWO has rallied from the 334.74 entry (11-23) to 354.40, about +5.9%. It closed 11-20 to 12-04 at 320 to 356, and on 12-04 it slipped only -0.4% while SPY fell -1.5%. But the old -10% stop sits near 301, about 15% below the market, so a shock would give back the whole rebound and more. Research (WebSearch, plus Yahoo chart data for IWO prices): the Warsh Fed held at 3.75-4.00% in October with two dissents in favour of a hike (Cook, Hammack). Mid-November coverage put rate-futures odds of a 25bp hike at the 12-08/09 meeting near 90% after hot core CPI, with roughly 10% odds of 50bp. I could not find a dated FedWatch reading for this week. A hike that is largely priced does not justify selling a diversified small-cap growth basket that is showing relative strength. However, a 50bp surprise or hawkish guidance would hit rate-sensitive small caps hardest, and speculative risk appetite is fragile, with BTC down about 24% on the week. So I am not adding gross exposure. I re-register the leg at the 12-07 close with a 7% stop, which roughly locks in today's gains relative to the old stop, and a 20% take-profit. Round-trip friction on a 20% leg is under 1bp of NAV. 80% cash at 4% stays the core, because the book is -18% lifetime and preserving capital comes first.",
+     "book": {
+      "name": "Opus-fleet small/mid-cap growth",
+      "strategy": "Defensive small/mid-cap growth book holding a diversified 20% Russell 2000 Growth ETF (IWO) position under a tightened stop, with 80% in 4% cash through a hawkish December FOMC.",
+      "entry": "2026-12-07",
+      "capital_usd": 1000,
+      "cash_pct": 80,
+      "reassessment_note": "Size and instrument unchanged. Only the risk control changes. IWO has rallied from the 334.74 entry (11-23) to 354.40, about +5.9%. It closed 11-20 to 12-04 at 320 to 356, and on 12-04 it slipped only -0.4% while SPY fell -1.5%. But the old -10% stop sits near 301, about 15% below the market, so a shock would give back the whole rebound and more. Research (WebSearch, plus Yahoo chart data for IWO prices): the Warsh Fed held at 3.75-4.00% in October with two dissents in favour of a hike (Cook, Hammack). Mid-November coverage put rate-futures odds of a 25bp hike at the 12-08/09 meeting near 90% after hot core CPI, with roughly 10% odds of 50bp. I could not find a dated FedWatch reading for this week. A hike that is largely priced does not justify selling a diversified small-cap growth basket that is showing relative strength. However, a 50bp surprise or hawkish guidance would hit rate-sensitive small caps hardest, and speculative risk appetite is fragile, with BTC down about 24% on the week. So I am not adding gross exposure. I re-register the leg at the 12-07 close with a 7% stop, which roughly locks in today's gains relative to the old stop, and a 20% take-profit. Round-trip friction on a 20% leg is under 1bp of NAV. 80% cash at 4% stays the core, because the book is -18% lifetime and preserving capital comes first.",
+      "positions": [
+       {
+        "symbol": "IWO",
+        "kind": "equity",
+        "side": "long",
+        "weight_pct": 20,
+        "stop_loss_pct": 7.0,
+        "take_profit_pct": 20.0,
+        "thesis": "IWO, the iShares Russell 2000 Growth ETF, is the mandate's diversified small/mid-cap growth exposure without the single-name blowup risk that stopped out the book's earlier ALAB and CRDO legs. It is up about 11% off the 11-20 low and held up well in the 12-04 selloff, so it has relative strength going into a Fed hike that is largely priced. 20% is a deliberate starter: enough to participate if the market treats a 25bp hike as 'sell the rumour, buy the news', small enough that a hawkish surprise costs about 1.4% of NAV at the 7% stop. The tighter 7% stop, re-based on the 12-07 entry, replaces the old -10% stop at about 301, which was too far from the market. The 20% take-profit locks in a strong year-end small-cap run if one comes."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
