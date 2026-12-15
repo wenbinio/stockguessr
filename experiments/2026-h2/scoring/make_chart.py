@@ -29,7 +29,7 @@ for i, r in enumerate(rows):
                       f'added {r["value_added_net_pp"]:+.2f}pp | vs SPY {r["h2_vs_spy_net_pp"]:+.2f}pp | '
                       f'turnover {r["turnover_pct"]:.0f}% | H1 {r["h1_net_pct"]:+.2f}%')
     svg.append(f'<g class="row" data-tip="{tip}"><rect class="hit" x="0" y="{y-ROW/2}" width="{W}" height="{ROW}"/>'
-               f'<text class="lbl" x="{LBL-10}" y="{y+4}" text-anchor="end">{r["rank"]}. {html.escape(r["name"][:38])}</text>'
+               f'<text class="lbl" x="{LBL-10}" y="{y+4}" text-anchor="end">{r["rank"]}. {html.escape(r["name"].replace(" via US-listed ADRs and ETFs", " (ADRs/ETFs)"))}</text>'
                f'<line class="link" x1="{x(a):.1f}" x2="{x(b):.1f}" y1="{y}" y2="{y}"/>'
                f'<circle class="cf" cx="{x(b):.1f}" cy="{y}" r="5"/>'
                f'<circle class="h2" cx="{x(a):.1f}" cy="{y}" r="5.5"/></g>')
