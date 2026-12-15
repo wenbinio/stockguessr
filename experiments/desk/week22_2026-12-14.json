@@ -1,0 +1,850 @@
+{
+ "desk_run_utc": "2026-12-12 12:03 UTC (poll started; not completed)",
+ "week": 22,
+ "protocol": "v3 unrestricted retail",
+ "effective_entry": "2026-12-14",
+ "status": "MISSED \u2014 all books HOLD by desk default; nothing applied",
+ "price_cutoff": "2026-12-11 close (packets built; poll incomplete).",
+ "managers_polled": 47,
+ "responded": 0,
+ "books_polled": 75,
+ "rebalances_accepted": 0,
+ "holds": 75,
+ "defaulted_holds_no_response": 75,
+ "rejected": 0,
+ "nonresponse_note": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default. Additional failures during the poll before the loss: all three Fable-tier managers again failed with the usage-credits error (HTTP 429), and four Opus-tier managers (Opus 5 event driven, mean reversion, trend following, Opus Broadening) hit the weekly usage limit mid-research. Returns received in-session before the loss (not applied, recorded for transparency only): two trades \u2014 Haiku deep value R2 exit ADBE to cash; Opus 5 seasonality R3 cut XLF to cash and tighten IWM stop to 8%; Opus 5 vol regime R3 cut XLE, add XLV 8% \u2014 and HOLD from every other returning manager. The user approved logging this as a missed week on 2026-12-15; the next desk resumes on schedule (poll 2026-12-19, entry 2026-12-21).",
+ "market_context": "SPY -3.1% 12-04 to 12-11: Fed hiked 25bp to 4.00-4.25% on 12-09 with more hikes signaled; S&P -2.9% on 12-10.",
+ "standing_order_fills_since_last_poll": [
+  "12-11: STOP_LOSS XOP at 157.24 (Sonnet price momentum R2)",
+  "12-11: STOP_LOSS C at 107.68 (Sonnet+tools deep value R3)",
+  "12-11: STOP_LOSS XLE at 58.82 (Haiku deep value R3)",
+  "12-11: STOP_LOSS XLE at 58.82 (Haiku price momentum R3)",
+  "12-10: STOP_LOSS KRE at 63.75 (Sonnet concentrated AI/technology R3)",
+  "12-11: STOP_LOSS KRE at 62.54 (Sonnet contrarian turnarounds R3)",
+  "12-11: STOP_LOSS KRE at 62.54 (Sonnet small/mid-cap growth R3)",
+  "12-10: STOP_LOSS BHF at 31.91 (Opus 5 event driven R3)"
+ ],
+ "liquidations": 0,
+ "standings_flat_usd_as_of_2026-12-11": {
+  "top": [
+   "Sonnet+tools small/mid-cap growth +$184 (+18.4%)",
+   "Sonnet+tools dividend growth +$82 (+8.2%)",
+   "Opus 5 dispersion +$52 (+5.2%)"
+  ],
+  "bottom": [
+   "Opus Picks-and-Shovels -$441 (-22.0%)",
+   "Haiku concentrated AI/technology -$252 (-12.6%)",
+   "Sonnet price momentum -$223 (-11.1%)"
+  ]
+ },
+ "epoch_note": "All data post-2026-07-30; do not pool with pre-change data.",
+ "decisions": [
+  {
+   "name": "Opus 5 carry",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet concentrated AI/technology",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku concentrated AI/technology",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 dispersion",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet contrarian turnarounds",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 event driven",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku contrarian turnarounds",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Claude Fable (orchestrator)",
+   "model": "fable",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet deep value",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 mean reversion",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet dividend growth and income",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 pairs",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku deep value",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 seasonality",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet global diversification via US-listed ADRs and ETFs",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 trend following",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku dividend growth and income",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet growth at a reasonable price",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 unrestricted",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet macro/sector rotation",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus 5 vol regime",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku global diversification via US-listed ADRs and ETFs",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Fable Barbell",
+   "model": "fable",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus Broadening",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet price momentum",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku growth at a reasonable price",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus Momentum",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet quality compounders",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus Picks-and-Shovels",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet small/mid-cap growth",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku macro/sector rotation",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus Quality Defensive",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools deep value",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus Value",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku price momentum",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet deep value",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools dividend growth",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet dividend growth",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Fable Unconstrained",
+   "model": "fable",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools price momentum",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku quality compounders",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet price momentum",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools quality compounders",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet quality compounders",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Haiku small/mid-cap growth",
+   "model": "haiku",
+   "decisions": [
+    {
+     "round": 2,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    },
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Sonnet+tools small/mid-cap growth",
+   "model": "sonnet",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  },
+  {
+   "name": "Opus-fleet small/mid-cap growth",
+   "model": "opus",
+   "decisions": [
+    {
+     "round": 3,
+     "action": "HOLD",
+     "reason": "Week 22 poll did not complete: the session's container was replaced mid-poll and every final decision file was lost (only provisional pre-research placeholders had been pushed). The 2026-12-14 entry session traded before this was discovered, so per the no-backdating rule nothing is applied; the prior book stands by desk default.",
+     "reason_unavailable": true,
+     "reason_source": "desk"
+    }
+   ]
+  }
+ ]
+}
