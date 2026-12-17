@@ -1,11 +1,11 @@
 {
- "updated_utc": "2026-12-16 09:16 UTC",
+ "updated_utc": "2026-12-17 09:06 UTC",
  "entry": "2026-07-17",
  "capital_usd": 1000.0,
- "as_of": "2026-12-14",
+ "as_of": "2026-12-16",
  "benchmarks": {
   "SPY ($1000)": {
-   "nav": 940.63,
+   "nav": 938.91,
    "series": {
     "2026-07-17": 1000.0,
     "2026-07-18": 1000.0,
@@ -157,11 +157,13 @@
     "2026-12-11": 951.23,
     "2026-12-12": 951.23,
     "2026-12-13": 951.23,
-    "2026-12-14": 940.63
+    "2026-12-14": 940.63,
+    "2026-12-15": 928.68,
+    "2026-12-16": 938.91
    }
   },
   "BTC ($1000)": {
-   "nav": 715.13,
+   "nav": 688.4,
    "series": {
     "2026-07-17": 1000.0,
     "2026-07-18": 1014.04,
@@ -313,7 +315,9 @@
     "2026-12-11": 734.44,
     "2026-12-12": 744.95,
     "2026-12-13": 744.7,
-    "2026-12-14": 715.13
+    "2026-12-14": 715.13,
+    "2026-12-15": 692.25,
+    "2026-12-16": 688.4
    }
   }
  },
@@ -322,9 +326,9 @@
    "model": "fable",
    "group": "flagship",
    "strategy": "Rate-cycle rotation + carry with stop discipline, now without duration: energy as the oil/Hormuz hedge, large-cap value, a modest financials stake, unhedged Japan, S&P-based covered-call income (JEPI) and a healthcare defensive, at 59% gross with 41% cash at 4% into a December Fed hike that hot CPI has made more likely.",
-   "nav": 1021.45,
-   "growth_pct": 2.15,
-   "max_drawdown_pct": -4.82,
+   "nav": 1015.32,
+   "growth_pct": 1.53,
+   "max_drawdown_pct": -5.65,
    "gross_exposure_pct": 59,
    "n_positions": 6,
    "cash_pct": 41,
@@ -529,15 +533,17 @@
     "2026-12-11": 1026.61,
     "2026-12-12": 1026.66,
     "2026-12-13": 1026.7,
-    "2026-12-14": 1021.45
+    "2026-12-14": 1021.45,
+    "2026-12-15": 1012.41,
+    "2026-12-16": 1015.32
    }
   },
   "Fable Barbell": {
    "model": "fable",
    "group": "flagship",
    "strategy": "Cross-sectional sector-momentum long/short re-ranked on the 2026-11-27 tape: long consumer staples and health care (top two SPDR sectors on blended 1- and 3-month returns) plus a split third slot in consumer discretionary and utilities (a statistical tie for third), versus short technology, energy and industrials (bottom three), with hard stops and take-profits and 45% yielding cash.",
-   "nav": 957.32,
-   "growth_pct": -4.27,
+   "nav": 953.98,
+   "growth_pct": -4.6,
    "max_drawdown_pct": -5.14,
    "gross_exposure_pct": 55,
    "n_positions": 7,
@@ -758,16 +764,18 @@
     "2026-12-11": 955.42,
     "2026-12-12": 955.45,
     "2026-12-13": 955.48,
-    "2026-12-14": 957.32
+    "2026-12-14": 957.32,
+    "2026-12-15": 956.44,
+    "2026-12-16": 953.98
    }
   },
   "Fable Unconstrained": {
    "model": "fable",
    "group": "flagship",
    "strategy": "Defensive risk-premia harvest: long quality/value (Berkshire, UNH), a minimum-volatility factor sleeve via USMV and a small volatility-risk-premium sleeve via SVXY, with the term-premium (TLT) sleeve cut because the Fed is hiking into re-accelerating inflation, and 58% cash at 4%.",
-   "nav": 1019.34,
-   "growth_pct": 1.93,
-   "max_drawdown_pct": -4.0,
+   "nav": 1017.65,
+   "growth_pct": 1.76,
+   "max_drawdown_pct": -4.08,
    "gross_exposure_pct": 42,
    "n_positions": 4,
    "cash_pct": 58,
@@ -956,16 +964,18 @@
     "2026-12-11": 1020.55,
     "2026-12-12": 1020.62,
     "2026-12-13": 1020.68,
-    "2026-12-14": 1019.34
+    "2026-12-14": 1019.34,
+    "2026-12-15": 1014.93,
+    "2026-12-16": 1017.65
    }
   },
   "Opus-fleet deep value": {
    "model": "opus",
    "group": "factorial",
    "strategy": "Concentrated long in sub-market-multiple, FCF-rich cash returners: managed care tilted toward the commercial/PBM name without Medicare Advantage exposure (CI over CVS), large-cap pharma, a ~1.3x-book money-center bank, and a Brent-weighted integrated-oil stub for Hormuz tail risk, with 25% held in 4% cash through an AI-led market drawdown.",
-   "nav": 985.02,
-   "growth_pct": -1.5,
-   "max_drawdown_pct": -10.33,
+   "nav": 959.7,
+   "growth_pct": -4.03,
+   "max_drawdown_pct": -12.63,
    "gross_exposure_pct": 75,
    "n_positions": 7,
    "cash_pct": 25,
@@ -1185,16 +1195,18 @@
     "2026-12-11": 996.98,
     "2026-12-12": 997.01,
     "2026-12-13": 997.04,
-    "2026-12-14": 985.02
+    "2026-12-14": 985.02,
+    "2026-12-15": 964.48,
+    "2026-12-16": 959.7
    }
   },
   "Opus-fleet dividend growth": {
    "model": "opus",
    "group": "factorial",
    "strategy": "Long-only dividend-growth book that keeps a reduced SCHD quality core and its Brent-linked integrated-energy and midstream tilt, and rotates the two duration-like bond proxies into dividend growers that are paid rather than punished by a 5.27% 10-year - a cheap P&C insurer reinvesting float at 24-year-high yields and a de-rated defense prime levered to the Hormuz conflict that is actually driving the inflation.",
-   "nav": 1040.95,
-   "growth_pct": 4.09,
-   "max_drawdown_pct": -6.72,
+   "nav": 1023.95,
+   "growth_pct": 2.4,
+   "max_drawdown_pct": -8.49,
    "gross_exposure_pct": 88,
    "n_positions": 8,
    "cash_pct": 12,
@@ -1422,16 +1434,18 @@
     "2026-12-11": 1048.02,
     "2026-12-12": 1048.03,
     "2026-12-13": 1048.05,
-    "2026-12-14": 1040.95
+    "2026-12-14": 1040.95,
+    "2026-12-15": 1021.15,
+    "2026-12-16": 1023.95
    }
   },
   "Opus-fleet price momentum": {
    "model": "opus",
    "group": "factorial",
    "strategy": "Concentrated long-only US price momentum: hold only leaders closing above both their 50- and 200-day averages (LLY, MCK, CAH) with 10% stops, and keep 68% cash while SPY trades well below its 50- and 200-day averages.",
-   "nav": 866.7,
-   "growth_pct": -13.33,
-   "max_drawdown_pct": -16.79,
+   "nav": 862.34,
+   "growth_pct": -13.77,
+   "max_drawdown_pct": -16.86,
    "gross_exposure_pct": 32,
    "n_positions": 3,
    "cash_pct": 68,
@@ -1615,16 +1629,18 @@
     "2026-12-11": 869.39,
     "2026-12-12": 869.45,
     "2026-12-13": 869.52,
-    "2026-12-14": 866.7
+    "2026-12-14": 866.7,
+    "2026-12-15": 864.17,
+    "2026-12-16": 862.34
    }
   },
   "Opus-fleet quality compounders": {
    "model": "opus",
    "group": "factorial",
    "strategy": "Long book of five asset-light, high-ROIC franchises that make their own cash and need no heavy capex: payment networks (V, MA), exchange and ratings toll roads (CME, SPGI) and Costco's membership model, with 27% cash at 4%.",
-   "nav": 976.3,
-   "growth_pct": -2.37,
-   "max_drawdown_pct": -12.24,
+   "nav": 963.06,
+   "growth_pct": -3.69,
+   "max_drawdown_pct": -12.43,
    "gross_exposure_pct": 73,
    "n_positions": 5,
    "cash_pct": 27,
@@ -1781,7 +1797,7 @@
     "2026-11-01": 1051.55,
     "2026-11-02": 1055.54,
     "2026-11-03": 1059.13,
-    "2026-11-04": 1059.78,
+    "2026-11-04": 1059.79,
     "2026-11-05": 1011.27,
     "2026-11-06": 1026.55,
     "2026-11-07": 1026.57,
@@ -1821,15 +1837,17 @@
     "2026-12-11": 981.77,
     "2026-12-12": 981.8,
     "2026-12-13": 981.83,
-    "2026-12-14": 976.3
+    "2026-12-14": 976.3,
+    "2026-12-15": 961.89,
+    "2026-12-16": 963.06
    }
   },
   "Opus-fleet small/mid-cap growth": {
    "model": "opus",
    "group": "factorial",
    "strategy": "Defensive small/mid-cap growth book holding a diversified 20% Russell 2000 Growth ETF (IWO) position under a tightened stop, with 80% in 4% cash through a hawkish December FOMC.",
-   "nav": 809.51,
-   "growth_pct": -19.05,
+   "nav": 809.97,
+   "growth_pct": -19.0,
    "max_drawdown_pct": -25.78,
    "gross_exposure_pct": 20,
    "n_positions": 1,
@@ -1996,15 +2014,17 @@
     "2026-12-11": 810.34,
     "2026-12-12": 810.42,
     "2026-12-13": 810.49,
-    "2026-12-14": 809.51
+    "2026-12-14": 809.51,
+    "2026-12-15": 807.93,
+    "2026-12-16": 809.97
    }
   },
   "Sonnet+tools deep value": {
    "model": "sonnet",
    "group": "factorial",
    "strategy": "Global deep-value dividend payers - single-digit-to-low-teens P/E, near-book P/B, strong FCF, durable 6%+ dividends across tobacco, telecom, financials, pharma and autos - now with the packaged-food leg cut on credible dividend-cut risk and cash raised as ballast.",
-   "nav": 1038.0,
-   "growth_pct": 3.8,
+   "nav": 1021.43,
+   "growth_pct": 2.14,
    "max_drawdown_pct": -4.14,
    "gross_exposure_pct": 68,
    "n_positions": 5,
@@ -2207,16 +2227,18 @@
     "2026-12-11": 1032.35,
     "2026-12-12": 1032.4,
     "2026-12-13": 1032.45,
-    "2026-12-14": 1038.0
+    "2026-12-14": 1038.0,
+    "2026-12-15": 1023.03,
+    "2026-12-16": 1021.43
    }
   },
   "Sonnet+tools dividend growth": {
    "model": "sonnet",
    "group": "factorial",
    "strategy": "Long-only, unleveraged basket of dividend aristocrats/kings and a curated dividend-growth ETF core, tilted to defensive staples/healthcare with an energy hedge",
-   "nav": 1076.28,
-   "growth_pct": 7.63,
-   "max_drawdown_pct": -4.63,
+   "nav": 1064.02,
+   "growth_pct": 6.4,
+   "max_drawdown_pct": -6.05,
    "gross_exposure_pct": 92,
    "n_positions": 8,
    "cash_pct": 8,
@@ -2437,16 +2459,18 @@
     "2026-12-11": 1081.97,
     "2026-12-12": 1081.97,
     "2026-12-13": 1081.98,
-    "2026-12-14": 1076.28
+    "2026-12-14": 1076.28,
+    "2026-12-15": 1060.33,
+    "2026-12-16": 1064.02
    }
   },
   "Sonnet+tools price momentum": {
    "model": "sonnet",
    "group": "factorial",
    "strategy": "Long the strongest data-verified 12-1 momentum sector/name themes (energy, healthcare, biotech, financials), cutting whichever leg's momentum has broken versus the group, with cash sized to macro-shock risk.",
-   "nav": 1006.74,
-   "growth_pct": 0.67,
-   "max_drawdown_pct": -6.51,
+   "nav": 996.71,
+   "growth_pct": -0.33,
+   "max_drawdown_pct": -7.59,
    "gross_exposure_pct": 66,
    "n_positions": 4,
    "cash_pct": 34,
@@ -2577,7 +2601,7 @@
     "2026-10-10": 1039.19,
     "2026-10-11": 1039.23,
     "2026-10-12": 1045.57,
-    "2026-10-13": 1049.33,
+    "2026-10-13": 1049.32,
     "2026-10-14": 1052.61,
     "2026-10-15": 1052.35,
     "2026-10-16": 1059.94,
@@ -2639,16 +2663,18 @@
     "2026-12-11": 1012.63,
     "2026-12-12": 1012.67,
     "2026-12-13": 1012.71,
-    "2026-12-14": 1006.74
+    "2026-12-14": 1006.74,
+    "2026-12-15": 995.08,
+    "2026-12-16": 996.71
    }
   },
   "Sonnet+tools quality compounders": {
    "model": "sonnet",
    "group": "factorial",
    "strategy": "Long-only, equal-weight basket of ten wide-moat, high-ROIC compounders across payments, enterprise software/cloud, consumer, and pharma, unlevered with a 10% cash buffer.",
-   "nav": 1040.82,
-   "growth_pct": 4.08,
-   "max_drawdown_pct": -5.53,
+   "nav": 1027.12,
+   "growth_pct": 2.71,
+   "max_drawdown_pct": -6.87,
    "gross_exposure_pct": 90,
    "n_positions": 10,
    "cash_pct": 10,
@@ -2885,15 +2911,17 @@
     "2026-12-11": 1049.11,
     "2026-12-12": 1049.14,
     "2026-12-13": 1049.18,
-    "2026-12-14": 1040.82
+    "2026-12-14": 1040.82,
+    "2026-12-15": 1026.04,
+    "2026-12-16": 1027.12
    }
   },
   "Sonnet+tools small/mid-cap growth": {
    "model": "sonnet",
    "group": "factorial",
    "strategy": "Long-only basket of small/mid-cap cloud, AI-infra, and fintech growth names sized by current momentum and stress-window resilience, with a cash buffer.",
-   "nav": 1181.71,
-   "growth_pct": 18.17,
+   "nav": 1178.43,
+   "growth_pct": 17.84,
    "max_drawdown_pct": -9.42,
    "gross_exposure_pct": 78,
    "n_positions": 5,
@@ -3096,15 +3124,17 @@
     "2026-12-11": 1184.27,
     "2026-12-12": 1184.36,
     "2026-12-13": 1184.45,
-    "2026-12-14": 1181.71
+    "2026-12-14": 1181.71,
+    "2026-12-15": 1184.93,
+    "2026-12-16": 1178.43
    }
   },
   "Haiku concentrated AI/technology": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Supply-chain-anchored AI infrastructure: EUV lithography, leading-edge foundry, wafer equipment and AI memory, plus one AI-workflow software name, with no overlap with the Round 2 book.",
-   "nav": 828.3,
-   "growth_pct": -17.17,
+   "nav": 831.47,
+   "growth_pct": -16.85,
    "max_drawdown_pct": -23.12,
    "gross_exposure_pct": 77,
    "n_positions": 6,
@@ -3316,16 +3346,18 @@
     "2026-12-11": 829.73,
     "2026-12-12": 829.81,
     "2026-12-13": 829.89,
-    "2026-12-14": 828.3
+    "2026-12-14": 828.3,
+    "2026-12-15": 829.26,
+    "2026-12-16": 831.47
    }
   },
   "Haiku contrarian turnarounds": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Energy supercycle with tactical growth rotation and macro hedging, pivoting from defensive positioning as market cycle advances.",
-   "nav": 1048.57,
-   "growth_pct": 4.86,
-   "max_drawdown_pct": -7.68,
+   "nav": 1045.79,
+   "growth_pct": 4.58,
+   "max_drawdown_pct": -8.09,
    "gross_exposure_pct": 65,
    "n_positions": 5,
    "cash_pct": 35,
@@ -3527,16 +3559,18 @@
     "2026-12-11": 1051.06,
     "2026-12-12": 1051.13,
     "2026-12-13": 1051.2,
-    "2026-12-14": 1048.57
+    "2026-12-14": 1048.57,
+    "2026-12-15": 1043.94,
+    "2026-12-16": 1045.79
    }
   },
   "Haiku deep value": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Rate-regime rotation: long energy and financials, a small bitcoin spot sleeve, and a short on QQQ as a semiconductor and rate-hike hedge, with 41% cash.",
-   "nav": 985.19,
-   "growth_pct": -1.48,
-   "max_drawdown_pct": -5.84,
+   "nav": 984.02,
+   "growth_pct": -1.6,
+   "max_drawdown_pct": -6.06,
    "gross_exposure_pct": 59,
    "n_positions": 4,
    "cash_pct": 41,
@@ -3729,16 +3763,18 @@
     "2026-12-11": 986.72,
     "2026-12-12": 986.81,
     "2026-12-13": 986.9,
-    "2026-12-14": 985.19
+    "2026-12-14": 985.19,
+    "2026-12-15": 982.93,
+    "2026-12-16": 984.02
    }
   },
   "Haiku dividend growth and income": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Defensive value and low-vol longs (VTV, XLF, XLE, IWD, XLI, SCHV, USMV) with the PSQ short removed and the proceeds held as cash.",
-   "nav": 989.59,
-   "growth_pct": -1.04,
-   "max_drawdown_pct": -5.63,
+   "nav": 981.94,
+   "growth_pct": -1.81,
+   "max_drawdown_pct": -6.43,
    "gross_exposure_pct": 73.6,
    "n_positions": 7,
    "cash_pct": 26.4,
@@ -3944,16 +3980,18 @@
     "2026-12-11": 996.12,
     "2026-12-12": 996.15,
     "2026-12-13": 996.18,
-    "2026-12-14": 989.59
+    "2026-12-14": 989.59,
+    "2026-12-15": 978.0,
+    "2026-12-16": 981.94
    }
   },
   "Haiku global diversification via US-listed ADRs and ETFs": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Broad S&P 500 core with international and energy exposure, rotated from concentrated dividend-yield positions to capture Q4 market participation while maintaining income and defensive positioning",
-   "nav": 983.44,
-   "growth_pct": -1.66,
-   "max_drawdown_pct": -5.98,
+   "nav": 976.31,
+   "growth_pct": -2.37,
+   "max_drawdown_pct": -6.82,
    "gross_exposure_pct": 83,
    "n_positions": 7,
    "cash_pct": 17,
@@ -4163,16 +4201,18 @@
     "2026-12-11": 990.09,
     "2026-12-12": 990.11,
     "2026-12-13": 990.13,
-    "2026-12-14": 983.44
+    "2026-12-14": 983.44,
+    "2026-12-15": 972.5,
+    "2026-12-16": 976.31
    }
   },
   "Haiku growth at a reasonable price": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Optimized defensive value with healthcare and energy focus, maintaining growth hedges through semiconductor equipment and crypto; elevated cash for macro volatility.",
-   "nav": 1027.38,
-   "growth_pct": 2.74,
-   "max_drawdown_pct": -5.17,
+   "nav": 1022.06,
+   "growth_pct": 2.21,
+   "max_drawdown_pct": -5.52,
    "gross_exposure_pct": 50,
    "n_positions": 8,
    "cash_pct": 50,
@@ -4385,15 +4425,17 @@
     "2026-12-11": 1029.63,
     "2026-12-12": 1029.76,
     "2026-12-13": 1029.82,
-    "2026-12-14": 1027.38
+    "2026-12-14": 1027.38,
+    "2026-12-15": 1021.45,
+    "2026-12-16": 1022.06
    }
   },
   "Haiku macro/sector rotation": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Low-volatility, staples and utilities defensives, a gold hedge and a short semiconductor position, with 25% cash.",
-   "nav": 1022.65,
-   "growth_pct": 2.26,
+   "nav": 1011.85,
+   "growth_pct": 1.19,
    "max_drawdown_pct": -4.55,
    "gross_exposure_pct": 75,
    "n_positions": 5,
@@ -4596,16 +4638,18 @@
     "2026-12-11": 1021.59,
     "2026-12-12": 1021.61,
     "2026-12-13": 1021.63,
-    "2026-12-14": 1022.65
+    "2026-12-14": 1022.65,
+    "2026-12-15": 1018.16,
+    "2026-12-16": 1011.85
    }
   },
   "Haiku price momentum": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Defensive sector-rotation book: 68% in energy, value, financials and biotech longs with stop-losses and take-profits, and 32% in cash at 4% APY, after exiting TNA, KRE and EEM.",
-   "nav": 923.65,
-   "growth_pct": -7.64,
-   "max_drawdown_pct": -10.52,
+   "nav": 920.92,
+   "growth_pct": -7.91,
+   "max_drawdown_pct": -10.78,
    "gross_exposure_pct": 68,
    "n_positions": 4,
    "cash_pct": 32,
@@ -4798,15 +4842,17 @@
     "2026-12-11": 927.46,
     "2026-12-12": 927.51,
     "2026-12-13": 927.56,
-    "2026-12-14": 923.65
+    "2026-12-14": 923.65,
+    "2026-12-15": 917.71,
+    "2026-12-16": 920.92
    }
   },
   "Haiku quality compounders": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Quality growth compounders focused on AI infrastructure and semiconductor supply chain, leveraging foundational and enabling positions distinct from mega-cap concentration.",
-   "nav": 808.77,
-   "growth_pct": -19.12,
+   "nav": 828.78,
+   "growth_pct": -17.12,
    "max_drawdown_pct": -22.12,
    "gross_exposure_pct": 79,
    "n_positions": 8,
@@ -5020,15 +5066,17 @@
     "2026-12-11": 823.73,
     "2026-12-12": 823.75,
     "2026-12-13": 823.78,
-    "2026-12-14": 808.77
+    "2026-12-14": 808.77,
+    "2026-12-15": 803.97,
+    "2026-12-16": 828.78
    }
   },
   "Haiku small/mid-cap growth": {
    "model": "haiku",
    "group": "fleet",
    "strategy": "Rate-defensive quality core: a single MSFT position with the rest of the book in cash, while the Fed and yields are hawkish and the semiconductor and small-cap names are under pressure.",
-   "nav": 910.54,
-   "growth_pct": -8.95,
+   "nav": 910.74,
+   "growth_pct": -8.93,
    "max_drawdown_pct": -9.84,
    "gross_exposure_pct": 12,
    "n_positions": 1,
@@ -5195,15 +5243,17 @@
     "2026-12-11": 910.24,
     "2026-12-12": 910.34,
     "2026-12-13": 910.44,
-    "2026-12-14": 910.54
+    "2026-12-14": 910.54,
+    "2026-12-15": 910.64,
+    "2026-12-16": 910.74
    }
   },
   "Sonnet concentrated AI/technology": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Cross-sector momentum/relative-value book, long confirmed sector breakouts (biotech, regional banks) and short confirmed breakdowns (long-duration Treasuries), deliberately kept free of AI/semis exposure so it expresses a different macro/rotation view than the Round 2 concentrated-AI book; this week trims the two long legs whose breakouts are stalling and leans harder into the short leg whose catalyst just got confirmed.",
-   "nav": 894.84,
-   "growth_pct": -10.52,
+   "nav": 896.98,
+   "growth_pct": -10.3,
    "max_drawdown_pct": -12.3,
    "gross_exposure_pct": 65,
    "n_positions": 3,
@@ -5388,15 +5438,17 @@
     "2026-12-11": 896.31,
     "2026-12-12": 896.36,
     "2026-12-13": 896.41,
-    "2026-12-14": 894.84
+    "2026-12-14": 894.84,
+    "2026-12-15": 894.92,
+    "2026-12-16": 896.98
    }
   },
   "Sonnet contrarian turnarounds": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Rotate fully into the sector breakouts the tape has now actually confirmed -- regional banks on a just-delivered NIM-widening catalyst, biotech on a live bullish-flag breakout and record M&A dealmaking, gold miners on a continuing multi-month winning streak -- and close the short semis leg that the market has spent the last week disconfirming rather than fight a still-accelerating momentum trade with open-ended downside.",
-   "nav": 891.93,
-   "growth_pct": -10.81,
+   "nav": 892.98,
+   "growth_pct": -10.7,
    "max_drawdown_pct": -13.53,
    "gross_exposure_pct": 66,
    "n_positions": 3,
@@ -5581,15 +5633,17 @@
     "2026-12-11": 892.37,
     "2026-12-12": 892.44,
     "2026-12-13": 892.51,
-    "2026-12-14": 891.93
+    "2026-12-14": 891.93,
+    "2026-12-15": 890.69,
+    "2026-12-16": 892.98
    }
   },
   "Sonnet deep value": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Relative-value mean-reversion and low-vol carry harvesting: long defensive/oversold laggards (low-vol equity, biotech, and gold miners re-added after a likely whipsaw stop-out) funded largely by cash, with a reduced short against the still-extreme AI-momentum extension in memory names ahead of its earnings print.",
-   "nav": 993.91,
-   "growth_pct": -0.61,
+   "nav": 991.7,
+   "growth_pct": -0.83,
    "max_drawdown_pct": -5.19,
    "gross_exposure_pct": 48,
    "n_positions": 5,
@@ -5677,7 +5731,7 @@
     "2026-08-24": 1000.82,
     "2026-08-25": 1004.08,
     "2026-08-26": 1003.05,
-    "2026-08-27": 1003.07,
+    "2026-08-27": 1003.08,
     "2026-08-28": 997.67,
     "2026-08-29": 997.74,
     "2026-08-30": 997.8,
@@ -5786,15 +5840,17 @@
     "2026-12-11": 994.87,
     "2026-12-12": 994.95,
     "2026-12-13": 995.02,
-    "2026-12-14": 993.91
+    "2026-12-14": 993.91,
+    "2026-12-15": 990.23,
+    "2026-12-16": 991.7
    }
   },
   "Sonnet dividend growth and income": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Defensive real-assets and high-current-yield income (monthly-pay net-lease REIT, midstream energy, utilities, broad high-yield and international dividend growers, plus a preferred-stock income sleeve) sized down and de-hedged after the prior tactical gold-miner short proved to be fighting a structural bull trend.",
-   "nav": 954.34,
-   "growth_pct": -4.57,
+   "nav": 948.99,
+   "growth_pct": -5.1,
    "max_drawdown_pct": -5.81,
    "gross_exposure_pct": 57,
    "n_positions": 6,
@@ -5966,7 +6022,7 @@
     "2026-11-01": 971.1,
     "2026-11-02": 969.92,
     "2026-11-03": 968.84,
-    "2026-11-04": 973.83,
+    "2026-11-04": 973.82,
     "2026-11-05": 963.59,
     "2026-11-06": 959.67,
     "2026-11-07": 959.72,
@@ -6006,16 +6062,18 @@
     "2026-12-11": 954.44,
     "2026-12-12": 954.5,
     "2026-12-13": 954.55,
-    "2026-12-14": 954.34
+    "2026-12-14": 954.34,
+    "2026-12-15": 949.61,
+    "2026-12-16": 948.99
    }
   },
   "Sonnet global diversification via US-listed ADRs and ETFs": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "A quality-tilted basket of individual US-listed ADRs spanning Europe and developed Asia (semis, enterprise software, pharma, staples, electronics), sized conservatively with a large cash buffer against a still-hawkish Fed and firm dollar.",
-   "nav": 945.89,
-   "growth_pct": -5.41,
-   "max_drawdown_pct": -6.66,
+   "nav": 939.16,
+   "growth_pct": -6.08,
+   "max_drawdown_pct": -7.14,
    "gross_exposure_pct": 58,
    "n_positions": 5,
    "cash_pct": 42,
@@ -6217,16 +6275,18 @@
     "2026-12-11": 947.34,
     "2026-12-12": 947.4,
     "2026-12-13": 947.46,
-    "2026-12-14": 945.89
+    "2026-12-14": 945.89,
+    "2026-12-15": 943.87,
+    "2026-12-16": 939.16
    }
   },
   "Sonnet growth at a reasonable price": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Round 3: momentum/regime rotation, trimmed further to the legs that survive a hawkish-Fed reality check -- financials (JPM) and a trimmed biotech position (XBI) whose breakout is losing steam, a healthcare profit-take (ELV), an energy leg (CVX) sized up on a geopolitically-driven oil spike -- with the MSTR short covered after its 'cracking blow-off top' thesis was invalidated by a regulatory-driven rally, and cash raised sharply to 49%.",
-   "nav": 932.96,
-   "growth_pct": -6.7,
-   "max_drawdown_pct": -7.64,
+   "nav": 927.83,
+   "growth_pct": -7.22,
+   "max_drawdown_pct": -8.45,
    "gross_exposure_pct": 51,
    "n_positions": 4,
    "cash_pct": 49,
@@ -6411,16 +6471,18 @@
     "2026-12-11": 939.23,
     "2026-12-12": 939.29,
     "2026-12-13": 939.34,
-    "2026-12-14": 932.96
+    "2026-12-14": 932.96,
+    "2026-12-15": 924.86,
+    "2026-12-16": 927.83
    }
   },
   "Sonnet macro/sector rotation": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Catalyst-driven sector rotation with a reduced financials/regional-bank overweight after the hike thesis weakened, plus defensive/healthcare longs, a consumer-discretionary short and ~46% cash.",
-   "nav": 949.76,
-   "growth_pct": -5.02,
-   "max_drawdown_pct": -6.47,
+   "nav": 948.53,
+   "growth_pct": -5.15,
+   "max_drawdown_pct": -6.61,
    "gross_exposure_pct": 54,
    "n_positions": 6,
    "cash_pct": 46,
@@ -6627,15 +6689,17 @@
     "2026-12-11": 953.36,
     "2026-12-12": 953.4,
     "2026-12-13": 953.44,
-    "2026-12-14": 949.76
+    "2026-12-14": 949.76,
+    "2026-12-15": 946.68,
+    "2026-12-16": 948.53
    }
   },
   "Sonnet price momentum": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Concentrated, leveraged expression of the same price-momentum mandate as the Round 2 book: leveraged semiconductors and BTC spot as the highest-conviction uptrends, a leveraged oil & gas E&P vehicle for beta-heavy energy exposure, and a utilities short as the cleanest confirmed negative-momentum trend on the board - zero symbol overlap with the Round 2 book.",
-   "nav": 932.98,
-   "growth_pct": -6.7,
+   "nav": 933.78,
+   "growth_pct": -6.62,
    "max_drawdown_pct": -13.88,
    "gross_exposure_pct": 80,
    "n_positions": 4,
@@ -6829,15 +6893,17 @@
     "2026-12-11": 933.91,
     "2026-12-12": 933.99,
     "2026-12-13": 934.06,
-    "2026-12-14": 932.98
+    "2026-12-14": 932.98,
+    "2026-12-15": 933.94,
+    "2026-12-16": 933.78
    }
   },
   "Sonnet quality compounders": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Post-FOMC reassessment: retire the two momentum-breakdown shorts that the tape has now falsified, flip gold exposure long to ride the actual breakout, upsize the working biotech M&A idiosyncratic long, and add one new distinct quality-compounder name, while keeping half the book in cash given standing AI-bubble drawdown risk flagged in the market.",
-   "nav": 971.91,
-   "growth_pct": -2.81,
+   "nav": 971.63,
+   "growth_pct": -2.84,
    "max_drawdown_pct": -6.41,
    "gross_exposure_pct": 50,
    "n_positions": 3,
@@ -7022,16 +7088,18 @@
     "2026-12-11": 969.43,
     "2026-12-12": 969.5,
     "2026-12-13": 969.56,
-    "2026-12-14": 971.91
+    "2026-12-14": 971.91,
+    "2026-12-15": 967.73,
+    "2026-12-16": 971.63
    }
   },
   "Sonnet small/mid-cap growth": {
    "model": "sonnet",
    "group": "fleet",
    "strategy": "Sector-relative-value rotation: long the laggard cyclical/value sectors turning up (regional banks, financials, biotech via IBB), now run long-only after closing the gold-miner short whose 'topping' premise the tape does not currently support, with hard stops for risk discipline.",
-   "nav": 958.49,
-   "growth_pct": -4.15,
-   "max_drawdown_pct": -6.96,
+   "nav": 958.08,
+   "growth_pct": -4.19,
+   "max_drawdown_pct": -7.01,
    "gross_exposure_pct": 36,
    "n_positions": 3,
    "cash_pct": 64,
@@ -7131,7 +7199,7 @@
     "2026-09-21": 968.73,
     "2026-09-22": 967.39,
     "2026-09-23": 963.12,
-    "2026-09-24": 965.71,
+    "2026-09-24": 965.72,
     "2026-09-25": 967.76,
     "2026-09-26": 967.83,
     "2026-09-27": 967.9,
@@ -7212,15 +7280,17 @@
     "2026-12-11": 959.97,
     "2026-12-12": 960.05,
     "2026-12-13": 960.13,
-    "2026-12-14": 958.49
+    "2026-12-14": 958.49,
+    "2026-12-15": 955.82,
+    "2026-12-16": 958.08
    }
   },
   "Opus 5 carry": {
    "model": "opus",
    "group": "opus5",
    "strategy": "A long-only floating-rate carry book that concentrates two-thirds of capital in top-of-capital-structure AAA CLO floaters across two managers, whose coupons reset upward with every Fed hike while the engine's cash rate stays fixed at 4%, keeps a right-sized fee-based midstream sleeve as the energy-inflation hedge, sells a little index variance, and holds a reduced 10% cash buffer.",
-   "nav": 970.26,
-   "growth_pct": -2.97,
+   "nav": 968.76,
+   "growth_pct": -3.12,
    "max_drawdown_pct": -4.75,
    "gross_exposure_pct": 90,
    "n_positions": 4,
@@ -7401,15 +7471,17 @@
     "2026-12-11": 970.27,
     "2026-12-12": 970.28,
     "2026-12-13": 970.29,
-    "2026-12-14": 970.26
+    "2026-12-14": 970.26,
+    "2026-12-15": 966.87,
+    "2026-12-16": 968.76
    }
   },
   "Opus 5 dispersion": {
    "model": "opus",
    "group": "opus5",
    "strategy": "Beta-matched dispersion book: a 52.5% long basket of nine large caps with high residual-to-SPY volatility and low pairwise residual correlation, concentrated in the legs whose idiosyncratic drivers are confirmed by hard data (CME on record-high rates volatility, NEM on gold FCF), hedged by a 34.5% SPY short sized to Blume-adjusted basket beta for net index beta near zero, with 13% cash.",
-   "nav": 1048.39,
-   "growth_pct": 4.84,
+   "nav": 1038.05,
+   "growth_pct": 3.81,
    "max_drawdown_pct": -6.52,
    "gross_exposure_pct": 87.0,
    "n_positions": 10,
@@ -7638,15 +7710,17 @@
     "2026-12-11": 1051.73,
     "2026-12-12": 1051.72,
     "2026-12-13": 1051.71,
-    "2026-12-14": 1048.39
+    "2026-12-14": 1048.39,
+    "2026-12-15": 1046.08,
+    "2026-12-16": 1038.05
    }
   },
   "Opus 5 event driven": {
    "model": "opus",
    "group": "opus5",
    "strategy": "A single dated binary catalyst: a 22% long in Brighthouse Financial (BHF) into the 6 December 2026 outside date of its $70/share cash merger with Aquarian, with the other 78% in cash at 4% APY until a new tape-datable event qualifies.",
-   "nav": 908.95,
-   "growth_pct": -9.1,
+   "nav": 909.15,
+   "growth_pct": -9.08,
    "max_drawdown_pct": -13.86,
    "gross_exposure_pct": 22,
    "n_positions": 1,
@@ -7803,15 +7877,17 @@
     "2026-12-11": 908.66,
     "2026-12-12": 908.75,
     "2026-12-13": 908.85,
-    "2026-12-14": 908.95
+    "2026-12-14": 908.95,
+    "2026-12-15": 909.05,
+    "2026-12-16": 909.15
    }
   },
   "Opus 5 mean reversion": {
    "model": "opus",
    "group": "opus5",
    "strategy": "Concentrated long book of oversold US large-cap quality whose drawdown cause is macro or sector-wide rather than company-specific: GD, HON and MSFT held at existing weights, CSCO trimmed after its reversion completed, SNPS cut to half size ahead of its 12-08 earnings print, with 50% cash at 4% through the 12-08/09 Fed meeting.",
-   "nav": 1048.78,
-   "growth_pct": 4.88,
+   "nav": 1038.08,
+   "growth_pct": 3.81,
    "max_drawdown_pct": -7.79,
    "gross_exposure_pct": 50,
    "n_positions": 5,
@@ -8004,15 +8080,17 @@
     "2026-12-11": 1048.63,
     "2026-12-12": 1048.69,
     "2026-12-13": 1048.75,
-    "2026-12-14": 1048.78
+    "2026-12-14": 1048.78,
+    "2026-12-15": 1038.82,
+    "2026-12-16": 1038.08
    }
   },
   "Opus 5 pairs": {
    "model": "opus",
    "group": "opus5",
    "strategy": "A single same-industry relative-value pair built on a company-specific guidance divergence - long UAL / short AAL in airlines at 15% per side (30% gross) - with the steel pair closed and 70% in cash at 4%.",
-   "nav": 996.56,
-   "growth_pct": -0.34,
+   "nav": 999.29,
+   "growth_pct": -0.07,
    "max_drawdown_pct": -2.86,
    "gross_exposure_pct": 30,
    "n_positions": 2,
@@ -8176,16 +8254,18 @@
     "2026-12-11": 1000.34,
     "2026-12-12": 1000.41,
     "2026-12-13": 1000.47,
-    "2026-12-14": 996.56
+    "2026-12-14": 996.56,
+    "2026-12-15": 998.35,
+    "2026-12-16": 999.29
    }
   },
   "Opus 5 seasonality": {
    "model": "opus",
    "group": "opus5",
    "strategy": "Midterm-year post-election / 'best six months' seasonality book: a re-entered and smaller core SPY leg plus IWM and financials held into the historically strong Thanksgiving-through-January window, a small distillate-season refiner leg (VLO), no crypto, and 42% cash.",
-   "nav": 896.66,
-   "growth_pct": -10.33,
-   "max_drawdown_pct": -12.32,
+   "nav": 895.3,
+   "growth_pct": -10.47,
+   "max_drawdown_pct": -12.98,
    "gross_exposure_pct": 58,
    "n_positions": 4,
    "cash_pct": 42,
@@ -8368,15 +8448,17 @@
     "2026-12-11": 901.51,
     "2026-12-12": 901.55,
     "2026-12-13": 901.6,
-    "2026-12-14": 896.66
+    "2026-12-14": 896.66,
+    "2026-12-15": 889.97,
+    "2026-12-16": 895.3
    }
   },
   "Opus 5 trend following": {
    "model": "opus",
    "group": "opus5",
    "strategy": "Systematic time-series trend on signals refreshed through the 2026-12-04 close: long where price is above both the 50- and 200-day MAs with positive 3-month momentum (XLV, XLP, UUP, XLU, XLY), short where both are broken with negative 3-month momentum (GLD, SLV, COPX, URA, EEM, XLK, SMH, IWM, DBA, QQQ, FXI, EFA). New entries need a 2% momentum and 1% MA-gap buffer, existing legs exit only when their signal breaks, legs are sized inversely to 20-day realized vol, and the rest sits in cash.",
-   "nav": 965.09,
-   "growth_pct": -3.49,
+   "nav": 962.9,
+   "growth_pct": -3.71,
    "max_drawdown_pct": -6.56,
    "gross_exposure_pct": 87.0,
    "n_positions": 17,
@@ -8660,15 +8742,17 @@
     "2026-12-11": 958.58,
     "2026-12-12": 958.56,
     "2026-12-13": 958.53,
-    "2026-12-14": 965.09
+    "2026-12-14": 965.09,
+    "2026-12-15": 963.96,
+    "2026-12-16": 962.9
    }
   },
   "Opus 5 unrestricted": {
    "model": "opus",
    "group": "opus5",
    "strategy": "Mostly cash (92%) after closing the refiner longs, with a small 8% short in Valero as a stop-protected bet that the war-driven diesel crack keeps normalizing.",
-   "nav": 1036.63,
-   "growth_pct": 3.66,
+   "nav": 1036.24,
+   "growth_pct": 3.62,
    "max_drawdown_pct": -8.76,
    "gross_exposure_pct": 8,
    "n_positions": 1,
@@ -8825,16 +8909,18 @@
     "2026-12-11": 1036.0,
     "2026-12-12": 1036.1,
     "2026-12-13": 1036.2,
-    "2026-12-14": 1036.63
+    "2026-12-14": 1036.63,
+    "2026-12-15": 1037.67,
+    "2026-12-16": 1036.24
    }
   },
   "Opus 5 vol regime": {
    "model": "opus",
    "group": "opus5",
    "strategy": "High-vol regime defense: roughly beta-neutral low-beta versus high-beta spread (long consumer staples XLP and integrated energy XLE against a trimmed short in small caps IWM), with 57% cash at 4% until equity vol fully mean-reverts.",
-   "nav": 988.67,
-   "growth_pct": -1.13,
-   "max_drawdown_pct": -4.15,
+   "nav": 985.35,
+   "growth_pct": -1.46,
+   "max_drawdown_pct": -4.36,
    "gross_exposure_pct": 43,
    "n_positions": 3,
    "cash_pct": 57,
@@ -9008,15 +9094,17 @@
     "2026-12-11": 988.24,
     "2026-12-12": 988.29,
     "2026-12-13": 988.33,
-    "2026-12-14": 988.67
+    "2026-12-14": 988.67,
+    "2026-12-15": 986.88,
+    "2026-12-16": 985.35
    }
   },
   "Opus Broadening": {
    "model": "opus",
    "group": "flagship",
    "strategy": "Broadening owned outside the US index-structure trade: currency-hedged Japan, European rearmament and international developed value as the equity core, plus US insurers, with the long-end Treasury short retired into cash.",
-   "nav": 897.04,
-   "growth_pct": -10.3,
+   "nav": 886.13,
+   "growth_pct": -11.39,
    "max_drawdown_pct": -13.23,
    "gross_exposure_pct": 68,
    "n_positions": 5,
@@ -9217,16 +9305,18 @@
     "2026-12-11": 902.54,
     "2026-12-12": 902.57,
     "2026-12-13": 902.61,
-    "2026-12-14": 897.04
+    "2026-12-14": 897.04,
+    "2026-12-15": 888.71,
+    "2026-12-16": 886.13
    }
   },
   "Opus Momentum": {
    "model": "opus",
    "group": "flagship",
    "strategy": "Net-low-beta real-asset and short-duration carry for an inflationary hiking regime: a short-dated TIPS and floating-rate Treasury anchor, a further-trimmed energy plus broad-commodity carry sleeve, and dividend-value, min-vol, consumer-staples and defensive-pharma risk premia.",
-   "nav": 971.88,
-   "growth_pct": -2.81,
-   "max_drawdown_pct": -6.29,
+   "nav": 964.65,
+   "growth_pct": -3.54,
+   "max_drawdown_pct": -7.1,
    "gross_exposure_pct": 86,
    "n_positions": 9,
    "cash_pct": 14,
@@ -9453,16 +9543,18 @@
     "2026-12-11": 976.88,
     "2026-12-12": 976.89,
     "2026-12-13": 976.91,
-    "2026-12-14": 971.88
+    "2026-12-14": 971.88,
+    "2026-12-15": 963.46,
+    "2026-12-16": 964.65
    }
   },
   "Opus Picks-and-Shovels": {
    "model": "opus",
    "group": "flagship",
    "strategy": "A shrunken real-asset electrification-bottleneck book: Eaton as the surviving grid-equipment leg, energy for the Middle East tail, a small gold-miner hedge, and 70% cash after copper, GE Vernova and Quanta stopped out into a hawkish-Fed selloff.",
-   "nav": 898.61,
-   "growth_pct": -10.14,
-   "max_drawdown_pct": -23.5,
+   "nav": 895.76,
+   "growth_pct": -10.42,
+   "max_drawdown_pct": -23.56,
    "gross_exposure_pct": 30,
    "n_positions": 3,
    "cash_pct": 70,
@@ -9646,15 +9738,17 @@
     "2026-12-11": 902.53,
     "2026-12-12": 902.59,
     "2026-12-13": 902.66,
-    "2026-12-14": 898.61
+    "2026-12-14": 898.61,
+    "2026-12-15": 893.33,
+    "2026-12-16": 895.76
    }
   },
   "Opus Quality Defensive": {
    "model": "opus",
    "group": "flagship",
    "strategy": "Long-only cross-asset carry and trend book, de-risked again: systematic managed-futures trend as the largest sleeve, the equity variance-premium sleeve held, a small midstream carry sleeve, the broken commodity-carry sleeve exited, and 50% cash at 4%.",
-   "nav": 946.56,
-   "growth_pct": -5.34,
+   "nav": 947.56,
+   "growth_pct": -5.24,
    "max_drawdown_pct": -8.27,
    "gross_exposure_pct": 50,
    "n_positions": 3,
@@ -9832,20 +9926,22 @@
     "2026-12-07": 951.58,
     "2026-12-08": 953.61,
     "2026-12-09": 951.74,
-    "2026-12-10": 949.86,
+    "2026-12-10": 949.85,
     "2026-12-11": 947.39,
     "2026-12-12": 947.44,
     "2026-12-13": 947.49,
-    "2026-12-14": 946.56
+    "2026-12-14": 946.56,
+    "2026-12-15": 942.49,
+    "2026-12-16": 947.56
    }
   },
   "Opus Value": {
    "model": "opus",
    "group": "flagship",
    "strategy": "A trend book that owns only what the tape currently confirms: staples, low-volatility and Berkshire as the leading defensive trends, a trimmed healthcare leg, a re-struck short in the broken technology trend, and 38% cash while the broad market, gold, energy and long bonds are below or at trend.",
-   "nav": 904.8,
-   "growth_pct": -9.52,
-   "max_drawdown_pct": -11.91,
+   "nav": 897.41,
+   "growth_pct": -10.26,
+   "max_drawdown_pct": -12.57,
    "gross_exposure_pct": 62,
    "n_positions": 5,
    "cash_pct": 38,
@@ -10043,7 +10139,9 @@
     "2026-12-11": 904.24,
     "2026-12-12": 904.27,
     "2026-12-13": 904.3,
-    "2026-12-14": 904.8
+    "2026-12-14": 904.8,
+    "2026-12-15": 899.35,
+    "2026-12-16": 897.41
    }
   }
  }
