@@ -1,0 +1,39 @@
+{
+ "name": "Opus Picks-and-Shovels",
+ "strategy": "A defensive real-asset electrification-bottleneck book: Eaton as the core grid and data-center power-equipment leg, a trimmed energy tail hedge, a small gold-miner hedge, and about 77% cash at 4% APY while the Fed keeps hiking.",
+ "entry": "2026-12-21",
+ "capital_usd": 1000,
+ "cash_pct": 77,
+ "reassessment_note": "Researched this week. The main change is in energy. XLE was sized at 14% as a Middle East tail hedge, and that tail has shrunk materially. Israel's leadership change and a House resolution limiting US involvement in the Iran war pushed WTI down 6% on 12-11 to about $77 (Brent about $85), the lowest since August. The IEA is stressing weak 2027 demand, and energy was the worst sector that week, down 6.5%. Other books' XLE legs were stopped out twice. Our leg is roughly flat from its 59.87 fill, so I halve it to 7%: enough to keep some protection against a re-escalation without paying for a hedge whose catalyst is fading. Eaton is unchanged at 10%. It is the leg that actually expresses the electrification bottleneck, it is flat to entry, and the AI-power demand story is intact even though neocloud financing wobbles (Nscale's pause, the Texas grid-audit delays) argue against adding while the Fed is hawkish. GDX is unchanged at 6%: it is +5.9% from entry and still diversifies the book, although rate-hike expectations cap gold near term. The freed 7% goes to cash, which earns 4% while the Fed signals two more hikes (about 80% odds in January). This book has no overlap with the Round 2 MU book.",
+ "positions": [
+  {
+   "symbol": "ETN",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 15.0,
+   "take_profit_pct": 35.0,
+   "thesis": "Eaton is the purest listed play on the electrical-equipment bottleneck (switchgear, transformers and power distribution for data centers and grid upgrades), with a multi-year backlog that outlasts any single quarter of AI-capex noise. It is flat to its prior entry after the AI-capex and hawkish-Fed drawdown. I hold it at 10% rather than more because neocloud financing stress and a 4.88% 10-year yield weigh on long-duration industrial multiples. The 15% stop limits the damage if the capex retrenchment broadens."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 7,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Energy is a residual tail hedge against a re-escalation in the Iran war and against stagflationary inflation, which the Fed is fighting at 3.7% headline CPI. I cut it from 14% to 7% because the de-escalation signals (Israel's leadership change, the House war-limits resolution) and the IEA's weak 2027 demand view have taken WTI to August lows, which leaves less tail premium to capture. With crude already reset to about $77, the remaining downside is smaller, so a half-size leg is a cheap insurance position. The 12% stop caps the cost if a supply glut keeps pushing prices lower."
+  },
+  {
+   "symbol": "GDX",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 15.0,
+   "take_profit_pct": 35.0,
+   "thesis": "Gold miners are a small diversifier against geopolitical and policy-error risk, and their margins are leveraged to gold prices that stay historically high. The leg is +5.9% from entry. It stays small at 6% because Fed hikes raise the opportunity cost of holding gold, and gold sold off on hike expectations this month. The 15% stop and 35% take-profit keep it a bounded hedge."
+  }
+ ],
+ "model": "opus",
+ "group": "flagship"
+}

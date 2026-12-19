@@ -1,0 +1,180 @@
+{
+ "name": "Opus 5 trend following",
+ "strategy": "Systematic time-series trend on signals refreshed through the 2026-12-18 close: long where price is above both the 50- and 200-day MAs with positive 3-month momentum (UUP, XLY, XLRE, INDA), short where both are broken with negative 3-month momentum (GLD, SLV, COPX, URA, EEM, XLK, SMH, IWM, DBA, QQQ, FXI, EFA, KRE, DBC, EWJ, EWZ, FXY). New entries need a 2% momentum and 1% MA-gap buffer, existing legs exit only when their signal breaks, legs are sized roughly inversely to 20-day realized vol, and the rest sits in cash.",
+ "entry": "2026-12-21",
+ "capital_usd": 1000,
+ "cash_pct": 8.0,
+ "reassessment_note": "I refreshed the signals from Yahoo daily closes through 2026-12-18 and applied the book's rules mechanically. Three defensive longs broke their signals and are closed: XLV is 1.9% below its 50DMA, XLP is 0.5% below, and XLU is below both MAs. All 12 shorts and the UUP/XLY longs remain intact, so they carry over at their existing weights and stops. Seven new legs clear the entry buffers: longs XLRE and INDA, and shorts KRE, DBC, EWJ, EWZ and FXY. They are vol-sized and trimmed for overlap. I left out SPY, DIA, XLI, MDY and XLB shorts, which failed a buffer or duplicated existing index shorts, and crypto, which is outside the ETF mandate. I also left out VNQ and FXE, which duplicate XLRE and UUP. News check: the tape is in a Fed-hiking, strong-dollar regime. The 12-17 rally of about 3% was Nvidia and chip-led after very low jobless claims, which pushed QQQ right onto its 50DMA. I am not overriding the system on one day's squeeze, but QQQ, XLK and SMH are the legs most at risk of breaking, and their stops bound the loss. Gross rises from 87% to about 92% because the new trend entries outweigh the closed longs.",
+ "positions": [
+  {
+   "symbol": "UUP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 4.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Dollar trend intact: +3.4% over 50DMA, +7.4% over 200DMA, +7.1% 3m momentum, with a hiking Fed backdrop; lowest vol in book (6.7%) so it carries the 10% cap."
+  },
+  {
+   "symbol": "XLY",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Still above both MAs (+0.8%/+2.2%) with +4.8% 3m momentum; vol ~25% keeps it at 5%. The 50DMA margin is thin, so this is the next long likely to break."
+  },
+  {
+   "symbol": "GLD",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4.5,
+   "stop_loss_pct": 10.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Gold downtrend firm: -6.1% under 50DMA, -15.1% under 200DMA, -16.2% 3m; leg is +3.6%."
+  },
+  {
+   "symbol": "SLV",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 14.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Silver -13%/-33% under its MAs, -35% 3m; ~60% vol keeps it small; leg +5.8%."
+  },
+  {
+   "symbol": "COPX",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Copper miners -11.6%/-23% under MAs, -30% 3m momentum; high vol so small weight."
+  },
+  {
+   "symbol": "URA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Uranium -5.5%/-29.6% under MAs, -29.5% 3m; signal intact despite a -2.4% leg."
+  },
+  {
+   "symbol": "EEM",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 11.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). EM -3.9%/-8.9% under MAs, -16% 3m; 20d vol elevated at ~42% so held at 3%."
+  },
+  {
+   "symbol": "XLK",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Tech still below both MAs (-1.8%/-2.7%) with -13.6% 3m momentum after the 12-17 Nvidia-led squeeze; leg is -7% but the signal has not broken, and the 15% stop bounds it. Vol ~56% keeps it small."
+  },
+  {
+   "symbol": "SMH",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 1.5,
+   "stop_loss_pct": 20.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Semis -3.5%/-10.9% under MAs, -21% 3m despite the 12-17 chip rally (NVDA +~12%); ~90% vol so only 1.5%; 20% stop caps damage if the squeeze becomes a trend reversal."
+  },
+  {
+   "symbol": "IWM",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Small caps -1.9%/-4.1% under MAs, -6.2% 3m; leg +1.3%."
+  },
+  {
+   "symbol": "DBA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 6,
+   "stop_loss_pct": 8.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Ags -2.2%/-4.4% under MAs, -8.5% 3m; low vol (10%) supports 6%."
+  },
+  {
+   "symbol": "QQQ",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 12.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Nasdaq-100 sits essentially on its 50DMA (-0.0%) and -1.2% under 200DMA with -8.6% 3m momentum; the signal is still technically intact, so the rule keeps it, but it is the most likely short to break next week and is held small."
+  },
+  {
+   "symbol": "FXI",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 7,
+   "stop_loss_pct": 9.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). China large caps -4.4%/-9.6% under MAs, -10.7% 3m; 17% vol supports 7%."
+  },
+  {
+   "symbol": "EFA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 6.5,
+   "stop_loss_pct": 8.0,
+   "thesis": "Kept unchanged from the 2026-12-07 leg (signal intact at the 12-18 close, so per the exit rule it stays; same weight and stop, no intended resize). Developed ex-US -3.4%/-4.1% under MAs, -7.4% 3m, consistent with the strong-dollar trend; leg +3.2%."
+  },
+  {
+   "symbol": "XLRE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 7,
+   "stop_loss_pct": 6.0,
+   "thesis": "New entry: real estate clears the entry buffers (+2.2% over 50DMA, +2.6% over 200DMA, +4.0% 3m momentum) with low 12.6% vol; replaces the broken defensive longs as the book's equity long sleeve. Chosen over VNQ (also qualifies) to avoid doubling the same exposure."
+  },
+  {
+   "symbol": "INDA",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 7.0,
+   "thesis": "New entry: India is the strongest equity trend in the universe (+4.8%/+7.7% over MAs, +9.1% 3m) at 14% vol, and diversifies the long side away from US sectors."
+  },
+  {
+   "symbol": "KRE",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4,
+   "stop_loss_pct": 9.0,
+   "thesis": "New entry: regional banks -11.6% under 50DMA, -13% under 200DMA, -15% 3m, clearing all buffers; 18% vol sizes it at ~4% after trimming for overlap with the IWM short."
+  },
+  {
+   "symbol": "DBC",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 8.0,
+   "thesis": "New entry: broad commodities -6.3%/-3.3% under MAs, -10.5% 3m; trimmed to 3% because DBA, COPX, SLV shorts already cover parts of the complex, but this adds the energy component."
+  },
+  {
+   "symbol": "EWJ",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 9.0,
+   "thesis": "New entry: Japan -2.4%/-3.0% under MAs, -9.2% 3m momentum, clearing the 1%/2% buffers; ~30% vol keeps it at 3%."
+  },
+  {
+   "symbol": "EWZ",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 14.0,
+   "thesis": "New entry: Brazil -9.4%/-14.8% under MAs, -19.4% 3m; high 44% vol means a small 2.5% weight and a wide stop."
+  },
+  {
+   "symbol": "FXY",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 5,
+   "stop_loss_pct": 4.0,
+   "thesis": "New entry: yen trend down (-1.6% under 50DMA, -1.7% under 200DMA, -2.7% 3m), clearing the buffers at very low 5% vol; consistent with the dollar-long trend. Held below the vol-implied size because UUP already carries some yen exposure."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

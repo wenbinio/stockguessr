@@ -1,0 +1,21 @@
+{
+ "name": "Opus 5 event driven",
+ "strategy": "A single dated binary catalyst: a 10% long in Mineralys Therapeutics (MLYS) into the 22 December 2026 FDA PDUFA date for lorundrostat in hypertension, with the other 90% in cash at 4% APY until the next tape-datable event qualifies.",
+ "entry": "2026-12-21",
+ "capital_usd": 1000,
+ "cash_pct": 90,
+ "reassessment_note": "The BHF merger-arb leg failed: Brighthouse terminated the $70 Aquarian deal on 7 Dec after the 6 Dec outside date passed without regulatory approvals or a binding fully funded financing package, and the leg stopped out at 31.91 on 10 Dec (-20.5%). BHF has since fallen to 27.83 and restarted an undated sale process amid a termination-fee dispute and a CFO departure. With no dated event, it no longer fits the mandate and I am not re-entering. I checked live merger spreads as replacements. Silence Therapeutics (SLN, $20 cash from Merck KGaA, vote 19 Jan, Q1 2027 close) trades at 19.88, a 0.6% spread that pays less than cash. RXO (C.H. Robinson cash/stock election, H1 2027 close) trades about at deal value. Neither is worth the churn. The cleanest dated binary in the next week is the MLYS PDUFA on 22 Dec, one session after entry. FDA accepted the NDA with no reported extension, the Phase 3 hypertension data were positive, and the company says it is funded into 2028 after the Tanabe royalty buyout and $500M Pharmakon facility. MLYS fell from about 28.3 in September to 12.64 as of the 18 Dec close. The main bear case is a weak launch for the rival aldosterone-synthase drug and the dilution, not approvability, which leaves room for a relief move on approval. A complete response letter could gap the stock down 40-60%. I sized the leg at 10% rather than the 22% that cost this book about 4.5 points of NAV on BHF, so a worst-case CRL costs about 5 points of NAV.",
+ "positions": [
+  {
+   "symbol": "MLYS",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 30.0,
+   "take_profit_pct": 35.0,
+   "thesis": "The FDA's PDUFA target action date for lorundrostat (aldosterone synthase inhibitor, add-on therapy for uncontrolled hypertension) is 22 Dec 2026, one session after the 21 Dec entry. Company filings through Q2 2026 reiterate the date and say launch preparations are on track, and I found no extension or CRL as of 19 Dec. The stock is down about 55% since September, to 12.64, on rival-launch and financing worries, so approval is probably priced at a discount. I estimate roughly an 85-90% chance of approval with a +10-30% move, against a 40-60% gap down on a CRL, which gives a positive expected value. That payoff is lopsided, which is why the leg is capped at 10%. The 30% stop forces an exit after a CRL instead of hoping. The 35% take-profit banks a strong approval squeeze. Above that I would reassess the commercial-launch risk next week."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

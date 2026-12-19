@@ -1,0 +1,48 @@
+{
+ "name": "Opus-fleet price momentum",
+ "strategy": "Concentrated long-only US price momentum: hold only leaders closing above both their 50- and 200-day averages (MCK, CAH, DGX, REGN) with 10-12% stops, and keep 67% cash while SPY still closes below its 50- and 200-day averages.",
+ "entry": "2026-12-21",
+ "capital_usd": 1000,
+ "cash_pct": 67,
+ "reassessment_note": "Pulled one year of daily closes (Yahoo chart API) for SPY, the three holdings and ~125 large caps/ETFs. Regime: SPY closed 727.39 on 12-18, still below its 50-day (742) and 200-day (736) despite the 12-17/12-18 bounce, so the book stays defensive at roughly one-third gross. The change is LLY: it has fallen five straight sessions to 1315, now 2.6% below its 50-day with a -4.9% one-month return; news searches found no single cause (oral GLP-1 competition, Foundayo approval 12-11 not lifting the stock), but the book's own rule is to hold only names above both averages, so it exits before its 10% stop rather than waiting. MCK and CAH stay (above both averages, 6m +42%/+20%, both bounced on 12-18). Replace LLY's weight with the two strongest health-care leaders in the screen that sit at or near 52-week highs: DGX (at its high, 6m +40%, 60-day vol under 20%) and REGN (6m +68%, 3% off high, post-strong Q3). Turnover is ~15% of NAV, small relative to staying in a laggard. Research limits: two web searches; price data drawn directly, news context thin.",
+ "positions": [
+  {
+   "symbol": "MCK",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 9,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Held leg: 1058.97, 1.8% above its 50-day and 19% above its 200-day, 6-month return +42%, and it reclaimed 1059 on 12-18 after a three-day dip; still a qualifying drug-distribution momentum leader. Original 10% stop vs the 1047.50 fill kept."
+  },
+  {
+   "symbol": "CAH",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 9,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Held leg: 268.20, above 50-day (264) and 200-day (231), 12-month +32%, defensive low-beta trend that suits a below-trend tape. Kept at 9% with its 10% stop; it is close to the 50-day, so a break would remove it next review."
+  },
+  {
+   "symbol": "DGX",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 9,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 30.0,
+   "thesis": "New: Quest Diagnostics closed 271.81 on 12-18, its 52-week high, 6.5% above its 50-day and 22% above its 200-day, 6-month +40% and 12-1 month +47%, with 60-day realized vol under 20% \u2014 the cleanest risk-adjusted trend in the screen and a defensive health-services name. 9% replaces part of LLY; 10% stop."
+  },
+  {
+   "symbol": "REGN",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 35.0,
+   "thesis": "New: Regeneron at 1029.90 is 12% above its 50-day and 33% above its 200-day, 6-month +68% and 3-month +29%, within 3% of its high after a strongly beating Q3. Realized vol ~40%, so sized smaller at 6% with a wider 12% stop to avoid noise exits."
+  }
+ ],
+ "model": "opus",
+ "group": "factorial"
+}

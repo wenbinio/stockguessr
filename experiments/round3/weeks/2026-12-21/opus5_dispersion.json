@@ -1,0 +1,85 @@
+{
+ "name": "Opus 5 dispersion",
+ "strategy": "Beta-matched dispersion book: a 43.5% long basket of eight large caps with high residual-to-SPY volatility and low pairwise residual correlation, led by CME (record rates/FX/equity-index volume), with NEM cut to a half position after gold's regime break, hedged by a 30.5% SPY short sized to Blume-adjusted basket beta (~0.70 x 43.5% = 30.5%) for net index beta near zero, with 26% cash at 4%.",
+ "entry": "2026-12-21",
+ "capital_usd": 1000,
+ "cash_pct": 26,
+ "reassessment_note": "Two changes, both small. (1) NEM halved from 8% to 4%: the leg was sized on 'gold FCF confirmed by hard data', but research shows gold has broken regime - spot fell 3.3% to ~$3,710 on Dec 10 after the Fed signalled higher-for-longer, is down ~35% from its January peak and is on course for its worst year since 2013; NEM is -9.2% on the leg. The idiosyncratic FCF driver is now a falling-commodity beta, so the confirmation that justified the extra size is gone; I keep a half position because NEM still offers low SPY correlation for dispersion. (2) SPY short cut from 34.5% to 30.5%: after the AKAM stop-out (Nov 5) and the NEM trim, the long basket is 43.5%, not the 52.5% the hedge was sized for, so the old short left the book net short index beta; at Blume-adjusted betas (CME .60, NEM/MCK/DG .67, CI/HII/TRV .73, SLB 1.0) the basket beta-dollar is ~30.5%. CME is confirmed and kept at 12% top weight: CME reported record November ADV of 39.5M contracts (+19% y/y, record Treasury futures/options and equity-index volume) and single-day records in FX Spot+ and EUR/USD futures on Dec 9-10. CI kept: Cigna said ~Dec 11 it will reaffirm 2026 adjusted EPS of at least $30.60, and the stock (~$255) trades well below Street targets after the Evernorth PBM-margin derating. Other legs (MCK, HII, DG, TRV, SLB) have no new negative news I found and are carried at unchanged weights. Research was limited to a handful of web searches (CME, gold/NEM, Cigna); I did not find leg-level December price data beyond the packet marks. Note that re-registering resets entry fills, so stops are re-anchored at the 12-21 close; churn is 2bps per side on equities, a few basis points of NAV at most.",
+ "positions": [
+  {
+   "symbol": "CME",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 12.0,
+   "stop_loss_pct": 13.0,
+   "thesis": "Top weight because its idiosyncratic driver is confirmed by hard data: record November 2026 ADV of 39.5M contracts (+19% y/y, second-highest month ever) with all-time-record Treasury futures/options and record equity-index volume, plus single-day records in FX Spot+ ($13.6B) and EUR/USD futures on Dec 9-10 as a hawkish Fed keeps rates volatility high. Volume-driven earnings are weakly correlated with SPY direction, which is what a dispersion leg needs. Leg is +13.1%; 13% stop from the new entry protects the gain."
+  },
+  {
+   "symbol": "NEM",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4.0,
+   "stop_loss_pct": 15.0,
+   "take_profit_pct": 40.0,
+   "thesis": "Halved from 8%. Gold has fallen ~35% from its January peak and dropped 3.3% on Dec 10 on a higher-for-longer Fed, so the 'gold FCF' confirmation that justified a large weight no longer holds. Kept at 4% because NEM remains one of the lowest-SPY-correlation large caps available and gold at ~$3,700 still leaves it highly cash-generative; a gold rebound is a genuine residual driver. Tighter 15% stop from the new entry caps further damage if the gold slide continues."
+  },
+  {
+   "symbol": "MCK",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Drug-distribution volume and specialty/oncology growth drive earnings independently of the macro cycle; the leg is +10.9% and I found no new negative news, so it is carried at unchanged weight as a defensive, low-beta residual leg."
+  },
+  {
+   "symbol": "CI",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6.0,
+   "stop_loss_pct": 16.0,
+   "thesis": "Cigna said around Dec 11 it will reaffirm 2026 adjusted EPS of at least $30.60 and its dividend; at ~$255 (leg -9.6%) it trades at ~8x that and well below Street targets after the Express Scripts PBM-rebate derating. Its driver is PBM policy and client repricing, not the index, so it diversifies the basket; the reaffirmation removes the near-term guidance-cut risk. 16% stop from the new entry."
+  },
+  {
+   "symbol": "HII",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Shipbuilding is driven by Navy budget appropriations and yard throughput, residual to SPY; the leg is +17.4% and no new negative news found, so carried at the same weight with the stop re-anchored to protect the gain."
+  },
+  {
+   "symbol": "SLB",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4.0,
+   "stop_loss_pct": 18.0,
+   "take_profit_pct": 35.0,
+   "thesis": "Oilfield services keyed to international/offshore upstream spending and crude, a driver largely orthogonal to the large-cap tech-led index; leg is -7.6% but within its stop band and still provides the basket's energy residual exposure. Kept small at 4% given the weak oil tape."
+  },
+  {
+   "symbol": "DG",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 3.0,
+   "stop_loss_pct": 14.0,
+   "thesis": "Discount retail turnaround (store execution, shrink, trade-down demand) is company-specific and countercyclical; leg +11.6%, carried at a small weight as a low-correlation residual leg."
+  },
+  {
+   "symbol": "TRV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 12.0,
+   "thesis": "P&C underwriting margins and catastrophe losses drive Travelers' earnings independent of equity direction; small 2.5% weight as a diversifier with a 12% stop."
+  },
+  {
+   "symbol": "SPY",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 30.5,
+   "thesis": "Index hedge resized to the shrunken long basket: 43.5% long at Blume-adjusted beta ~0.70 equals ~30.5% beta-dollars, so net index beta is near zero and the book's P&L comes from dispersion of the long legs rather than SPY direction. The prior 34.5% short was sized for a 52.5% basket and left the book net short after the AKAM stop and NEM trim."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}
