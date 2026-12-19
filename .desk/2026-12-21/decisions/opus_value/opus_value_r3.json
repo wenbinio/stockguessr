@@ -1,0 +1,15 @@
+{"name": "Opus Value",
+ "strategy": "A trend book that owns only what the tape currently confirms: Berkshire as the strongest defensive trend (enlarged), staples and healthcare kept above their 200-day averages, low-volatility dropped after losing its trend, a smaller tighter-stopped short in still-downtrending technology, and 48% cash while SPY, gold, energy, bonds and small caps sit below trend.",
+ "entry": "2026-12-21", "capital_usd": 1000,
+ "cash_pct": 48,
+ "reassessment_note": "I pulled one year of daily closes (to 12-18) for the book and the main ETFs and re-ran the trend test of price against the 50- and 200-day averages. SPY (727 vs 742/736), IWM, GLD, TLT, XLE and XLU are all below both, so the book should still be mostly defensive and in cash. SPLV has slipped to its 200-day (74.61 vs 74.68) and is down 3.4% in a month, so the tape no longer confirms it and I exit. Berkshire is the clearest uptrend (576 vs 561/510, +14% in three months), so it goes from 10% to 14%. XLP and XLV are a little below their 50-day but well above their 200-day: kept, with stops tightened to 6%. XLK is still below both averages (168.3 vs 171.4/173.1) and is down 14% in three months, but it ran from 152 to 168 in three sessions on a chip rally (Nasdaq's best day in three weeks on 12-17), so the trend is being tested. I cut the short from 10% to 8% and give it a 5% stop (about 177), which fires if XLK reclaims its 200-day decisively. No overlap with the Round 2 book.",
+ "positions": [
+   {"symbol": "BRK-B", "kind": "equity", "side": "long", "weight_pct": 14, "stop_loss_pct": 8.0,
+    "thesis": "The strongest confirmed trend in the defensive set: 576 is above a rising 50-day (561) and far above the 200-day (510), +14% over three months while SPY fell 6%. Raised from 10% to 14% with part of the SPLV money; the 8% stop sits near the 50-day."},
+   {"symbol": "XLP", "kind": "equity", "side": "long", "weight_pct": 18, "stop_loss_pct": 6.0,
+    "thesis": "Staples (89.14) are just under their 50-day (89.6) but well above the 200-day (85.3) and up 7.7% over three months, so the primary trend is still up while the broad market is down. Kept at 18%; the stop is tightened to 6% (~84), roughly the 200-day, so a real trend break forces an exit."},
+   {"symbol": "XLV", "kind": "equity", "side": "long", "weight_pct": 12, "stop_loss_pct": 6.0,
+    "thesis": "Healthcare (178) is pulling back toward but remains far above its 200-day (163) and is up ~5% over three months, a leadership trend in a falling market. Kept at 12% with a 6% stop that limits the damage if the pullback turns into a break."},
+   {"symbol": "XLK", "kind": "equity", "side": "short", "weight_pct": 8, "stop_loss_pct": 5.0, "take_profit_pct": 20.0,
+    "thesis": "Technology remains in a downtrend (168.3, below the 50-day 171.4 and 200-day 173.1, -14% over three months, Nasdaq-100 about 16% off its October peak, Fed-hike fears and AI-capex doubts unresolved), but a three-day 10% squeeze is testing it. Trimmed from 10% to 8% with a 5% stop (~177): if XLK closes decisively above its 200-day the trend thesis is wrong and the book exits."}
+ ]}
