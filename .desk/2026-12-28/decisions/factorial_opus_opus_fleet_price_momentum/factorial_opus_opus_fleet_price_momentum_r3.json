@@ -1,1 +1,82 @@
-{"decision":"HOLD","reason":"Provisional: all four legs are above entry and were trend-qualified last week; research pending."}
+{
+ "name": "Opus-fleet price momentum",
+ "strategy": "Concentrated long-only US price momentum: hold only leaders closing above both their 50- and 200-day averages and near 52-week highs (health-care distribution, labs, hospitals, tools, biotech, plus cybersecurity and Cisco), each with a stop, with cash cut from 67% to 27% now that SPY has reclaimed both its averages.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 27,
+ "reassessment_note": "The condition for holding 67% cash was SPY closing below its 50- and 200-day averages. That ended on 12-24: the S&P 500 closed at 7,431, about 0.3% above its 50-day and 0.5% above its 200-day, with 438 advancers to 60 decliners and VIX at 14.8 (TheStreet Pro; my own SPY pull agrees). Following the rule means redeploying. I go to 73% invested, not 100%, because the margin is thin: the index stalled at the same level on 12-01 and fell about 7% by 12-15, the 50-day is about to cross below the 200-day, futures put roughly 85% on a January Fed hike, and holiday liquidity is poor. If SPY closes back below both averages, the plan is to cut again at the next review. All four holdings are in profit and still above both averages, so all stay; MCK, DGX and REGN are raised, CAH is trimmed because its one-month return is slightly negative. New money goes to names in a roughly 130-symbol price screen that are at or near 52-week highs: THC, TMO, CIBR and CSCO. Passed on: PLTR (12-1 month return is -17%, 49% volatility), BIIB (its gain is largely one 12-03 jump), and semiconductors (SMH 15% below its 200-day). Main weakness: 58% of NAV is health care, while XLV itself is only level with its 50-day. Research limits: news searches found no December company-specific news for MCK, CAH or DGX, and no stated cause for THC's December rise, so those legs rest on price action.",
+ "positions": [
+  {
+   "symbol": "MCK",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Held leg, +3.2%. At 1092.86 it is 4% above its 50-day, 23% above its 200-day and 1% off its 52-week high, with a 6-month return of +43%. Volatility near 21% supports a full 10% weight. Risk is drug-pricing policy and reimbursement."
+  },
+  {
+   "symbol": "CAH",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 8,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Held leg, +3.2%. Still 4.5% above its 50-day and 20% above its 200-day, with +27% over 3 months. Trimmed from 9% to 8% because one-month return is -0.3% and it shares its driver with MCK, the stronger of the two."
+  },
+  {
+   "symbol": "DGX",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Held leg, +1.1%. Within 0.2% of its 52-week high, 6-month +30%, 12-1 month +54%, and only about 18% volatility: one of the steadiest trends in the screen, so it can carry 10%. Preferred over adding LH, which would duplicate the same lab-testing exposure."
+  },
+  {
+   "symbol": "REGN",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 9,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 35.0,
+   "thesis": "Held leg, +1.9%. Second-highest 6-month return in the screen (+66%), 1% off its high and 11% above its 50-day. Q3 revenue rose about 36% year on year. Raised from 6% because 20-day volatility has eased to about 21%; kept below 10% for Eylea biosimilar erosion and extension above trend."
+  },
+  {
+   "symbol": "THC",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 11,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 35.0,
+   "thesis": "New. 6-month +64%, 1-month +13%, 12-1 month +38%, and 0.2% off its 52-week high: strong on every horizon, so it is the largest leg. Hospitals re-rated after the November election on hopes that Medicaid cuts are delayed. That is also the risk, since the move could reverse if Congress stalls; hence a 12% stop."
+  },
+  {
+   "symbol": "TMO",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 11.0,
+   "take_profit_pct": 30.0,
+   "thesis": "New. Closed at a 52-week high of 728.27 on 12-24, 5% above its 50-day and 26% above its 200-day, 6-month +42%. DHR, A, WAT and IQV are also within about 1% of their highs, so this is a group trend rather than a single-stock move. Life-science tools have a different driver from distributors and labs."
+  },
+  {
+   "symbol": "CIBR",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 8,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 30.0,
+   "thesis": "New. The First Trust cybersecurity ETF closed at a record on 12-24, 6-month +40% and 1-month +26%, with PANW and FTNT leading on AI-driven attack fears. The ETF avoids single-name risk in a crowded group. Held to 8% because it is 16% above its 50-day, volatility is about 45% and valuations are high."
+  },
+  {
+   "symbol": "CSCO",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 7,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 30.0,
+   "thesis": "New. Closed at a 52-week high of 133.23, +42% in one month, after fiscal Q1 revenue grew 24% and a 3 December HSBC upgrade; next results are due in mid-February. The smallest leg because it is 24% above its 50-day and trades near 24x forward earnings against a five-year average of 16x, so a pullback is likely at some point."
+  }
+ ]
+}
