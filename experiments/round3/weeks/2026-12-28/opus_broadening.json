@@ -1,0 +1,46 @@
+{
+ "name": "Opus Broadening",
+ "strategy": "Broadening owned outside the United States: currency-hedged Japan, European rearmament and international developed value as the core, with US insurers retired and a larger cash balance.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 36,
+ "reassessment_note": "I am closing KIE. The insurance cycle is working against it: Swiss Re sees global P&C underwriting margins falling from 4.4% of premiums in 2026 to 1.7% in 2027 and near zero in 2028, and S&P expects reinsurance returns on equity to slip to 10-13% in 2027. KIE also holds life insurers and brokers, so this is not a verdict on every holding, but it is down 5.2% in a month and was the one leg outside the international thesis. Of the 14% released, 6 points go to EFV, 4 to VEA and 4 to cash. The international legs have firmed over four sessions (EFV +3.8%, VEA +2.8%, EUAD +6.8%, versus SPY +1.8%), but EFV and VEA still trail SPY over three months, so the additions are modest. DXJ and EUAD keep their weights. Searches did not identify the cause of EUAD's late-December jump or a current December ECB outlook, so I am not adding to EUAD on an unexplained move. Stops and targets restart from the new entry fill.",
+ "positions": [
+  {
+   "symbol": "EFV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 24,
+   "stop_loss_pct": 12.0,
+   "thesis": "Developed-market value outside the US, heavy in financials. A Bloomberg-sourced outlook has consensus European bank profits growing 13% in 2027 against 8% for the Stoxx 600. Up 3.8% in four sessions but still 5.6% lower over three months and below its 50-day average, so this is a measured increase from 18% to 24%, not a momentum bet."
+  },
+  {
+   "symbol": "DXJ",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 16,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 30.0,
+   "thesis": "The Bank of Japan hiked to 1.5% on 12-18 and the yen still weakened to about 161.8 per dollar while Japanese equities rose. That is the setup the currency hedge is meant for: DXJ gained 6.0% in a month against 3.7% for unhedged EWJ. Held at 16% because a sudden yen reversal would hurt its exporter-heavy holdings."
+  },
+  {
+   "symbol": "EUAD",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 14,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 35.0,
+   "thesis": "European rearmament is a multi-year budget story: a November Saxo note cites EU defence spending of EUR 454 billion in 2026, up from 418 billion in 2025. The fund is up 11% in a month. It stays at 14% rather than growing because Saxo also flags Rheinmetall's weaker outlook; the stop is tightened from 15% to 12% after the run."
+  },
+  {
+   "symbol": "VEA",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 12.0,
+   "thesis": "Broad developed ex-US equity adds sectors and countries that the value, Japan and defence legs miss. Up 2.8% in four sessions with the dollar index softer on 12-24, though still down 7.4% over three months. Raised from 6% to 10% as the diversified recipient of part of the KIE proceeds."
+  }
+ ],
+ "model": "opus",
+ "group": "flagship"
+}

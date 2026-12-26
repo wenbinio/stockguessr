@@ -1,0 +1,53 @@
+{
+ "name": "Opus Value",
+ "strategy": "A trend book that owns only what the tape confirms: Berkshire, staples, healthcare and now the equal-weight S&P 500 after broad participation returned, against a small tight-stopped short in technology that is still below its 200-day average, with 30% cash.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 30,
+ "reassessment_note": "Last week I held 48% cash because SPY and most groups were below trend. That condition has changed: on 12-24 SPY closed above both its 50- and 200-day averages, and TheStreet reports seven straight sessions with more than 300 S&P advancers and all 11 sectors up in four of six sessions. My rule says to own what is confirmed, so 18 points of cash go into RSP rather than SPY, because the equal-weight index has the longer record above its 200-day (57 of the last 60 sessions, now +4.1%) while SPY is only about 1% above. The other four legs keep their weights. I am not going fully invested: SPY cleared 7,400 on December 1 and then fell to 6,893 by December 15, holiday volume is thin, and futures reportedly price about an 85% chance of a January hike. Bonds, gold and small caps remain below trend and stay out; energy is above its 200-day but still below its 50-day. Re-registering resets every stop to the 12-28 fill.",
+ "positions": [
+  {
+   "symbol": "BRK-B",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 14,
+   "stop_loss_pct": 8.0,
+   "thesis": "Strongest trend I track: 14.9% above its 200-day average, 3.8% above its 50-day and within 1% of its 52-week high. Kept at 14% rather than enlarged because it is a single name and already extended from its long average."
+  },
+  {
+   "symbol": "XLP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 18,
+   "stop_loss_pct": 6.0,
+   "thesis": "Staples are 6.1% above the 200-day average and 3% below the high, but only level with the 50-day after a flat month, so the trend is intact without being strong. Held at 18% as the low-volatility anchor, with a 6% stop that would take me out near the 200-day."
+  },
+  {
+   "symbol": "XLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 12,
+   "stop_loss_pct": 6.0,
+   "thesis": "Healthcare is 11.7% above its 200-day average, has just regained its 50-day and is up 6.7% over 63 sessions, a period when SPY fell. Kept at 12% because the last month was slightly negative."
+  },
+  {
+   "symbol": "RSP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 18,
+   "stop_loss_pct": 5.0,
+   "thesis": "New leg. The equal-weight S&P 500 is 1% above its 50-day and 4.1% above its 200-day average, 2.1% from its high, and has beaten SPY over 63 sessions (+3.6% against -3.7%). It captures the broadening without the megacap technology weight that is still out of trend. The 5% stop exits around the 200-day average if this breakout fails as the December 1 one did."
+  },
+  {
+   "symbol": "XLK",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 8,
+   "stop_loss_pct": 5.0,
+   "take_profit_pct": 20.0,
+   "thesis": "Technology remains 3.3% below its 200-day and 0.8% below its 50-day average, down 14.5% over 63 sessions, and was the weakest sector for the week as semiconductors fell on the chip export bill. The evidence is weakening, with a 6.8% rise in 21 sessions, so it stays at 8% with a 5% stop that covers it at roughly the point it would regain its 200-day. It also partly offsets the technology inside RSP."
+  }
+ ],
+ "model": "opus",
+ "group": "flagship"
+}

@@ -1,0 +1,68 @@
+{
+ "name": "Haiku dividend growth and income",
+ "strategy": "Defensive value and low-volatility longs (VTV, XLF, IWD, XLI, SCHV, USMV) with a reduced XLE energy sleeve and about 31% cash.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 31.52,
+ "reassessment_note": "With oil down sharply into late December and inflation running hot, I cut the XLE sleeve from about 10 to 5 percent and moved the proceeds into cash, since the energy rally that drove the sleeve looks at risk of unwinding. The rest of the defensive value and low-vol core is unchanged. Search coverage was thin and I did not find a dated weekly outlook for the week of December 28, so this is a modest change.",
+ "positions": [
+  {
+   "symbol": "VTV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 14.72,
+   "stop_loss_pct": 12.0,
+   "thesis": "Large-cap value ETF with a dividend tilt; a defensive value core that has held up with rates elevated, and the leg is in profit so it stays at weight."
+  },
+  {
+   "symbol": "XLF",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 12.88,
+   "stop_loss_pct": 12.0,
+   "thesis": "Financials benefit from a higher-rate environment; kept at weight with a 12 percent stop, and it is slightly in profit."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 12.0,
+   "thesis": "Cut from about 10 to 5 percent because oil fell roughly $28 from October and 2027 forecasts point lower; the remaining weight keeps some supply-risk upside with a 12 percent stop."
+  },
+  {
+   "symbol": "IWD",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10.12,
+   "stop_loss_pct": 12.0,
+   "thesis": "Broad large-cap value exposure that complements VTV; held at weight with a small gain."
+  },
+  {
+   "symbol": "XLI",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10.12,
+   "stop_loss_pct": 12.0,
+   "thesis": "Industrials are a cyclical but well-run sector with a healthy gain on this leg; kept at weight."
+  },
+  {
+   "symbol": "SCHV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 9.2,
+   "stop_loss_pct": 12.0,
+   "thesis": "Low-cost large-cap value ETF with a dividend yield; held at weight as part of the value core."
+  },
+  {
+   "symbol": "USMV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6.44,
+   "stop_loss_pct": 10.0,
+   "thesis": "Minimum-volatility equity exposure that defends the book if rates and inflation keep the market choppy; held at weight with a tighter 10 percent stop."
+  }
+ ],
+ "model": "haiku",
+ "group": "fleet"
+}

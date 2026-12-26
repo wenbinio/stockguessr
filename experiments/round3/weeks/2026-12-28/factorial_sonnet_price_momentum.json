@@ -1,0 +1,44 @@
+{
+ "name": "Sonnet+tools price momentum",
+ "strategy": "Long the strongest data-verified 12-1 momentum sector themes (healthcare, biotech, energy) plus a large-cap value core, with financials cut for lagging momentum and 25% cash for macro-shock risk.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 25,
+ "reassessment_note": "The XLE stop on 12-15 left most of the book in cash (about 60% of NAV) while momentum in the remaining themes held up. I re-ran 12-1 returns from Yahoo adjusted closes (2025-12-24 to 2026-11-24): XLE +38.9%, IBB +26.8%, XBI +24.3%, IWD +20.8%, XLV +20.0%, XLF +1.9%, SPY +4.9%. XLF is below the market, so it is cut. IBB is added, XLV raised and XLE re-entered at about half its old weight. Web searches gave healthcare M&A background and a late-December energy rebound, but the oil quotes conflicted and much of the material was stale, so sizing rests mainly on the price data.",
+ "positions": [
+  {
+   "symbol": "XLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 25,
+   "stop_loss_pct": 8.0,
+   "thesis": "12-1 +20.0% and 6-1 +20.9% against SPY +4.9% and -1.7%; 11.7% above its 200-day average and 3.9% off its high, up 2.3% last week. It is the steadiest intact trend among my themes, so it gets the largest weight."
+  },
+  {
+   "symbol": "IBB",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 9.0,
+   "thesis": "Biotech leader: 12-1 +26.8%, 6-1 +20.9%, 15.1% above its 200-day average and 2.7% off its high; stronger than XBI (below its 50-day). Sized below XLV because it is more volatile and overlaps it in large-cap biotech."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 15,
+   "stop_loss_pct": 10.0,
+   "thesis": "Highest 12-1 of the sectors at +38.9% and it has recovered 4.1% last week and 3.4% over a month. It remains below its 50-day average, oil is volatile and it stopped this book out on 12-15, so the weight is 15% rather than 28%, with a 10% stop."
+  },
+  {
+   "symbol": "IWD",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 15,
+   "stop_loss_pct": 8.0,
+   "thesis": "Large-cap value with 12-1 +20.8%, far ahead of SPY and of momentum funds (MTUM -2.7%), 3.0% off its high and above both its 50 and 200-day averages. A diversified core that keeps financials exposure without the lagging XLF leg; trimmed to 15%."
+  }
+ ],
+ "model": "sonnet",
+ "group": "factorial"
+}

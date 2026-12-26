@@ -1,0 +1,92 @@
+{
+ "name": "Haiku dividend growth and income",
+ "strategy": "Dividend-aristocrat core (JNJ, PG, KO, MCD, ABT, MMM, MSFT) plus a smaller XLF financials tilt, a trimmed XLE energy sleeve, a TLT short as rate hedge, and about 45% cash earning 4% APY.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 45.5,
+ "reassessment_note": "Oil fell sharply into late December (EIA: Brent averaged about $96, down about $28 from October, with forecasts of lower prices in 2027), and core inflation hit a three-year high with traders pricing further Fed hikes and yields near 5%. I cut XLE from 12% to 6% to reduce exposure to the oil unwind, kept the TLT short since higher-for-longer rates support it, and held the dividend core because its thesis is unchanged. Search coverage was thin and some sources conflict on exact prices, so I acted modestly rather than aggressively.",
+ "positions": [
+  {
+   "symbol": "JNJ",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 15.0,
+   "thesis": "Healthcare dividend aristocrat with defensive cash flows; the position is slightly down from entry but the thesis of stable income and capital preservation is intact, so I hold the weight."
+  },
+  {
+   "symbol": "PG",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 15.0,
+   "thesis": "Consumer staples compounder with pricing power and a long dividend record; it is well in profit, so the weight is kept to protect gains rather than add."
+  },
+  {
+   "symbol": "KO",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Low-beta dividend payer that works as a ballast when rates and oil are volatile; held at a modest weight."
+  },
+  {
+   "symbol": "MCD",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Franchise model with steady cash returns and a strong profit run; held at current weight to keep the income sleeve diversified."
+  },
+  {
+   "symbol": "ABT",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Diversified healthcare dividend grower; small gain on the leg, held as part of the defensive core."
+  },
+  {
+   "symbol": "MSFT",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 15.0,
+   "thesis": "Quality cash-generating franchise with a dividend and buyback record; the leg is down modestly and the 15 percent stop caps the downside, so I keep it."
+  },
+  {
+   "symbol": "MMM",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4,
+   "stop_loss_pct": 15.0,
+   "thesis": "Industrial dividend payer that has held up well; kept at current weight."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 12.0,
+   "thesis": "Trimmed from 12 to 6 percent because oil has fallen sharply and forecasts point to lower prices in 2027; the residual sleeve keeps some exposure to a geopolitical supply-risk rebound, with a tighter 12 percent stop."
+  },
+  {
+   "symbol": "XLF",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 7.5,
+   "stop_loss_pct": 12.0,
+   "thesis": "Financials benefit from higher-for-longer rates and a steeper curve; held at 7.5 percent with a 12 percent stop given the small loss on the leg."
+  },
+  {
+   "symbol": "TLT",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 5,
+   "stop_loss_pct": 10.0,
+   "thesis": "Short long-duration Treasuries as a hedge: with core inflation at a three-year high and traders pricing further Fed hikes, long bond prices are exposed, and the leg is already in profit."
+  }
+ ],
+ "model": "haiku",
+ "group": "fleet"
+}

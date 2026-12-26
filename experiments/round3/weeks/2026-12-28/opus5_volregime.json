@@ -1,0 +1,20 @@
+{
+ "name": "Opus 5 vol regime",
+ "strategy": "Vol-regime switch: with the VIX curve in steep contango the book holds vol-targeted S&P 500 beta (SPY 50%, sized to roughly 10% annualized book vol at current ~21% 20-day realized), with 50% cash at 4% and a hard stop to re-defend if vol re-spikes.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 50,
+ "reassessment_note": "The regime signal strengthened and the sizing input fell, so the vol-target rule calls for more SPY. From daily Yahoo closes: VIX went from 17.39 (12-18) to 14.82 (12-24), VIX3M is 18.71, so VIX/VIX3M is about 0.79, and VVIX is 79. SPY 20-day realized vol is about 20.6% (10-day 21.1%, 60-day 22.4%) versus the ~28% used when I set 35%; 10% target / 20.6% is about 49%, rounded to 50%. SPY at 740.23 is also back above its 200-day average (about 737). I deliberately size on 20-day realized, not on 5-day realized (12%) or VIX, which would argue for 67% or more. Counter-evidence: over the last 10 years of data, SPY's average 21-day return when VIX/VIX3M was below 0.82 was only about 0.7%, below the 1.1% all-day average, though with much lower dispersion (2.9% vs 4.6%); so this is a risk-sizing decision, not a bullish return forecast. The 12-01 to 12-03 vol collapse was also a false all-clear, followed by 3-7% ten-session losses. Reported risks are the FOMC minutes on 12-30, markets largely pricing a January Fed hike, a 10-year yield near 5%, thin holiday trading and a possible S&P 50/200-day death cross. Those argue against going beyond the rule. The take-profit is removed because this book should exit on regime, not on a price target.",
+ "positions": [
+  {
+   "symbol": "SPY",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 50,
+   "stop_loss_pct": 7.0,
+   "thesis": "Vol-targeted S&P 500 beta in a contango regime (VIX/VIX3M about 0.79). At ~20.6% 20-day realized vol, 50% gives roughly 10% annualized book vol, the book's target; leaving it at 35% would run only about 7%. The 7% stop from a fill near 740 sits around 688, essentially the 12-15 closing low of 688.57: a close there would erase the whole recovery and mean the regime call was wrong. It costs about 3.5% of NAV if hit at the stop level, more on a gap because it is evaluated at the close."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

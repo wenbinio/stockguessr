@@ -1,0 +1,85 @@
+{
+ "name": "Opus 5 dispersion",
+ "strategy": "Beta-matched dispersion book: a 43.5% long basket of eight large caps with high residual-to-SPY volatility and low average residual correlation, led by CME, hedged by a 26.5% SPY short sized to a re-estimated Blume-adjusted basket beta (~0.61 x 43.5%), with 30% cash at 4%.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 30,
+ "reassessment_note": "One change: SPY short 30.5% to 26.5%, with the 4 points going to cash. I re-estimated basket beta over seven windows and all of them put the Blume-adjusted hedge below 30.5% (range 20.8 to 28.4), so the book was running net short the index, which is not its mandate. Raw betas are lower still (beta-weight 9.7 to 20.9), so I may still be somewhat over-hedged; I stopped at the weekly Blume estimates because this basket's betas could rise in a selloff. This is a sizing correction, not a call on the rally, though I am covering after SPY rose 3.3% in five sessions and would give up some protection if it reverses. The longs keep their weights: all eight are up since the 21 December entry, contributing about +0.9% against about -0.4% from the short, and none is near a stop. One caution: average pairwise residual correlation is 0.27 over 60 days versus 0.12 over a year, so diversification is currently weaker than the long-run figure. Research basis: Yahoo price history, CME's November volume release via search, and Yahoo headline feeds for each leg. General searches returned little current news on CI, MCK, HII, DG, TRV, NEM and SLB, so for those I relied on headlines, not full articles.",
+ "positions": [
+  {
+   "symbol": "CME",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 12,
+   "stop_loss_pct": 13.0,
+   "thesis": "Largest leg because it is the best diversifier: one-year daily beta to SPY is about -0.2 with roughly 25% residual volatility. CME's 2 December release reported record November ADV of 39.5M contracts, up 19% y/y, and current headlines describe rising Fed-hike bets, which support rates volume. Up 2.6% since entry; not raised, as it is already 28% of the long side and up about 22% in 63 sessions."
+  },
+  {
+   "symbol": "NEM",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4,
+   "stop_loss_pct": 15.0,
+   "thesis": "Kept at the half position set after gold's regime break. It has the highest residual volatility in the basket (about 44% over one year), so 4% is enough risk. It has gained about 9% in 21 sessions but is still about 10% lower over 63, which is not enough evidence to restore the full size. Highest-beta long, so the SPY short matters most here.",
+   "take_profit_pct": 40.0
+  },
+  {
+   "symbol": "MCK",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Drug distribution with near-zero to negative measured SPY beta in the last year and about 31% residual volatility. Up 3.2% since entry and about 26% over 63 sessions. I saw only headlines this week and none that alters the case; the next results date has been announced. Size unchanged."
+  },
+  {
+   "symbol": "CI",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 16.0,
+   "thesis": "Low-beta managed care/PBM name with about 27% residual volatility. An 11 December headline says the company expects to reaffirm 2026 adjusted EPS of at least $30.60, about 8.7x at the 264.71 mark. The known risk is the move to a rebate-free PBM model from 2027, which is why it stays at 6% behind a 16% stop."
+  },
+  {
+   "symbol": "HII",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Shipbuilding returns are driven by Navy programme execution, giving about 39% residual volatility. The company delivered submarine Arkansas (SSN 800) on 18 December, a concrete execution milestone. The stock is up about 8% in five sessions, so I am not adding after the jump; size unchanged."
+  },
+  {
+   "symbol": "SLB",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 4,
+   "stop_loss_pct": 18.0,
+   "thesis": "Energy-services exposure not otherwise present in the basket, with about 36% residual volatility. Up 2.8% since entry. An 18 December headline has RBC expecting Q4 margin at the lower end of guidance on softer North America, so it stays small at 4% ahead of the January results.",
+   "take_profit_pct": 35.0
+  },
+  {
+   "symbol": "DG",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 3,
+   "stop_loss_pct": 14.0,
+   "thesis": "Discount-retail exposure with about 35% residual volatility and low beta. Stifel upgraded it on 21 December, citing higher-income shoppers trading in, while a new CEO takes over at the start of 2027. The upgrade supports holding and the handover argues against adding, so 3% stays."
+  },
+  {
+   "symbol": "TRV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 12.0,
+   "thesis": "P&C insurer with near-zero one-year daily beta. It has the lowest residual volatility of the eight (about 21%), so it adds the least dispersion and carries the smallest weight. Up 1.8% since entry; no headline I saw changes the case."
+  },
+  {
+   "symbol": "SPY",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 26.5,
+   "thesis": "Index hedge, cut from 30.5% to 26.5%. The old size assumed a Blume-adjusted basket beta of 0.70. Recomputed at current weights, Blume-adjusted beta-weight is 25.1 to 28.4 on weekly returns (52, 104, 156 and 259 weeks) and 20.8 to 22.6 on daily returns (60, 126 and 250 days). 26.5% is about the middle of the weekly estimates, a ratio of 0.61. No stop, because a stopped hedge would leave the longs unhedged."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

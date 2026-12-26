@@ -1,0 +1,180 @@
+{
+ "name": "Opus 5 trend following",
+ "strategy": "Systematic time-series trend on signals refreshed through the 2026-12-24 close: long where price is above both the 50- and 200-day MAs with positive 3-month momentum, short where both are broken with negative 3-month momentum. New entries need a 2% momentum and 1% MA-gap buffer, existing legs exit only when their signal breaks, legs are sized roughly inversely to 20-day realized vol, and the rest sits in cash.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 6.0,
+ "reassessment_note": "I refreshed the signals from Yahoo daily closes through 2026-12-24. One leg broke: QQQ is back above its 50DMA (+1.4%), so that short is closed. The other 20 legs still pass the exit rule and keep their weights and stops. One new leg is added: XLC long at 5%, which clears both entry buffers. News check: the S&P 500 rose about 1.8% on the week, a six-month US-China truce extension helped sentiment, semiconductors fell, and a January Fed hike is largely priced in. That is mixed for this book: it helps the dollar, metals and SMH legs and hurts the index shorts. FXI, EFA, EWJ and XLK are within 1% of their 50DMAs and are the likeliest exits next; I am not front-running the rule. I passed over other assets that also clear the short buffers: FXE, FXB and FXA (overlap with UUP), GDX (GLD), EWT and EWY (EEM and SMH), EWA (EFA), and ITB, because the book is already heavily short; VNQ duplicates XLRE, and crypto is outside the ETF mandate. The book is now 33% long and 61.0% short, still net short, so a continued year-end rally is the main risk.",
+ "positions": [
+  {
+   "symbol": "UUP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 4.0,
+   "thesis": "Carried over at the same weight and stop. Dollar uptrend, with a January Fed hike largely priced in. The 12-21 gap from 30.49 to 29.69 looks like the annual distribution rather than a trend break (the dollar index fell only about 0.2% that day); Yahoo has not adjusted for it, so the true margin over the averages is probably wider than shown. That gap also inflates the measured vol; underlying dollar vol is low, so it keeps the 10% cap. At the 12-24 close: 0.5% vs 50DMA, 4.4% vs 200DMA, 3.7% 3m momentum, 11.7% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "XLY",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "Carried over at the same weight and stop. Consumer discretionary has strengthened and its previously thin margin over the 50DMA has widened. At the 12-24 close: 1.7% vs 50DMA, 3.5% vs 200DMA, 7.9% 3m momentum, 18.5% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "XLC",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "New entry: communication services clears the 2% momentum and 1% MA-gap buffers and led the S&P sectors on 12-24 with Meta and Alphabet rising. It is stretched after a 6.6% five-day gain, so it is held to 5%, in line with XLY, with a 9% stop. At the 12-24 close: 9.8% vs 50DMA, 6.7% vs 200DMA, 4.8% 3m momentum, 21.9% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "GLD",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4.5,
+   "stop_loss_pct": 10.0,
+   "thesis": "Carried over at the same weight and stop. Gold remains in a firm downtrend with high yields and a strong dollar against it. At the 12-24 close: -5.5% vs 50DMA, -14.9% vs 200DMA, -15.5% 3m momentum, 25.0% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "SLV",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 14.0,
+   "thesis": "Carried over at the same weight and stop. Silver has the deepest downtrend among the metals; very high vol keeps it small. At the 12-24 close: -11.4% vs 50DMA, -32.7% vs 200DMA, -34.1% 3m momentum, 49.1% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "COPX",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Carried over at the same weight and stop. Copper miners remain well below both averages; high vol keeps the size small. At the 12-24 close: -8.8% vs 50DMA, -22.5% vs 200DMA, -29.4% 3m momentum, 37.2% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "URA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 16.0,
+   "thesis": "Carried over at the same weight and stop. Uranium bounced this week but is still far below its 200DMA; small size and a wide stop. At the 12-24 close: -2.5% vs 50DMA, -28.0% vs 200DMA, -24.9% 3m momentum, 38.8% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "EEM",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 11.0,
+   "thesis": "Carried over at the same weight and stop. Emerging markets did not join the global bounce; signal intact. At the 12-24 close: -2.8% vs 50DMA, -8.8% vs 200DMA, -14.8% 3m momentum, 28.9% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "XLK",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 15.0,
+   "thesis": "Carried over at the same weight and stop. Tech is less than 1% under its 50DMA, so this could break next, but the rule needs an actual break. Kept small. At the 12-24 close: -0.8% vs 50DMA, -3.3% vs 200DMA, -14.5% 3m momentum, 38.4% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "SMH",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 1.5,
+   "stop_loss_pct": 20.0,
+   "thesis": "Carried over at the same weight and stop. Semis fell again while the wider market rallied, which supports the short; extreme vol keeps it the smallest leg. At the 12-24 close: -5.7% vs 50DMA, -15.0% vs 200DMA, -25.8% 3m momentum, 61.5% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "IWM",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 5,
+   "stop_loss_pct": 9.0,
+   "thesis": "Carried over at the same weight and stop. Small caps bounced but are still under both averages with negative 3m momentum. At the 12-24 close: -1.2% vs 50DMA, -3.8% vs 200DMA, -4.5% 3m momentum, 19.1% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "DBA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 6,
+   "stop_loss_pct": 8.0,
+   "thesis": "Carried over at the same weight and stop. Agriculture downtrend intact at low vol, which supports 6%, and it is largely independent of the equity legs. At the 12-24 close: -3.1% vs 50DMA, -6.0% vs 200DMA, -9.6% 3m momentum, 12.7% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "FXI",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 7,
+   "stop_loss_pct": 9.0,
+   "thesis": "Carried over at the same weight and stop. Weakest short in the book: it rose on a five-day Hong Kong run and the six-month US-China truce extension, and is just 0.2% under its dividend-adjusted 50DMA (1.75% on raw closes). It has not broken, so the exit rule keeps it, but it is the leg most likely to go next. At the 12-24 close: -0.2% vs 50DMA, -5.9% vs 200DMA, -4.7% 3m momentum, 16.3% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "EFA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 6.5,
+   "stop_loss_pct": 8.0,
+   "thesis": "Carried over at the same weight and stop. Developed ex-US rallied to just under its 50DMA; the margin is thin but both averages and 3m momentum still point down. At the 12-24 close: -0.2% vs 50DMA, -1.2% vs 200DMA, -4.1% 3m momentum, 16.8% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "XLRE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 7,
+   "stop_loss_pct": 6.0,
+   "thesis": "Carried over at the same weight and stop. Real estate is the cleanest equity uptrend in the book at low vol and is working since entry. At the 12-24 close: 4.6% vs 50DMA, 5.5% vs 200DMA, 9.7% 3m momentum, 11.8% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "INDA",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 7.0,
+   "thesis": "Carried over at the same weight and stop. India slipped this week but still holds above both averages with strong 3m momentum, so the signal has not broken. At the 12-24 close: 1.9% vs 50DMA, 5.6% vs 200DMA, 8.5% 3m momentum, 11.5% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "KRE",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4,
+   "stop_loss_pct": 9.0,
+   "thesis": "Carried over at the same weight and stop. Regional banks missed most of the broad rally and stay far below both averages; sized for overlap with IWM. At the 12-24 close: -9.6% vs 50DMA, -11.8% vs 200DMA, -13.3% 3m momentum, 17.2% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "DBC",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 8.0,
+   "thesis": "Carried over at the same weight and stop. Broad commodities still falling; kept at 3% because DBA and the metals shorts cover part of the complex. The latest 5-day drop may include a distribution. At the 12-24 close: -7.9% vs 50DMA, -6.3% vs 200DMA, -13.2% 3m momentum, 18.7% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "EWJ",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 3,
+   "stop_loss_pct": 9.0,
+   "thesis": "Carried over at the same weight and stop. Japan is thinly below both averages with clearly negative 3m momentum; small size. At the 12-24 close: -0.4% vs 50DMA, -1.7% vs 200DMA, -7.9% 3m momentum, 22.1% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "EWZ",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 2.5,
+   "stop_loss_pct": 14.0,
+   "thesis": "Carried over at the same weight and stop. Brazil still well under both averages; high vol means a small weight and wide stop. At the 12-24 close: -4.7% vs 50DMA, -12.7% vs 200DMA, -14.9% 3m momentum, 42.7% 20d vol (dividend-adjusted)."
+  },
+  {
+   "symbol": "FXY",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 5,
+   "stop_loss_pct": 4.0,
+   "thesis": "Carried over at the same weight and stop. Yen downtrend continues at very low vol; held below vol-implied size because of overlap with UUP. At the 12-24 close: -1.5% vs 50DMA, -1.7% vs 200DMA, -2.9% 3m momentum, 4.0% 20d vol (dividend-adjusted)."
+  }
+ ],
+ "model": "opus",
+ "group": "opus5"
+}

@@ -1,0 +1,93 @@
+{
+ "name": "Opus Momentum",
+ "strategy": "Dual-momentum (12-1 and 6-month both required) long cybersecurity, healthcare/biotech, dividend-quality and energy equity, against persistent bottom-ranked losers in uranium, solar, rare-earth miners and silver; gross raised modestly because SPY's own 12-1 and 6-month momentum are positive again, with cash kept because its 3-month return is still negative.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 23,
+ "reassessment_note": "I recomputed adjusted returns from Yahoo daily closes through 12-24. (1) The reason of record for low gross was SPY's negative 6-month and 3-month momentum. The 6-month is now +2.1% and 12-1 is +5.3%, and SPY is about 1% above its 200-day, so the filter passes, narrowly; the 3-month is still -3.7%. I therefore raise longs from 46% to 58% and keep 23% cash. (2) VIX fell from 25.4 on 12-15 to 14.8 on 12-24 while beaten-down assets bounced, the setting in which loser shorts get squeezed, so the short sleeve goes from 25% to 19%. (3) I cover IBIT, a losing call. It still ranks near the bottom (12-1 -32%, 6-month -17%), but it closed at 28.10 against a stop near 28.30, and BTC traded around 49.3k on 12-26 after nearing 50k. Re-registering would reset that stop from a worse price, so I take the roughly 11% leg loss rather than widen it. (4) I cover KWEB: its 6-month loss has shrunk to -5.7% and the US-China truce was extended to July 10, 2027, so it is no longer a clear loser on both horizons. (5) SLV replaces it, with far weaker 6-month and 3-month scores. (6) XLE joins because it passes both long tests.",
+ "positions": [
+  {
+   "symbol": "CIBR",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 12,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 35.0,
+   "thesis": "The strongest 6-month score on my screen of about 55 ETFs and stocks: +39.7% over 6 months, +29.9% on 12-1, and 33% above its 200-day. Raised only from 10% to 12% because it is up 26% in a month with about 43% annualised volatility, so a sharp pullback is a real risk; the 12% stop limits it."
+  },
+  {
+   "symbol": "XLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 17,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 25.0,
+   "thesis": "12-1 is +20.7% and 6-month +14.1%, 12% above its 200-day at about 20% volatility, which earns the largest weight on a risk-adjusted basis. The past month is slightly negative (-1.4%), which I read as a pause rather than a break in trend. Drug pricing and patent-cliff headlines are the main risk."
+  },
+  {
+   "symbol": "IBB",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 30.0,
+   "thesis": "12-1 is +27.7% and 6-month +18.6%, 15% above the 200-day. It outranks XLV on both windows, but it overlaps with it and runs about 29% volatility, so I hold it at 10% and keep combined healthcare at 27%."
+  },
+  {
+   "symbol": "SCHD",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 13,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 25.0,
+   "thesis": "12-1 is +29.8% and 6-month +10.2% at only about 16% volatility, one of the best momentum-to-risk ratios on the screen. It takes part of the added gross because it broadens the longs away from healthcare and cybersecurity."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 25.0,
+   "thesis": "New leg: 12-1 is +38.5% and 6-month +16.8%, passing both tests. The WTI strip is backwardated (Feb 2027 about 80.9 against Dec 2027 about 70.6). Kept to 6% because it is 1.5% below its 50-day and easing US-Iran tension can take the premium out of crude."
+  },
+  {
+   "symbol": "URA",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 7,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 25.0,
+   "thesis": "Loser on every medium window: 12-1 -37.9%, 6-month -29.5%, 3-month -24.9%, and 28% below its 200-day. It has bounced 11% in a month and volatility is about 47%, so the weight stays at 7% with a 12% stop rather than growing."
+  },
+  {
+   "symbol": "REMX",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 25.0,
+   "thesis": "The weakest 6-month score on the screen at -44.1%, with 12-1 at -41.6%. The truce extension weighs on scarcity pricing, but reported Chinese consideration of new rare earth curbs could squeeze it, and it rose 5% this week, so it stays small at 4%."
+  },
+  {
+   "symbol": "TAN",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 25.0,
+   "thesis": "12-1 is -31.6% and 6-month -32.2%, 24% below its 200-day and still below its 50-day. A 10-year yield near 5.03% is a headwind for financing-heavy solar. Held at 4% because it is up nearly 12% in a month and volatile."
+  },
+  {
+   "symbol": "SLV",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 4,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 25.0,
+   "thesis": "New leg replacing KWEB: 12-1 is -43.2%, the worst on the screen, with 6-month -28.1%, 33% below its 200-day and 11% below its 50-day, and it has bounced less over the past month than the other three shorts. The Fed hiked in December and projects higher rates in 2027. Sized at 4% because silver runs about 47% volatility and can reverse hard."
+  }
+ ],
+ "model": "opus",
+ "group": "flagship"
+}

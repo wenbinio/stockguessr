@@ -1,0 +1,58 @@
+{
+ "name": "Sonnet price momentum",
+ "strategy": "Concentrated leveraged price momentum: 3x internet, 3x healthcare and 2x energy longs against a 1x bitcoin perp short and a 3x homebuilder ETF short.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 15,
+ "reassessment_note": "Only the XLU short is still open and its downtrend has broken (XLU is above both averages, +11.5% over 3 months), so it is covered. The other legs hit orders, leaving the book mostly cash. Redeployed to current trends using daily closes through 12-24 and web news. No symbol overlaps the Round 2 book, though some sector exposures are related.",
+ "positions": [
+  {
+   "symbol": "WEBL",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 18.0,
+   "take_profit_pct": 40.0,
+   "thesis": "3x internet ETF: +46% in 1 month and above both the 50 and 200-day, the sharpest momentum among the vehicles screened. It is extended, hence 20% and a stop."
+  },
+  {
+   "symbol": "CURE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 15.0,
+   "take_profit_pct": 35.0,
+   "thesis": "3x healthcare: +34% over 6 months, 27% above its 200-day and +7% on the week; slightly under the 50-day, so the longer trend carries this leg."
+  },
+  {
+   "symbol": "ERX",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 15.0,
+   "take_profit_pct": 30.0,
+   "thesis": "2x energy: +29% over 6 months and +8% on the week, above the 200-day. Leveraged energy expression; falling oil on easing Middle East fears is the risk."
+  },
+  {
+   "symbol": "BTC",
+   "kind": "perp",
+   "side": "short",
+   "weight_pct": 15,
+   "stop_loss_pct": 15.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Bitcoin is the clearest downtrend screened: -40% over 3 months and 28% below its 200-day, with heavy 2026 spot ETF outflows. The +6% week is a squeeze risk, so 1x leverage and a stop. Shorts pay no funding.",
+   "leverage": 1
+  },
+  {
+   "symbol": "NAIL",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 10,
+   "stop_loss_pct": 20.0,
+   "take_profit_pct": 35.0,
+   "thesis": "3x homebuilder ETF: -32% in 1 month, -56% in 6 months, after Lennar's miss. Small size since a short in a 3x vehicle can gap sharply on a rate rally."
+  }
+ ],
+ "model": "sonnet",
+ "group": "fleet"
+}
