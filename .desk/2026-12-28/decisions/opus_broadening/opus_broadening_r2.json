@@ -1,0 +1,53 @@
+{
+ "name": "Opus Broadening",
+ "strategy": "US broadening held mainly through the equal-weight S&P 500, with free-cash-flow value, industrials, healthcare and a residual energy leg around it; the stopped-out regional-bank steepener is retired and cash is a 30% buffer.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 30,
+ "reassessment_note": "KRE hit its stop on 12-14 and I am not rebuying it. The leg was a curve-steepener trade, and the curve went the other way: the Fed hiked to 4.00-4.25% on 12-09 with two more hikes in the 2027 median, and a 12-16 report put the 10-year only 18bp above the 2-year. KRE is still down about 12% over a month. Meanwhile the core thesis strengthened: TheStreet reports seven straight sessions to 12-24 with more than 300 S&P 500 advancers, the longest such run in its data back to 1996, and the equal-weight index up 12.8% year to date versus 7.8% for the cap-weighted index through 12-23. So the freed 8% plus 4 points of cash goes to RSP, the most direct expression. I stop there because the S&P has already risen 7.8% in seven sessions, the 10-year is 5.03%, and more hikes are signalled. Over the latest four sessions RSP actually trailed SPY (1.3% versus 1.8%), so this is a multi-month view, not a bet on the three sessions to year-end. Other weights are unchanged; stops restart from the new entry fill.",
+ "positions": [
+  {
+   "symbol": "RSP",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 28,
+   "stop_loss_pct": 10.0,
+   "thesis": "Equal-weight S&P 500 is the mandate in one instrument. It leads cap-weight by about five points in 2026 and is up 3.2% over three months while SPY is down 4.0%. Raised from 16% to 28% on the record run of positive breadth; not higher because the index has just rebounded sharply into a hiking cycle."
+  },
+  {
+   "symbol": "COWZ",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 18,
+   "stop_loss_pct": 11.0,
+   "thesis": "Free-cash-flow value should be less exposed than long-duration growth with the 10-year near 5%. It is up 1.4% over three months against a 4.0% fall in SPY, but still slightly below its 50-day average, so it stays at 18% and the new money goes to RSP."
+  },
+  {
+   "symbol": "XLI",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 30.0,
+   "thesis": "Industrials are the cyclical side of broadening: up 5.0% in a month and 2% above the 50-day average, with the Fed projecting 2.9% GDP growth for 2026 and 2.5% for 2027. Held at 10% because RSP already carries industrial exposure and AI-capex sentiment is weak, with SMH down 26% in three months."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 8,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 28.0,
+   "thesis": "Residual inflation hedge: headline PCE is projected at 3.7% for 2026 and energy would help if inflation keeps the Fed hiking. Crude near $81 is down about 12% in three months, yet XLE is flat over that span and rose 3.4% in the last four sessions. That resilience earns a hold at 8%, not an increase."
+  },
+  {
+   "symbol": "XLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 25.0,
+   "thesis": "Defensive member of the broadening trade: up 6.3% over three months, the best of my US legs, despite a 1.8% dip over the last month. Kept at 6% as ballast against a growth scare from further hikes; RSP supplies additional healthcare exposure."
+  }
+ ]
+}

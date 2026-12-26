@@ -1,0 +1,64 @@
+{
+ "name": "Sonnet price momentum",
+ "strategy": "Long/short sector-ETF price momentum: long communication services, energy, large-cap biotech and software, short the confirmed homebuilder and regional-bank downtrends.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 10,
+ "reassessment_note": "Three stops (SMH, XHB, XOP) left about 45% of the book idle and the September ranking is stale. Re-ranked on Yahoo daily closes through 12-24 plus web news: redeploy into current leaders, swap XBI (flat over 3 and 6 months) for IBB, and replace the weak TLT short with sharper downtrends in ITB and KRE. Semis no longer qualify (SMH about 15% under its 200-day).",
+ "positions": [
+  {
+   "symbol": "XLC",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 8.0,
+   "take_profit_pct": 20.0,
+   "thesis": "Strongest confirmed sector trend: +13% in 1 month, +12% in 6 months, above the 50 and 200-day and within 0.5% of its high; led sectors on 12-24 as Meta and Alphabet rose. Largest slot for the clearest signal."
+  },
+  {
+   "symbol": "XLE",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 20,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 25.0,
+   "thesis": "+4% on the week and +17% over 6 months, above the 200-day though slightly under the 50-day. Kept, trimmed from 25 because oil fell on 12-23 and 12-24 as Middle East fears eased and 2027 forecasts point lower."
+  },
+  {
+   "symbol": "IBB",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 15,
+   "stop_loss_pct": 9.0,
+   "take_profit_pct": 22.0,
+   "thesis": "+19% over 6 months, 15% above its 200-day and under 3% off its high, a stronger trend than XBI; biopharma M&A is the reported driver."
+  },
+  {
+   "symbol": "IGV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 25.0,
+   "thesis": "+10% in 1 month, +19% in 6 months, above both averages. Smaller size because it is still 7% off its high and the recovery from the mid-December low is young."
+  },
+  {
+   "symbol": "ITB",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 15,
+   "stop_loss_pct": 9.0,
+   "take_profit_pct": 18.0,
+   "thesis": "-11% in 1 month, -18% in 6 months, below both averages; Lennar's 12-16 miss and lower delivery guidance confirm the fundamentals behind the trend."
+  },
+  {
+   "symbol": "KRE",
+   "kind": "equity",
+   "side": "short",
+   "weight_pct": 10,
+   "stop_loss_pct": 8.0,
+   "take_profit_pct": 15.0,
+   "thesis": "-11% in 1 month, about 10% below the 50-day and 12% below the 200-day after a long losing streak around the Fed hike. Sized small because an oversold bounce is the main risk."
+  }
+ ]
+}

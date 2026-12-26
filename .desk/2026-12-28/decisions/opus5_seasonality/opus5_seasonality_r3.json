@@ -1,0 +1,46 @@
+{
+ "name": "Opus 5 seasonality",
+ "strategy": "Year-end into pre-election-year January seasonality book: an enlarged core SPY leg for the Santa window and January, with unchanged IWM and financials legs, a small refiner leg (VLO) on its own January pattern, no crypto, and 22% cash.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 22,
+ "reassessment_note": "The change is one trade: SPY goes from 22% to 42%, funded from cash (42% to 22%); IWM, XLF and VLO keep their weights. Why now: I computed the exact holding window from Yahoo closes (about Dec 28 to Jan 31). For the S&P 500 in pre-election years since 1951 it averaged +4.4%, median +4.0%, up 17 of 19; across all years since 1951 it was +1.4%, up 64%. That is the strongest slot my calendar has, and 42% cash was a poor way to meet it. The tape no longer argues against it: the S&P closed 12-24 at 7,431, back above its 200-day (7,391), VIX fell to 14.8 from 25.4 on 12-15, and TheStreet reports 438 advancers. Why not fully invested: the edge is weaker recently (the last six pre-election cases averaged about +1.9% with losses in 2003 and 2015), the Dec 28 to Dec 31 stretch alone is close to a coin flip in pre-election years (+0.2%, up 53%), the last three Santa windows failed, and the macro is hostile: the Fed hiked to 4.00-4.25% on Dec 9 with more hikes projected, and the 10-year is about 5%. I expect to reassess the whole equity block around the end of January. The VLO rationale is also revised: the distillate-crack case has weakened, so it now rests on the January calendar. Research limits: I could not find the EIA release for the latest week, and two seasonality articles would not load.",
+ "positions": [
+  {
+   "symbol": "SPY",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 42,
+   "stop_loss_pct": 8.0,
+   "take_profit_pct": 15.0,
+   "thesis": "Core expression of the seasonal window, raised from 22%. From about Dec 28 to Jan 31 the S&P 500 rose in 17 of 19 pre-election years since 1951, averaging +4.4%, with a worst case of -4.5%. The index has just reclaimed its 200-day average with VIX under 15. The increase goes here, not to small caps, because the long sample is in the S&P and large caps are leading. Stop tightened to 8%: that is well beyond the worst historical outcome for this window, so hitting it would mean the seasonal case has failed."
+  },
+  {
+   "symbol": "IWM",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 18,
+   "stop_loss_pct": 10.0,
+   "take_profit_pct": 18.0,
+   "thesis": "Kept at 18%, not added to. In nine pre-election years since 1991 the Russell 2000 averaged +3.4% from about Dec 28 to Jan 31, but the median was only +1.5% and it rose in six of nine, so the small-cap edge is modest. Current evidence is against adding: the index at 2,701 is still below its 200-day (2,821), it recently trailed the S&P for eight straight sessions, and a hiking Fed with a 5% 10-year hurts smaller borrowers. It stays for the chance of new-year reversal buying in laggards."
+  },
+  {
+   "symbol": "XLF",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 9.0,
+   "take_profit_pct": 15.0,
+   "thesis": "Kept at 10% as the cyclical part of the best-six-months trade. XLF has recovered from 52.81 on 12-15 to 56.10 and has risen on each of the last seven sessions. It adds a sector less exposed to the semiconductor weakness around the chip export bill. Not raised, because it largely duplicates SPY's market risk and I did not test a separate financials seasonal; high rates can help lending income but also raise credit risk."
+  },
+  {
+   "symbol": "VLO",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 8,
+   "stop_loss_pct": 12.0,
+   "take_profit_pct": 25.0,
+   "thesis": "Kept at 8% on a revised rationale. The heating-oil crack from front-month futures has dropped from about $75 a barrel on 11-23 to about $52 on 12-24 while the stock rose 11%, so the distillate-squeeze argument is weaker and I will not add. The calendar still supports holding: VLO rose from about Dec 28 to Jan 31 in 9 of 11 pre-election years, averaging +9.9%, and in 73% of all years since 1983. Its worst such window was -23.8%, which is why it stays small and the stop is tightened to 12%."
+  }
+ ]
+}

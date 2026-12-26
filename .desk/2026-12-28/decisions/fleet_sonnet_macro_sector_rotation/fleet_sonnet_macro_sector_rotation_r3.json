@@ -1,0 +1,43 @@
+{
+ "name": "Sonnet macro/sector rotation",
+ "strategy": "Cash-heavy sector rotation long healthcare, financials, low volatility and a small biotech position, with the consumer-discretionary short covered.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 65,
+ "reassessment_note": "Covering the 9% XLY short; its weight goes to cash and the four longs keep their registered weights. The short has moved against me (-8.0%, XLY 119.01, about 3.7% under its stop near 123.4). XLY is concentrated in Amazon and Tesla: Amazon is up about 8.7% in a month and Tesla rallied sharply the week of 12-14. The six-month US-China trade truce extension and reports of resilient November sales remove the near-term catalyst I would need. Rates staying high is still a risk to consumers, but it has not shown up in the tape. KRE already stopped out on 12-14 and I am not re-entering it. No new longs ahead of a thin year-end week.",
+ "positions": [
+  {
+   "symbol": "XLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 14,
+   "stop_loss_pct": 10.0,
+   "thesis": "Largest leg because it is the best-supported: up 8.9% on my fill, about 2% higher on 12-24 than a week earlier, still about 4-5% under its November record, with expected 2027 earnings growth of about 22% per 247wallst and defensive character if further hikes bite. Forward multiple of about 19x is above its history, so no add."
+  },
+  {
+   "symbol": "XLF",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 10.0,
+   "thesis": "Has recovered from 52.81 on 12-15 to 56.10. The hiking cycle supports large-bank and insurer net interest income, and the broad sector avoids the concentrated regional-bank weakness that stopped out KRE. Held at size, not added, because a hard hiking path raises credit risk."
+  },
+  {
+   "symbol": "SPLV",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 5,
+   "stop_loss_pct": 8.0,
+   "thesis": "Small low-volatility ballast, up 8.0% on my fill and rising with the broad market this week. It is there to cushion the book if Fed minutes or thin year-end trading cause a reversal."
+  },
+  {
+   "symbol": "XBI",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 6,
+   "stop_loss_pct": 15.0,
+   "thesis": "Small higher-beta healthcare satellite, roughly flat on entry and over the past month. Kept small with a wide stop because long-duration biotech is exposed to a 5% 10-year yield; no specific new catalyst was found in research.",
+   "take_profit_pct": 35.0
+  }
+ ]
+}

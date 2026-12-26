@@ -1,0 +1,46 @@
+{
+ "name": "Opus 5 mean reversion",
+ "strategy": "Concentrated long book of oversold US large-cap quality whose drawdown cause is macro, policy or sector-wide rather than company-specific: HON, MSFT and JPM carried, GD harvested, a new SNPS leg into the 22 December export-control rout, and 58% cash at 4%.",
+ "entry": "2026-12-28",
+ "capital_usd": 1000,
+ "cash_pct": 58,
+ "reassessment_note": "One swap. GD has finished reverting: at 381.32 it is 5.3% above its 50-day average, 6.9% above its 200-day, has RSI near 63 and sits only 3.7% below its one-year high, so its +7% target would have needed a new high. That is momentum, not mean reversion, and I am taking the gain early. The proceeds partly fund SNPS, which this book harvested before the stock fell 10.7% on 22 December, back to roughly 10% below its pre-shock price. Coverage I read ties that fall to Congress passing the Export Controls Modernization Act, with chips and EDA peers falling together (CDNS -13.9%). The report I read on the bill describes equipment, AI chips and chip security and does not mention EDA software; I have not read the bill text. I looked at CRM (RSI 27) and rejected it because its fall followed its own weak Q4 guidance, and I passed on adding a second bank because it would duplicate JPM's risk. Gross falls from 48% to 42% because the S&P 500 has already rebounded about 7.8% in seven sessions and few quality names remain stretched. Carried legs keep approximately their old stop and target price levels, restated as percentages from the 24 December mark because re-registration resets the entry fill.",
+ "positions": [
+  {
+   "symbol": "SNPS",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 9.0,
+   "take_profit_pct": 10.0,
+   "thesis": "Down 10.7% on 22 December with sector peers after Congress passed China chip export controls, two weeks after a strong Q4 report and guidance. At 425.73 it is 20% off its high and has barely bounced, while the index has. The 10% target is just under the 472.60 pre-shock close. Risks: the bill awaits signature and could lead to EDA limits, debt is above $10bn after Ansys, and one report cites the chief accounting officer leaving. Past SNPS one-day falls over 7% have a mixed record from the fourth session on, including -11% over the next month after May 2026, so I hold it at 10% rather than GD's 16%, with a 9% stop."
+  },
+  {
+   "symbol": "JPM",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 12,
+   "stop_loss_pct": 9.6,
+   "take_profit_pct": 8.0,
+   "thesis": "Sector-wide bank rout: KRE and KBE fell 12 straight sessions on a flat yield curve, Fed hikes, slower dealmaking and cyber worries. JPM is about 15% off its high at roughly 12x forward earnings with trailing net income up 13.7%. It is still 4.0% below its 50-day and 4.5% below its 200-day average, so the reversion is unfinished. The curve is a real headwind and earnings on 14 January are the next test, so 12% is enough."
+  },
+  {
+   "symbol": "HON",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 11.9,
+   "take_profit_pct": 6.7,
+   "thesis": "Partly reverted: 4.8% above its 50-day average but still about 10% below its high, with full-year guidance raised at the Q3 report. The target near 250 is still below the old high, so there is reversion left, unlike GD. It is the leg closest to being harvested next, which is why I hold it at 10% and do not add."
+  },
+  {
+   "symbol": "MSFT",
+   "kind": "equity",
+   "side": "long",
+   "weight_pct": 10,
+   "stop_loss_pct": 10.5,
+   "take_profit_pct": 13.0,
+   "thesis": "Fell to about 23% below its November record in mid-December on AI-security fears, EU cloud rules, a tech selloff and Azure outages. It has bounced to 466.63 but is still 16% off the high and 5.9% below its 50-day average. Azure revenue grew 48% in the September quarter, so demand does not explain the drop. The outages and EU gatekeeper status are partly company-specific, which caps the size at 10%."
+  }
+ ]
+}
